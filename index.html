@@ -130,10 +130,17 @@
         background: white;
         border: 3px solid #2c5530;
         border-radius: 10px;
-        margin: 20px 0;
+        box-sizing: border-box;
+        margin: 20px auto;
         padding: 15px;
+        break-after: page;
         page-break-after: always;
         max-width: 600px;
+        width: min(100%, 600px);
+      }
+      .bingo-sheet:last-child {
+        break-after: auto;
+        page-break-after: auto;
       }
       .bingo-header {
         text-align: center;
@@ -208,19 +215,45 @@
         color: #2c5530;
         margin-bottom: 0;
       }
+      .sponsored-by {
+        display: none;
+      }
       #bingoContainer {
         display: none;
+        width: 100%;
+      }
+      @page {
+        size: letter portrait;
+        margin: 0.35in;
       }
       @media print {
         body {
-          margin: 10px;
+          margin: 0;
+          background: white;
         }
         .controls {
           display: none;
         }
+        #bingoContainer {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
         .bingo-sheet {
+          break-after: page;
+          break-inside: avoid;
+          display: flex;
+          flex-direction: column;
           page-break-after: always;
-          margin: 10px 0;
+          page-break-inside: avoid;
+          min-height: 10.05in;
+          margin: 0 auto 0.12in;
+          padding: 0.08in;
+          width: min(100%, 6.8in);
+        }
+        .bingo-sheet:last-child {
+          break-after: auto;
+          page-break-after: auto;
         }
         .print-button {
           display: none !important;
@@ -228,18 +261,79 @@
         .coffee-button {
           display: none !important;
         }
+        .bingo-header {
+          padding: 8px;
+          margin-bottom: 8px;
+        }
+        .bingo-title {
+          font-size: 24px;
+        }
+        .sheet-number {
+          font-size: 13px;
+          margin-top: 2px;
+        }
         .bingo-cell {
+          min-height: 60px;
+          padding: 4px;
+          font-size: 9px;
           border: 2px solid #2c5530 !important;
           -webkit-print-color-adjust: exact;
           print-color-adjust: exact;
+        }
+        .bingo-cell.free {
+          font-size: 12px;
+        }
+        .animal-icon {
+          font-size: 18px;
+          margin-bottom: 1px;
         }
         .bingo-grid {
           border: 3px solid #2c5530 !important;
           -webkit-print-color-adjust: exact;
           print-color-adjust: exact;
         }
-        #bingoContainer {
-          display: block;
+        .instructions {
+          padding: 8px 10px;
+          margin-top: 8px;
+          font-size: 12px;
+        }
+        .instructions h3 {
+          margin-bottom: 4px;
+        }
+        .instructions ul {
+          column-count: 2;
+          column-gap: 20px;
+          margin: 0;
+          padding-left: 18px;
+        }
+        .instructions li {
+          break-inside: avoid;
+          margin-bottom: 2px;
+        }
+        .sponsored-by {
+          display: flex !important;
+          flex: 1 1 auto;
+          align-items: center;
+          justify-content: center;
+          align-content: center;
+          gap: 14px;
+          margin-top: 8px;
+          min-height: 0;
+          padding: 10px 0 0;
+          border-top: 2px solid #e0e0e0;
+        }
+        .sponsored-by p {
+          margin: 0;
+          font-size: 10px;
+          color: #666;
+          font-weight: bold;
+          writing-mode: vertical-rl;
+          text-orientation: mixed;
+        }
+        .sponsored-by img {
+          max-height: 120px;
+          width: auto;
+          border-radius: 4px;
         }
       }
     </style>
@@ -570,6 +664,11 @@
                 <li>Try to get 5 in a row (horizontal, vertical, or diagonal)</li>
                 <li>The FREE space is already marked for you!</li>
             </ul>
+        </div>
+        <div class="sponsored-by">
+            <p>Sponsored By</p>
+            <img src="1.png" alt="BedtimeHero" />
+            <img src="2.png" alt="BedtimeHero - Use code STORYTIME" />
         </div>
     `
 
