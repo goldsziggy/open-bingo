@@ -1,0 +1,32 @@
+{
+  "siteName": "Open Bingo",
+  "tagline": "Free printable & phone-playable bingo for local zoos, museums, aquariums & parks.",
+  "defaultTheme": "field-guide",
+  "githubRepo": "goldsziggy/open-bingo",
+  "contributeUrl": "https://github.com/goldsziggy/open-bingo/blob/master/CONTRIBUTING.md",
+  "requestIssueTemplate": "request-venue.yml",
+  "requestIssueLabels": ["venue-request"],
+  "supportLink": {
+    "label": "Buy me a coffee",
+    "emoji": "☕",
+    "url": "https://buymeacoffee.com/goldsziggy"
+  },
+  "printSponsors": {
+    "enabled": false,
+    "label": "Sponsored By",
+    "images": [
+      {
+        "src": "1.png",
+        "alt": "BedtimeHero",
+        "width": 1050,
+        "height": 600
+      },
+      {
+        "src": "2.png",
+        "alt": "BedtimeHero - Use code STORYTIME",
+        "width": 1050,
+        "height": 600
+      }
+    ]
+  }
+}

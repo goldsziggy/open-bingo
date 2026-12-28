@@ -1,0 +1,28 @@
+name: Validate Venues & Tests
+
+on:
+  pull_request:
+    branches: [master, main]
+  push:
+    branches: [master, main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate venue JSONs and index sync
+        run: node scripts/validate-venues.mjs
+
+      - name: Validate example museum template
+        run: node scripts/validate-venues.mjs examples/museum-template.json
+
+      - name: Run unit tests
+        run: node --test scripts/bingo-engine.test.mjs scripts/fetch-page-text.test.mjs

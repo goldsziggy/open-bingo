@@ -1,0 +1,800 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "milwaukee-county-zoo",
+  "name": "Milwaukee County Zoo",
+  "type": "zoo",
+  "location": {
+    "city": "Milwaukee",
+    "region": "WI",
+    "country": "US"
+  },
+  "website": "https://milwaukeezoo.org/",
+  "description": "190-acre zoo in Milwaukee featuring big cats, primates, aquatic habitats, farm animals, birds, and reptiles.",
+  "emoji": "🐘",
+  "itemLabel": {
+    "singular": "animal",
+    "plural": "animals"
+  },
+  "theme": {
+    "primary": "#1f4524",
+    "accent": "#2e7d32",
+    "surface": "#e8f5e9"
+  },
+  "bingo": {
+    "title": "MILWAUKEE COUNTY ZOO BINGO",
+    "freeSpace": {
+      "label": "FREE SPACE"
+    },
+    "instructions": [
+      "Look for each animal as you visit Milwaukee County Zoo",
+      "Mark off each animal you spot",
+      "Try to get 5 in a row (horizontal, vertical, or diagonal)",
+      "The FREE space is already marked for you!"
+    ]
+  },
+  "metadata": {
+    "sourceUrl": "https://milwaukeezoo.org/visit/meet-our-animals/",
+    "lastVerified": "2026-12-28",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "African Lion",
+      "emoji": "🦁",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_Lion_Patty-scaled-e1661530488300-300x300.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "Amur Tiger",
+      "emoji": "🐅",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_Tiger_Kash-scaled-e1661530117960-300x300.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "Snow Leopard",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_SnowLeopard_Orya-300x169.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "Jaguar",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_Jaguar_Frankie-e1661525390818-300x169.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "Cheetah",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Cheetah-07-2023-0039042-E-300x176.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "Grizzly Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/NorthAmerica_GrizzlyBear_Ronnie-e1660934793902-300x169.jpg",
+      "area": "North America"
+    },
+    {
+      "name": "Brown Bear",
+      "emoji": "🐻",
+      "category": "Mammals"
+    },
+    {
+      "name": "African Savanna Elephant",
+      "emoji": "🐘",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Elephant-Belle-09-2023-0045103-E-300x190.jpg",
+      "area": "Adventure Africa"
+    },
+    {
+      "name": "Hippopotamus",
+      "emoji": "🦛",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Hippo-300x169.jpg",
+      "area": "Hippo Haven"
+    },
+    {
+      "name": "Reticulated Giraffe",
+      "emoji": "🦒",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Giraffe-Marlee-04-2023-0031598-E-300x200.jpg",
+      "area": "Adventure Africa"
+    },
+    {
+      "name": "Eastern Black Rhinoceros",
+      "emoji": "🦏",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Rhino-Kianga-11-2025-0098153-E-2-e1767740497762-300x183.jpg",
+      "area": "Rhino Care Center"
+    },
+    {
+      "name": "Bactrian Camel",
+      "emoji": "🐪",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Camel_Stan-scaled-e1661532429902-300x200.jpg",
+      "area": "Asia South America"
+    },
+    {
+      "name": "Central American Tapir",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Bairds-Tapir-Frida-05-2024-0057004-E-1-300x225.jpg",
+      "area": "Asia South America"
+    },
+    {
+      "name": "Plains Zebra",
+      "emoji": "🦓",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Zebra-Thelma-11-2025-0097190-E-300x184.jpg",
+      "area": "Rhino Care Center"
+    },
+    {
+      "name": "Impala",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Impala_Ginger-300x169.jpg",
+      "area": "Impala Plains"
+    },
+    {
+      "name": "Thomson's Gazelle",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Gazelle_Theodore-2-scaled-e1663347165774-200x300.jpg",
+      "area": "African Savanna"
+    },
+    {
+      "name": "Common Waterbuck",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Waterbuck-04-2021-0106321-E-scaled-e1661544434186-300x200.jpg",
+      "area": "African Water Hole"
+    },
+    {
+      "name": "Greater Kudu",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Kudu_Hassani-scaled-e1661543521752-300x200.jpg",
+      "area": "African Water Hole"
+    },
+    {
+      "name": "Eastern Bongo",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Bongo_Zuri-300x169.jpg",
+      "area": "African Forest"
+    },
+    {
+      "name": "Scimitar-Horned Oryx",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Oryx-09-2022-0020998-E-scaled-e1665072201163-300x300.jpg",
+      "area": "African Water Hole"
+    },
+    {
+      "name": "North American Elk",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/NorthAmerica_Elk_Cheyenne_Kai-scaled-e1661806156298-200x300.jpg",
+      "area": "North America"
+    },
+    {
+      "name": "Caribou",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Caribou-01-2018-9314-E-300x150.jpg",
+      "area": "North America"
+    },
+    {
+      "name": "Greater Malayan Chevrotain",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Chevrotain-300x200.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Spotted Hyena",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_Hyena_Nyota--scaled-e1661544102398-300x234.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "Serval",
+      "emoji": "🐱",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_Serval_Amos-scaled-e1661543874181-300x200.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "Alpaca",
+      "emoji": "🦙",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Alpaca_Frankie-2-300x258.jpg",
+      "area": "Asia South America"
+    },
+    {
+      "name": "Red Panda",
+      "emoji": "🦊",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_RedPanda_Erin-300x169.jpg",
+      "area": "Big Cat Country"
+    },
+    {
+      "name": "North American River Otter",
+      "emoji": "🦦",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Otter-Clover-05-2025-0084348-E-300x225.jpg",
+      "area": "Otter Passage"
+    },
+    {
+      "name": "Black-Tailed Prairie Dog",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Prairie-Dog-07-2019-4471-E-300x150.jpg",
+      "area": "North America"
+    },
+    {
+      "name": "Badger",
+      "emoji": "🦡",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/NorthAmerica_Badger_Oscar-scaled-e1661532883188-200x300.jpg",
+      "area": "North America"
+    },
+    {
+      "name": "North American Porcupine",
+      "emoji": "🦔",
+      "category": "Mammals"
+    },
+    {
+      "name": "Ferret",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Ferrets-10-2023-0046409-E-300x150.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Western Lowland Gorilla",
+      "emoji": "🦍",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Gorilla-Maji-Maji-12-2020-0100297-E-300x192.jpg",
+      "area": "Apes Of Africa"
+    },
+    {
+      "name": "Orangutan",
+      "emoji": "🦧",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Orangutan-11-2017-4543-E-1-300x200.jpg",
+      "area": "Primates Of The World"
+    },
+    {
+      "name": "Bonobo",
+      "emoji": "🐒",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BonoboInTheStearnsFamilyApesofAfricaExhibit-300x237.jpg",
+      "area": "Apes Of Africa"
+    },
+    {
+      "name": "Japanese Macaque",
+      "emoji": "🐒",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Macaque-Island-300x168.jpg",
+      "area": "Macaque Island"
+    },
+    {
+      "name": "Siamang",
+      "emoji": "🐒",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Siamang-04-2018-4950-E-2-300x200.jpg",
+      "area": "Primates Of The World"
+    },
+    {
+      "name": "Black-Handed Spider Monkey",
+      "emoji": "🐒",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Spider-Monkey-08-2016-9403-E-300x185.jpg",
+      "area": "Primates Of The World"
+    },
+    {
+      "name": "Eastern Black and White Colobus Monkey",
+      "emoji": "🐒",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Colobus-Monkey-Anissa-01-2019-3786-E-300x171.jpg",
+      "area": "Primates Of The World"
+    },
+    {
+      "name": "De Brazza's Monkey",
+      "emoji": "🐒",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/De-Brazzas-Monkey-12-2022-0024690-E-300x214.jpg",
+      "area": "Primates Of The World"
+    },
+    {
+      "name": "Red-Ruffed Lemur",
+      "emoji": "🐒",
+      "category": "Primates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Red-Ruffed-Lemur--300x213.jpg",
+      "area": "Primates Of The World"
+    },
+    {
+      "name": "Nigerian Dwarf Goat",
+      "emoji": "🐐",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Nigerian-Dwarf-Goat-300x200.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Kunekune Pig",
+      "emoji": "🐷",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Kune-Kune-Pig--300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "American Guinea Hog",
+      "emoji": "🐷",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Guinea-Hog-300x200.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Black & White Holstein",
+      "emoji": "🐄",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Black-and-White-Holstein-Cow-Martini-06-2025-0087286-300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Red & White Holstein",
+      "emoji": "🐄",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Red-and-White-Holstein-Cow--300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Brown Swiss",
+      "emoji": "🐄",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Brown-Swiss--300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Ayrshire",
+      "emoji": "🐄",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Ayrshire-Cow-06-2025-0087287-E-300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Jersey",
+      "emoji": "🐄",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Jersey--300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Belted Galloway",
+      "emoji": "🐄",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Belted-Galloway--300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Scottish Highland",
+      "emoji": "🐄",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/FamilyFarm_ScottishHighland_Trinity-300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Norwegian Fjord Horse",
+      "emoji": "🐴",
+      "category": "Farm"
+    },
+    {
+      "name": "Sicilian Donkey",
+      "emoji": "🫏",
+      "category": "Farm",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Donkey-05-2022-0010179-E-300x169.jpg",
+      "area": "Family Farm"
+    },
+    {
+      "name": "Rockhopper Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Rockhopper-Penguin--300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Gentoo Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Gentoo-Penguin-300x200.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Humboldt Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Aviary_HumboldtPenguins-300x169.jpg",
+      "area": "Penguins Of The Pacific"
+    },
+    {
+      "name": "Whooping Crane",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Aviary_WhoopingCrane-e1711518684782-300x181.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Greater Rhea",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Rhea-05-2021-0109524-E-300x150.jpg",
+      "area": "Asia South America"
+    },
+    {
+      "name": "Ostrich",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Ostrich-300x169.jpg",
+      "area": "Impala Plains"
+    },
+    {
+      "name": "Cinereous Vulture",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_CinerousVulture-1-scaled-e1663350261714-300x200.jpg",
+      "area": "African Savanna"
+    },
+    {
+      "name": "Southern Ground Hornbill",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_SouthernGroundHornbill-1-scaled-e1663350420178-300x200.jpg",
+      "area": "African Savanna"
+    },
+    {
+      "name": "West African Black Crowned Crane",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_BlackCrownedCrane-1-scaled-e1663347394463-300x200.jpg",
+      "area": "African Savanna"
+    },
+    {
+      "name": "American White Pelican",
+      "emoji": "🦢",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Pelican-Spoons-05-2025-0082408-E-300x169.jpg",
+      "area": "African Savanna"
+    },
+    {
+      "name": "Hamerkop",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Hamerkop-01-2017-6303-E-300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Green Heron",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Green-Heron-09-2023-0044980-E2-300x150.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Waldrapp Ibis",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Waldrapp-Ibis--300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "White-Bellied Stork",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/White-bellied-Stork-05-2019-0592-E-1-300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Inca Tern",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Inca-Tern-02-2022-0124397-E-300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "American Avocet",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/American-Avocet-300x200.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "African Crested Guineafowl",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Africa_Guineafowl-1-300x169.jpg",
+      "area": "African Forest"
+    },
+    {
+      "name": "Crested Wood Partridge",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Crested-Partridge-06-2016-1126-E-300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Superb Starling",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Superb-Starling-05-2016-3617-E-300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Yellow-Rumped Cacique",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Yellow-Rumped-Cacique-11-2023-0048115-E-300x150.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Red-Capped Cardinal",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Red-capped-Cardinal-09-2023-0043761-E-300x150.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Green Aracari",
+      "emoji": "🦜",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Green-Aracari-09-2022-0020832-scaled-e1670030215417-300x193.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Blue-Crowned Motmot",
+      "emoji": "🦜",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Blue-Crowned-Motmot-09-2022-0020649-E-294x300.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Spotted Whistling Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Spotted-Whistling-Duck-02-2021-0103336-E-300x169.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Bufflehead",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Bufflehead-300x175.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Puna Teal",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Puna-Teal--300x200.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Blue-Billed Teal",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Hottentot-Teal-Duck-09-2022-0020852-E-300x200.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Laysan Teal Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Laysan-Teal-Duck-300x194.jpg",
+      "area": "Aviary"
+    },
+    {
+      "name": "Green Anaconda",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Anaconda-Olive-MTA-300x229.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Chinese Alligator",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_ChineseAlligator-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Gila Monster",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_GilaMonster-1-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "King Cobra",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/King-Cobra-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Eastern Fox Snake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_EasternFoxSnake-1-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Fly River Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_FlyRiverTurtle-1-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Grand Cayman Blue Iguana",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_GrandCaymanBlueIguana-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Green Tree Python",
+      "emoji": "🐍",
+      "category": "Reptiles"
+    },
+    {
+      "name": "Rhinoceros Viper",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Rhinoceros-Viper-09-2023-0045705-E-300x150.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Eyelash Viper",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Red-Eyelash-Viper-10-2026-1004515-E-1-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "False Water Cobra",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_FalseWaterCobra.-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Red-Tailed Boa",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_RedTailBoa-2-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Timber Rattlesnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_TimberRattlesnake-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "African Spurred Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/African-Spurred-Tortoise-10-2022-0022723-E-300x150.jpg",
+      "area": "African Forest"
+    },
+    {
+      "name": "Yellow-Footed Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Yellow-footed-Tortoise-06-2021-0110563-E-300x150.jpg",
+      "area": "Asia South America"
+    },
+    {
+      "name": "South American River Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_AmazonRiverTurtle-2-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Green Tree Monitor",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Reptile_GreenTreeMonitor-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Baja Blue Rock Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Baja-Blue-Rock-Lizard-11-2023-0047654-E-e1707165076627-300x165.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Chuckwalla",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Chuckwallas--300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Green and Black Poison Dart Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Amphibian_Poison-Dart-Frog_2-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Amazon Milk Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Amazon-Milk-Frogs-02-2020-9070-E-300x161.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Harbor Seal",
+      "emoji": "🦭",
+      "category": "Aquatic",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Harbor-Seal-Leia-10-2023-0046155-E-300x208.jpg",
+      "area": "North America"
+    },
+    {
+      "name": "Arapaima",
+      "emoji": "🐟",
+      "category": "Aquatic",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Fish_Arapaima-2-scaled-e1663099284811-768x659.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Silver Dollar Fish",
+      "emoji": "🐟",
+      "category": "Aquatic",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Fish_SilverDollarFish-2-300x193.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Silver Arowana",
+      "emoji": "🐟",
+      "category": "Aquatic",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Fish_SilverArowana-2-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "California Sheephead",
+      "emoji": "🐟",
+      "category": "Aquatic",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/California-Sheephead-300x200.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Pink Sea Starfish",
+      "emoji": "⭐",
+      "category": "Invertebrates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Pink-Sea-Starfish-shutterstock_2043082616--300x201.jpg",
+      "area": "Aquatic And Reptile Center"
+    },
+    {
+      "name": "Leather Starfish",
+      "emoji": "⭐",
+      "category": "Invertebrates",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/Leather-Starfish-shutterstock_1116118469-300x199.jpg",
+      "area": "Aquatic And Reptile Center"
+    }
+  ],
+  "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_SnowLeopard_Orya-300x169.jpg"
+}

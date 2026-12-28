@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/goldsziggy/open-bingo/master/schemas/venue.schema.json",
+  "title": "Open Bingo Venue Definition",
+  "description": "Schema for a community-contributed zoo, museum, aquarium, botanical garden, park, or custom bingo venue.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "type", "location", "items"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional relative path or URL to this JSON schema for IDE autocomplete."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 64,
+      "description": "URL-safe lowercase kebab-case slug matching the filename (e.g. 'racine-zoo' for venues/racine-zoo.json)."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 100,
+      "description": "Human-readable display name of the venue."
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "zoo",
+        "museum",
+        "aquarium",
+        "botanical-garden",
+        "science-center",
+        "park",
+        "historic-site",
+        "other"
+      ],
+      "description": "Venue category used for discovery filters and default copy/theme."
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["city", "country"],
+      "properties": {
+        "city": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "region": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "State, province, or region (e.g. 'WI', 'Ontario')."
+        },
+        "country": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 64,
+          "description": "ISO 3166-1 alpha-2 country code (e.g. 'US', 'CA', 'GB') or country name."
+        }
+      }
+    },
+    "website": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "Official homepage URL for the venue."
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 240,
+      "description": "Short 1-sentence description shown in the venue explorer."
+    },
+    "emoji": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 16,
+      "description": "Representative emoji fallback for this venue."
+    },
+    "image": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500,
+      "description": "Optional HTTPS URL or safe repo-relative path for the venue thumbnail (falls back to emoji automatically if unavailable)."
+    },
+    "imageAlt": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 140,
+      "description": "Optional accessible alt text for the venue thumbnail."
+    },
+    "itemLabel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["singular", "plural"],
+      "description": "Domain noun for bingo squares (defaults automatically based on venue type, e.g. animal/animals or exhibit/exhibits).",
+      "properties": {
+        "singular": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "plural": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Optional hex color overrides for cards and controls.",
+      "properties": {
+        "primary": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Dark primary color for borders and text."
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Accent color for headers and primary buttons (>= 4.5:1 contrast with white)."
+        },
+        "surface": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "description": "Light tint background for callout panels."
+        }
+      }
+    },
+    "bingo": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Optional bingo card copy overrides.",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Card header title (defaults to '<NAME> BINGO')."
+        },
+        "freeSpace": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label"],
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 32
+            },
+            "emoji": {
+              "type": "string",
+              "maxLength": 16
+            }
+          }
+        },
+        "instructions": {
+          "type": "array",
+          "minLength": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 160
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Provenance and freshness tracking for community maintenance.",
+      "properties": {
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "description": "Official page where the item list was verified."
+        },
+        "lastVerified": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "ISO date (YYYY-MM-DD) when this list was last checked."
+        },
+        "contributors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 24,
+      "maxItems": 500,
+      "description": "Pool of at least 24 unique items that can appear on bingo cards.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "description": "Concise display name printed inside a bingo square."
+          },
+          "emoji": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 16,
+            "description": "Representative emoji (always shown as fallback when image is absent, disabled, or fails to load)."
+          },
+          "image": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500,
+            "description": "Optional HTTPS photo/illustration URL or safe relative path (prefer ~300-480px thumbnails)."
+          },
+          "imageAlt": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 140,
+            "description": "Optional accessible alt text for the item image."
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "description": "Logical grouping (e.g. 'Mammals', 'Dinosaurs', 'Wisconsin Story') used for filtering."
+          },
+          "area": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "description": "Optional wing, hall, or exhibit zone (e.g. 'Hall of Gems', 'Savanna')."
+          },
+          "hint": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "description": "Optional kid-friendly clue or fun fact."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+name: Request a Local Zoo or Museum
+description: Suggest a zoo, museum, aquarium, botanical garden, science center, or park to add to Open Bingo
+title: "[Venue Request] "
+labels: ["venue-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a venue for **Open Bingo**! Fill in the details below and a contributor (or an AI agent using our `scrape-venue-bingo` skill) can build the JSON file.
+  - type: input
+    id: venue_name
+    attributes:
+      label: Venue Name
+      placeholder: e.g. Lincoln Park Zoo, Field Museum, Shedd Aquarium
+    validations:
+      required: true
+  - type: dropdown
+    id: venue_type
+    attributes:
+      label: Venue Type
+      options:
+        - Zoo
+        - Museum
+        - Aquarium
+        - Botanical Garden
+        - Science Center
+        - Park
+        - Historic Site
+        - Venue
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location (City, State/Region, Country)
+      placeholder: e.g. Kenosha, WI
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official Website URL
+      placeholder: https://example.org
+    validations:
+      required: true
+  - type: input
+    id: directory_url
+    attributes:
+      label: Official Animals / Exhibits List URL (Optional)
+      description: Direct link to the page listing animals, exhibits, or galleries if available.
+      placeholder: https://example.org/exhibits
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes or Must-Have Exhibits (Optional)
+      description: Any favorite exhibits, wings, or kid-friendly highlights we should include?
+      placeholder: e.g. Make sure to include the woolly mammoth and fossil prep lab!
+    validations:
+      required: false

@@ -1,0 +1,367 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "racine-zoo",
+  "name": "Racine Zoo",
+  "type": "zoo",
+  "location": {
+    "city": "Racine",
+    "region": "WI",
+    "country": "US"
+  },
+  "website": "https://www.racinezoo.org/",
+  "description": "Lakefront zoo along Lake Michigan featuring mammals, birds, reptiles, amphibians, fish, and invertebrates.",
+  "emoji": "🦁",
+  "itemLabel": {
+    "singular": "animal",
+    "plural": "animals"
+  },
+  "theme": {
+    "primary": "#1f4524",
+    "accent": "#2e7d32",
+    "surface": "#e8f5e9"
+  },
+  "bingo": {
+    "title": "RACINE ZOO BINGO",
+    "freeSpace": {
+      "label": "FREE SPACE"
+    },
+    "instructions": [
+      "Look for each animal as you visit Racine Zoo",
+      "Mark off each animal you spot",
+      "Try to get 5 in a row (horizontal, vertical, or diagonal)",
+      "The FREE space is already marked for you!"
+    ]
+  },
+  "metadata": {
+    "sourceUrl": "https://racinezoo.org/pages/animals",
+    "lastVerified": "2026-12-28",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "African Lion",
+      "emoji": "🦁",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/8rFa2E5A.jpg?v=1791560401&width=360"
+    },
+    {
+      "name": "Amur Tiger",
+      "emoji": "🐅",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/thumbnail_DSC_5536.jpg?v=1791562116&width=360"
+    },
+    {
+      "name": "Andean Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/RacineZoo_1.jpg?v=1791559863&width=360"
+    },
+    {
+      "name": "Arctic Fox",
+      "emoji": "🦊",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/2_e9ff0da2-73f3-464f-b59f-e66cc02a697c.jpg?v=1791561710&width=360"
+    },
+    {
+      "name": "Barbados Sheep",
+      "emoji": "🐑",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/DSC_5403.jpg?v=1791562090&width=360"
+    },
+    {
+      "name": "Black-Handed Spider Monkey",
+      "emoji": "🐵",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/gMOEoNtg.jpg?v=1794590677&width=360"
+    },
+    {
+      "name": "Cape Porcupine",
+      "emoji": "🦔",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/tX5PRm1A.jpg?v=1790964692&width=360"
+    },
+    {
+      "name": "Canada Lynx",
+      "emoji": "🐱",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/2XwZnRpg.jpg?v=1791557863&width=360"
+    },
+    {
+      "name": "Common Wallaroo",
+      "emoji": "🦘",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/487857891_1063685422453912_11061206770127062_n.jpg?v=1791561533&width=360"
+    },
+    {
+      "name": "Domestic Pig",
+      "emoji": "🐷",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/Racine_Zoo_06_28_2026_Drake_Web_Edits088.jpg?v=1795039287&width=360"
+    },
+    {
+      "name": "Eastern Black Rhinoceros",
+      "emoji": "🦏",
+      "category": "Mammals"
+    },
+    {
+      "name": "Emperor Tamarin",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/468460285_969596305196158_3135289495997651628_n.jpg?v=1791558177&width=360"
+    },
+    {
+      "name": "Ferret",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/Animal_Portraits_11_03_2026_Web_0100.jpg?v=1795039186&width=360"
+    },
+    {
+      "name": "Fossa",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/g_YZkogQ.jpg?v=1792213036&width=360"
+    },
+    {
+      "name": "Hartmann's Mountain Zebra",
+      "emoji": "🦓",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/Yj0zyWHg.jpg?v=1791560156&width=360"
+    },
+    {
+      "name": "Long-Tailed Chinchilla",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/DSC_6470.jpg?v=1791563157&width=360"
+    },
+    {
+      "name": "Masai Giraffe",
+      "emoji": "🦒",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/P8O5B27g.jpg?v=1794590829&width=360"
+    },
+    {
+      "name": "Nigerian Dwarf Goat",
+      "emoji": "🐐",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/DSC_6627.jpg?v=1791563429&width=360"
+    },
+    {
+      "name": "Nubian Goat",
+      "emoji": "🐐",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/hops.jpg?v=1791563577&width=360"
+    },
+    {
+      "name": "Orangutan",
+      "emoji": "🦧",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/DSC_1587.jpg?v=1791558022&width=360"
+    },
+    {
+      "name": "Prehensile-Tailed Porcupine",
+      "emoji": "🦔",
+      "category": "Mammals"
+    },
+    {
+      "name": "Red Kangaroo",
+      "emoji": "🦘",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/5Qd8SmrQ.jpg?v=1791560392&width=360"
+    },
+    {
+      "name": "Southern 3-Banded Armadillo",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/DSC_6666.jpg?v=1791563398&width=360"
+    },
+    {
+      "name": "Western Grey Kangaroo",
+      "emoji": "🦘",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/A0rF2J3A.jpg?v=1791561475&width=360"
+    },
+    {
+      "name": "Western Tufted Deer",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/t8nMDpvQ.jpg?v=1795391899&width=360"
+    },
+    {
+      "name": "White-Handed Gibbon",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://racinezoo.org/cdn/shop/files/raQQenEw.jpg?v=1791560318&width=360"
+    },
+    {
+      "name": "Fennec Fox",
+      "emoji": "🦊",
+      "category": "Mammals"
+    },
+    {
+      "name": "African Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://racinezoo.org/cdn/shop/files/DuCEzqgg.jpg?v=1794583783&width=360"
+    },
+    {
+      "name": "Bald Eagle",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://racinezoo.org/cdn/shop/files/515504884_1133043552184765_7232130783878081129_n.jpg?v=1791559682&width=360"
+    },
+    {
+      "name": "Budgerigar",
+      "emoji": "🐦",
+      "category": "Birds"
+    },
+    {
+      "name": "Emu",
+      "emoji": "🐦",
+      "category": "Birds"
+    },
+    {
+      "name": "Great Horned Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://racinezoo.org/cdn/shop/files/6848d382-1fae-4493-a6cf-d1ec014ccf87.jpg?v=1791559954&width=360"
+    },
+    {
+      "name": "Red-Tailed Hawk",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://racinezoo.org/cdn/shop/files/77zO9pOQ.jpg?v=1791561660&width=360"
+    },
+    {
+      "name": "Tawny Frogmouth",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://racinezoo.org/cdn/shop/files/BTL1u4Pw.jpg?v=1790966802&width=360"
+    },
+    {
+      "name": "White Umbrella Cockatoo",
+      "emoji": "🦜",
+      "category": "Birds",
+      "image": "https://racinezoo.org/cdn/shop/files/2MuvKWGQ.jpg?v=1790964555&width=360"
+    },
+    {
+      "name": "Yellow-Crowned Amazon",
+      "emoji": "🦜",
+      "category": "Birds",
+      "image": "https://racinezoo.org/cdn/shop/files/yNJpMkcA.jpg?v=1791561270&width=360"
+    },
+    {
+      "name": "African Spurred Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/uIsX_yCA.jpg?v=1790964442&width=360"
+    },
+    {
+      "name": "Amazon Tree Boa",
+      "emoji": "🐍",
+      "category": "Reptiles"
+    },
+    {
+      "name": "Ball Python",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/Animal_Portraits_11_03_2026_Web_0027.jpg?v=1795039048&width=360"
+    },
+    {
+      "name": "Blanding's Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles"
+    },
+    {
+      "name": "Inland Bearded Dragon",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/Animal_Portraits_11_03_2026_Web_0024.jpg?v=1795039158&width=360"
+    },
+    {
+      "name": "Leopard Gecko",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/Animal_Portraits_11_03_2026_Web_0066.jpg?v=1795039020&width=360"
+    },
+    {
+      "name": "New Caledonia Giant Gecko",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/NIMAEYPw.jpg?v=1795192508&width=360"
+    },
+    {
+      "name": "Ornate Box Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/DSC_0303.jpg?v=1791563884&width=360"
+    },
+    {
+      "name": "Prehensile-Tailed Skink",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/M_umqF8g.jpg?v=1791561298&width=360"
+    },
+    {
+      "name": "Red Tegu",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/Animal_Portraits_11_03_2026_Web_0090.jpg?v=1795039245&width=360"
+    },
+    {
+      "name": "Red Cornsnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/MGhejeg.jpg?v=1790963992&width=360"
+    },
+    {
+      "name": "Rough-Scaled Plated Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/UCIbVJsw.jpg?v=1790966300&width=360"
+    },
+    {
+      "name": "Spiny-Tailed Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://racinezoo.org/cdn/shop/files/hjpdfw5w.jpg?v=1791561159&width=360"
+    },
+    {
+      "name": "Colorado River Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://racinezoo.org/cdn/shop/files/488618304_1061974082625046_6286367635779569240_n.jpg?v=1791561985&width=360"
+    },
+    {
+      "name": "Milk Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://racinezoo.org/cdn/shop/files/616rbnMg.jpg?v=1790964476&width=360"
+    },
+    {
+      "name": "Mbuna Cichlid",
+      "emoji": "🐟",
+      "category": "Fish",
+      "image": "https://racinezoo.org/cdn/shop/files/aIjgmRrA.jpg?v=1790966136&width=360"
+    },
+    {
+      "name": "Brazilian Salmon Pink Tarantula",
+      "emoji": "🕷️",
+      "category": "Invertebrates"
+    },
+    {
+      "name": "Madagascar Hissing Cockroach",
+      "emoji": "🪳",
+      "category": "Invertebrates",
+      "image": "https://racinezoo.org/cdn/shop/files/lvHoNCMA.jpg?v=1790966011&width=360"
+    },
+    {
+      "name": "Asian Forest Scorpion",
+      "emoji": "🦂",
+      "category": "Invertebrates",
+      "image": "https://racinezoo.org/cdn/shop/files/Animal_Portraits_11_03_2026_Web_0049.jpg?v=1795039107&width=360"
+    }
+  ],
+  "image": "https://racinezoo.org/cdn/shop/files/8rFa2E5A.jpg?v=1791560401&width=360"
+}

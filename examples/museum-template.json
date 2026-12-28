@@ -1,0 +1,67 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "example-natural-history-museum",
+  "name": "Example Natural History Museum",
+  "type": "museum",
+  "location": {
+    "city": "Your City",
+    "region": "ST",
+    "country": "US"
+  },
+  "website": "https://example.org/museum",
+  "description": "Copy this template into venues/<your-venue-slug>.json and replace the items with real exhibits from your local museum.",
+  "emoji": "🏛️",
+  "itemLabel": {
+    "singular": "exhibit",
+    "plural": "exhibits"
+  },
+  "theme": {
+    "primary": "#2e2a72",
+    "accent": "#4338ca",
+    "surface": "#eef2ff"
+  },
+  "bingo": {
+    "title": "MUSEUM EXPLORER BINGO",
+    "freeSpace": {
+      "label": "FREE SPACE",
+      "emoji": "🏛️"
+    },
+    "instructions": [
+      "Explore the galleries and spot each exhibit on your card",
+      "Cross off an exhibit once your group finds it",
+      "Get 5 in a row (across, down, or diagonal) to call BINGO!",
+      "The FREE space in the center is already marked for you"
+    ]
+  },
+  "metadata": {
+    "sourceUrl": "https://example.org/museum/exhibits",
+    "lastVerified": "2026-12-27",
+    "contributors": ["your-github-username"]
+  },
+  "items": [
+    { "name": "Tyrannosaurus Rex Skeleton", "emoji": "🦖", "category": "Dinosaurs", "area": "Fossil Hall" },
+    { "name": "Triceratops Skull", "emoji": "🦕", "category": "Dinosaurs", "area": "Fossil Hall" },
+    { "name": "Woolly Mammoth", "emoji": "🦣", "category": "Ice Age", "area": "Fossil Hall" },
+    { "name": "Saber-Toothed Cat", "emoji": "🐯", "category": "Ice Age" },
+    { "name": "Ammonite Fossil", "emoji": "🐚", "category": "Fossils" },
+    { "name": "Trilobite", "emoji": "🪲", "category": "Fossils" },
+    { "name": "Amber with Insect", "emoji": "🟠", "category": "Fossils" },
+    { "name": "Iron Meteorite", "emoji": "☄️", "category": "Space & Earth" },
+    { "name": "Moon Rock", "emoji": "🌕", "category": "Space & Earth" },
+    { "name": "Amethyst Geode", "emoji": "💎", "category": "Gems & Minerals" },
+    { "name": "Gold Nugget", "emoji": "🪙", "category": "Gems & Minerals" },
+    { "name": "Fluorescent Mineral", "emoji": "✨", "category": "Gems & Minerals" },
+    { "name": "Volcanic Basalt", "emoji": "🌋", "category": "Space & Earth" },
+    { "name": "Egyptian Sarcophagus", "emoji": "🏺", "category": "Ancient Worlds" },
+    { "name": "Hieroglyphic Tablet", "emoji": "📜", "category": "Ancient Worlds" },
+    { "name": "Roman Coin", "emoji": "🪙", "category": "Ancient Worlds" },
+    { "name": "Greek Amphora", "emoji": "🏺", "category": "Ancient Worlds" },
+    { "name": "Blue Whale Model", "emoji": "🐋", "category": "Ocean Life" },
+    { "name": "Giant Squid", "emoji": "🦑", "category": "Ocean Life" },
+    { "name": "Coral Reef Diorama", "emoji": "🪸", "category": "Ocean Life" },
+    { "name": "Great White Shark Jaw", "emoji": "🦈", "category": "Ocean Life" },
+    { "name": "Monarch Butterfly Display", "emoji": "🦋", "category": "Biodiversity" },
+    { "name": "Giant Sequoia Slice", "emoji": "🌲", "category": "Biodiversity" },
+    { "name": "Bald Eagle Mount", "emoji": "🦅", "category": "Biodiversity" }
+  ]
+}

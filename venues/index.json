@@ -1,0 +1,88 @@
+{
+  "generatedBy": "scripts/validate-venues.mjs",
+  "venues": [
+    {
+      "id": "kenosha-public-museums",
+      "name": "Kenosha Public Museums",
+      "type": "museum",
+      "location": {
+        "city": "Kenosha",
+        "region": "WI",
+        "country": "US"
+      },
+      "emoji": "🏛️",
+      "description": "Kenosha's three lakefront Smithsonian-affiliate museums: Kenosha Public Museum, Dinosaur Discovery Museum, and Civil War Museum.",
+      "itemCount": 34,
+      "imageCount": 0,
+      "categories": [
+        "Art & Special Exhibits",
+        "Civil War Museum",
+        "Dinosaur Discovery Museum",
+        "Kenosha Public Museum"
+      ],
+      "itemLabel": {
+        "singular": "exhibit",
+        "plural": "exhibits"
+      },
+      "path": "venues/kenosha-public-museums.json"
+    },
+    {
+      "id": "milwaukee-county-zoo",
+      "name": "Milwaukee County Zoo",
+      "type": "zoo",
+      "location": {
+        "city": "Milwaukee",
+        "region": "WI",
+        "country": "US"
+      },
+      "emoji": "🐘",
+      "description": "190-acre zoo in Milwaukee featuring big cats, primates, aquatic habitats, farm animals, birds, and reptiles.",
+      "itemCount": 109,
+      "imageCount": 105,
+      "categories": [
+        "Amphibians",
+        "Aquatic",
+        "Birds",
+        "Farm",
+        "Invertebrates",
+        "Mammals",
+        "Primates",
+        "Reptiles"
+      ],
+      "itemLabel": {
+        "singular": "animal",
+        "plural": "animals"
+      },
+      "path": "venues/milwaukee-county-zoo.json",
+      "image": "https://milwaukeezoo.org/wp-content/uploads/BigCats_SnowLeopard_Orya-300x169.jpg"
+    },
+    {
+      "id": "racine-zoo",
+      "name": "Racine Zoo",
+      "type": "zoo",
+      "location": {
+        "city": "Racine",
+        "region": "WI",
+        "country": "US"
+      },
+      "emoji": "🦁",
+      "description": "Lakefront zoo along Lake Michigan featuring mammals, birds, reptiles, amphibians, fish, and invertebrates.",
+      "itemCount": 55,
+      "imageCount": 47,
+      "categories": [
+        "Amphibians",
+        "Birds",
+        "Fish",
+        "Invertebrates",
+        "Mammals",
+        "Reptiles"
+      ],
+      "itemLabel": {
+        "singular": "animal",
+        "plural": "animals"
+      },
+      "path": "venues/racine-zoo.json",
+      "image": "https://racinezoo.org/cdn/shop/files/8rFa2E5A.jpg?v=1791560401&width=360"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "kenosha-public-museums",
+  "name": "Kenosha Public Museums",
+  "type": "museum",
+  "location": {
+    "city": "Kenosha",
+    "region": "WI",
+    "country": "US"
+  },
+  "website": "https://museums.kenosha.org/",
+  "description": "Kenosha's three lakefront Smithsonian-affiliate museums: Kenosha Public Museum, Dinosaur Discovery Museum, and Civil War Museum.",
+  "emoji": "🏛️",
+  "itemLabel": {
+    "singular": "exhibit",
+    "plural": "exhibits"
+  },
+  "theme": {
+    "primary": "#2e2a72",
+    "accent": "#4338ca",
+    "surface": "#eef2ff"
+  },
+  "bingo": {
+    "title": "KENOSHA MUSEUMS BINGO",
+    "freeSpace": {
+      "label": "FREE SPACE",
+      "emoji": "🏛️"
+    },
+    "instructions": [
+      "Explore the Kenosha Public Museum, Dinosaur Discovery Museum, or Civil War Museum",
+      "Mark off each exhibit or gallery highlight as you spot it",
+      "Try to get 5 in a row (horizontal, vertical, or diagonal)",
+      "Filter by category to play inside a single museum building!"
+    ]
+  },
+  "metadata": {
+    "sourceUrl": "https://museums.kenosha.org/kenosha-public-museum/exhibitions/ongoing-exhibits",
+    "lastVerified": "2026-12-28",
+    "contributors": ["goldsziggy"]
+  },
+  "items": [
+    {
+      "name": "Schaefer Mammoth Replica",
+      "emoji": "🦣",
+      "category": "Kenosha Public Museum",
+      "area": "The Wisconsin Story (1st Floor)",
+      "hint": "Excavated in Paris, WI — one of the oldest mammoth sites east of the Mississippi"
+    },
+    {
+      "name": "Hebior Mammoth Replica",
+      "emoji": "🦣",
+      "category": "Kenosha Public Museum",
+      "area": "The Wisconsin Story (1st Floor)",
+      "hint": "Life-size replica of the largest, most complete mammoth excavated in North America"
+    },
+    {
+      "name": "Mud Lake Mammoth",
+      "emoji": "🦴",
+      "category": "Kenosha Public Museum",
+      "area": "Mammoths at the Museum (1st Floor)"
+    },
+    {
+      "name": "Fenske Mastodon",
+      "emoji": "🦴",
+      "category": "Kenosha Public Museum",
+      "area": "Mammoths at the Museum (1st Floor)"
+    },
+    {
+      "name": "Paleo-Indian Stone Tools",
+      "emoji": "🪨",
+      "category": "Kenosha Public Museum",
+      "area": "Mammoths at the Museum (1st Floor)"
+    },
+    {
+      "name": "Ancient Tropical Coral Reef",
+      "emoji": "🪸",
+      "category": "Kenosha Public Museum",
+      "area": "The Wisconsin Story (1st Floor)",
+      "hint": "425 million years ago when Kenosha sat beneath a shallow tropical sea"
+    },
+    {
+      "name": "Ice Age Glaciers",
+      "emoji": "🧊",
+      "category": "Kenosha Public Museum",
+      "area": "The Wisconsin Story (1st Floor)"
+    },
+    {
+      "name": "Native American Village (1830)",
+      "emoji": "🛶",
+      "category": "Kenosha Public Museum",
+      "area": "The Wisconsin Story (1st Floor)"
+    },
+    {
+      "name": "1600s Cabinet of Curiosity",
+      "emoji": "🔍",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)",
+      "hint": "Features over 500 objects, specimens, artwork, and artifacts"
+    },
+    {
+      "name": "Life-Sized Polar Bear",
+      "emoji": "🐻‍❄️",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)"
+    },
+    {
+      "name": "Wetlands Ecosystem",
+      "emoji": "🦆",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)"
+    },
+    {
+      "name": "Grasslands Ecosystem",
+      "emoji": "🌾",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)"
+    },
+    {
+      "name": "Forest Ecosystem",
+      "emoji": "🌲",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)"
+    },
+    {
+      "name": "Polar Ecosystem",
+      "emoji": "❄️",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)"
+    },
+    {
+      "name": "Arid Desert Ecosystem",
+      "emoji": "🌵",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)"
+    },
+    {
+      "name": "Water Ecosystem",
+      "emoji": "🌊",
+      "category": "Kenosha Public Museum",
+      "area": "From Curiosity to Science (2nd Floor)"
+    },
+    {
+      "name": "Wisconsin Art Collection",
+      "emoji": "🖼️",
+      "category": "Art & Special Exhibits",
+      "area": "Kenosha Public Museum"
+    },
+    {
+      "name": "Big Bugs: Arthropods at Large",
+      "emoji": "🦋",
+      "category": "Art & Special Exhibits",
+      "area": "Touhey Gallery"
+    },
+    {
+      "name": "Around the World in 90 Years",
+      "emoji": "🌍",
+      "category": "Art & Special Exhibits",
+      "area": "Ruble Gallery",
+      "hint": "Kenosha Public Museum 90th Anniversary Exhibition"
+    },
+    {
+      "name": "Mosaic Kenosha Art",
+      "emoji": "🎨",
+      "category": "Art & Special Exhibits",
+      "area": "Treasures Gallery"
+    },
+    {
+      "name": "Tyrannosaurus rex Skeleton",
+      "emoji": "🦖",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Gallery"
+    },
+    {
+      "name": "Allosaurus Cast",
+      "emoji": "🦖",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Gallery"
+    },
+    {
+      "name": "Ceratosaurus Replica",
+      "emoji": "🦖",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Gallery"
+    },
+    {
+      "name": "Gallimimus Replica",
+      "emoji": "🦕",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Gallery"
+    },
+    {
+      "name": "Little Clint (Baby T. rex)",
+      "emoji": "🥚",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Level",
+      "hint": "3-year-old Tyrannosaurus rex excavated in Montana"
+    },
+    {
+      "name": "Winging It: Dinosaurs to Birds",
+      "emoji": "🪶",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Gallery",
+      "hint": "Traces the theropod family tree to modern birds"
+    },
+    {
+      "name": "Fossil Prep Lab Window",
+      "emoji": "🔬",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Lower Level",
+      "hint": "Carthage Institute of Paleontology Lab"
+    },
+    {
+      "name": "Dinosaur Field Report Dig",
+      "emoji": "⛏️",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Level"
+    },
+    {
+      "name": "Mesozoic Soundscape",
+      "emoji": "🔊",
+      "category": "Dinosaur Discovery Museum",
+      "area": "Main Gallery",
+      "hint": "Listen to environmental and animal sounds from the Age of Dinosaurs"
+    },
+    {
+      "name": "The Fiery Trial Gallery",
+      "emoji": "📜",
+      "category": "Civil War Museum",
+      "area": "First Floor",
+      "hint": "Stories of the seven Upper Midwest states during the Civil War"
+    },
+    {
+      "name": "Seeing the Elephant 360° Film",
+      "emoji": "🎬",
+      "category": "Civil War Museum",
+      "area": "The Fiery Trial"
+    },
+    {
+      "name": "Veterans Memorial Gallery",
+      "emoji": "🎖️",
+      "category": "Civil War Museum",
+      "area": "First Floor",
+      "hint": "Civil War soldiers gathered around a twilight campfire"
+    },
+    {
+      "name": "Underground Railroad Stories",
+      "emoji": "🧭",
+      "category": "Civil War Museum",
+      "area": "The Fiery Trial"
+    },
+    {
+      "name": "Talking History Mannequins",
+      "emoji": "🎭",
+      "category": "Civil War Museum",
+      "area": "The Fiery Trial"
+    }
+  ]
+}
