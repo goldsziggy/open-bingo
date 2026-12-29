@@ -62,7 +62,6 @@ const dom = {
   brandHomeLink: document.getElementById("brandHomeLink"),
   brandIcon: document.getElementById("brandIcon"),
   siteTitle: document.getElementById("siteTitle"),
-  siteTagline: document.getElementById("siteTagline"),
   themeSelect: document.getElementById("themeSelect"),
   coffeeButton: document.getElementById("coffeeButton"),
   contributeLink: document.getElementById("contributeLink"),
@@ -75,11 +74,9 @@ const dom = {
   requestView: document.getElementById("requestView"),
 
   // Explorer
-  heroRequestBtn: document.getElementById("heroRequestBtn"),
   emptyRequestBtn: document.getElementById("emptyRequestBtn"),
-  bannerRequestBtn: document.getElementById("bannerRequestBtn"),
+  footerRequestBtn: document.getElementById("footerRequestBtn"),
   venueSearch: document.getElementById("venueSearch"),
-  typePills: document.getElementById("typePills"),
   explorerSummary: document.getElementById("explorerSummary"),
   venueCardGrid: document.getElementById("venueCardGrid"),
   explorerEmpty: document.getElementById("explorerEmpty"),
@@ -266,10 +263,15 @@ function syncUrlState() {
 }
 
 function setView(viewName, { syncUrl = true } = {}) {
+  clearGlobalError();
   state.view = viewName;
   dom.exploreView.hidden = viewName !== "explore";
   dom.builderView.hidden = viewName !== "builder";
   dom.requestView.hidden = viewName !== "request";
+
+  if (viewName !== "builder" && dom.brandIcon) {
+    dom.brandIcon.textContent = "B";
+  }
 
   dom.navTabs.forEach((tab) => {
     const active = tab.dataset.nav === viewName;
@@ -288,128 +290,71 @@ function setView(viewName, { syncUrl = true } = {}) {
 
 /* ==================== EXPLORER VIEW ==================== */
 
-function renderTypePills() {
-  const types = Array.from(new Set(state.manifest.map((v) => v.type))).sort();
-  const fragment = document.createDocumentFragment();
-
-  const makePill = (typeValue, label) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "pill-btn";
-    const active = state.exploreType === typeValue;
-    btn.classList.toggle("is-active", active);
-    btn.setAttribute("aria-pressed", String(active));
-    btn.textContent = label;
-    btn.addEventListener("click", () => {
-      state.exploreType = typeValue;
-      renderExplorer();
-    });
-    return btn;
-  };
-
-  fragment.appendChild(makePill("all", `All (${state.manifest.length})`));
-  for (const type of types) {
-    const defaults = VENUE_TYPE_DEFAULTS[type] || VENUE_TYPE_DEFAULTS.other;
-    const count = state.manifest.filter((v) => v.type === type).length;
-    fragment.appendChild(makePill(type, `${defaults.emoji} ${defaults.label} (${count})`));
-  }
-
-  dom.typePills.replaceChildren(fragment);
-}
-
 function renderExplorer() {
-  renderTypePills();
-
   const visible = filterVenuesCatalog(state.manifest, {
     query: state.exploreQuery,
     type: state.exploreType,
   });
 
   const totalItems = visible.reduce((sum, v) => sum + (v.itemCount || 0), 0);
-  dom.explorerSummary.textContent = `Showing ${visible.length} of ${state.manifest.length} venues • ${totalItems} verified bingo squares`;
+  if (dom.explorerSummary) {
+    dom.explorerSummary.textContent = `Showing ${visible.length} of ${state.manifest.length} venues with ${totalItems} bingo squares.`;
+  }
 
   dom.explorerEmpty.hidden = visible.length > 0;
   const fragment = document.createDocumentFragment();
 
   for (const venue of visible) {
     const defaults = VENUE_TYPE_DEFAULTS[venue.type] || VENUE_TYPE_DEFAULTS.other;
-    const card = document.createElement("article");
-    card.className = "venue-card";
+    const plural = venue.itemLabel?.plural || defaults.itemLabel.plural;
+    const locationText = formatLocation(venue.location);
+    const metaText = locationText
+      ? `${locationText} · ${venue.itemCount} ${plural}`
+      : `${venue.itemCount} ${plural}`;
 
-    const media = document.createElement("div");
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = "venue-card";
+    card.setAttribute("aria-label", `${venue.name}, ${metaText}. Play or print bingo.`);
+    card.addEventListener("click", () => openVenueInBuilder(venue.id, "play"));
+
+    const media = document.createElement("span");
     media.className = "venue-card-media";
     populatePhotoWithEmojiFallback(media, {
       image: venue.image || "",
-      imageAlt: venue.name,
+      imageAlt: "",
       emoji: venue.emoji || defaults.emoji,
     });
 
-    const badges = document.createElement("div");
-    badges.className = "venue-card-badges";
-
-    const typeBadge = document.createElement("span");
-    typeBadge.className = "card-badge";
-    typeBadge.textContent = `${defaults.emoji} ${defaults.label}`;
-    badges.appendChild(typeBadge);
-
-    if (venue.imageCount > 0) {
-      const photoBadge = document.createElement("span");
-      photoBadge.className = "card-badge";
-      photoBadge.textContent = `🖼️ ${venue.imageCount} photos`;
-      badges.appendChild(photoBadge);
-    }
-    media.appendChild(badges);
-
-    const body = document.createElement("div");
+    const body = document.createElement("span");
     body.className = "venue-card-body";
 
-    const headerGroup = document.createElement("div");
-    const h3 = document.createElement("h3");
-    h3.className = "venue-card-title";
-    h3.textContent = venue.name;
+    const headerGroup = document.createElement("span");
+    headerGroup.className = "venue-card-heading";
 
-    const loc = document.createElement("p");
-    loc.className = "venue-card-loc";
-    const plural = venue.itemLabel?.plural || defaults.itemLabel.plural;
-    loc.textContent = `${formatLocation(venue.location)} • ${venue.itemCount} ${plural}`;
-    headerGroup.append(h3, loc);
+    const title = document.createElement("span");
+    title.className = "venue-card-title";
+    title.textContent = venue.name;
 
-    const desc = document.createElement("p");
-    desc.className = "venue-card-desc";
-    desc.textContent = venue.description || `Explore ${venue.itemCount} ${plural} across ${venue.name}.`;
+    const meta = document.createElement("span");
+    meta.className = "venue-card-loc";
+    meta.textContent = metaText;
 
-    const tagRow = document.createElement("div");
-    tagRow.className = "venue-card-tags";
-    for (const cat of (venue.categories || []).slice(0, 4)) {
-      const tag = document.createElement("span");
-      tag.className = "mini-tag";
-      tag.textContent = cat;
-      tagRow.appendChild(tag);
-    }
-    if ((venue.categories || []).length > 4) {
-      const more = document.createElement("span");
-      more.className = "mini-tag";
-      more.textContent = `+${venue.categories.length - 4} more`;
-      tagRow.appendChild(more);
-    }
+    headerGroup.append(title, meta);
 
-    const actions = document.createElement("div");
-    actions.className = "venue-card-actions";
+    const footer = document.createElement("span");
+    footer.className = "venue-card-footer";
 
-    const playBtn = document.createElement("button");
-    playBtn.type = "button";
-    playBtn.className = "btn btn-primary btn-sm";
-    playBtn.textContent = "📱 Play Live";
-    playBtn.addEventListener("click", () => openVenueInBuilder(venue.id, "play"));
+    const actionLabel = document.createElement("span");
+    actionLabel.textContent = "Play or print";
 
-    const printBtn = document.createElement("button");
-    printBtn.type = "button";
-    printBtn.className = "btn btn-secondary btn-sm";
-    printBtn.textContent = "🖨️ Print Packet";
-    printBtn.addEventListener("click", () => openVenueInBuilder(venue.id, "print"));
+    const arrow = document.createElement("span");
+    arrow.className = "venue-card-arrow";
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.textContent = "→";
 
-    actions.append(playBtn, printBtn);
-    body.append(headerGroup, desc, tagRow, actions);
+    footer.append(actionLabel, arrow);
+    body.append(headerGroup, footer);
     card.append(media, body);
     fragment.appendChild(card);
   }
@@ -1091,16 +1036,18 @@ async function loadSiteConfig() {
     if (typeof config.siteName === "string" && config.siteName.trim()) {
       dom.siteTitle.textContent = config.siteName.trim();
     }
-    if (typeof config.tagline === "string" && config.tagline.trim()) {
-      dom.siteTagline.textContent = config.tagline.trim();
-    }
-    if (isValidHttpUrl(config.contributeUrl)) {
+    if (dom.contributeLink && isValidHttpUrl(config.contributeUrl)) {
       dom.contributeLink.href = config.contributeUrl;
     }
-    if (config.supportLink && isValidHttpUrl(config.supportLink.url)) {
-      dom.coffeeButton.href = config.supportLink.url;
-    } else if (config.supportLink === null) {
-      dom.coffeeButton.hidden = true;
+    if (dom.coffeeButton) {
+      if (config.supportLink && isValidHttpUrl(config.supportLink.url)) {
+        dom.coffeeButton.href = config.supportLink.url;
+        if (typeof config.supportLink.label === "string" && config.supportLink.label.trim()) {
+          dom.coffeeButton.textContent = config.supportLink.label.trim();
+        }
+      } else if (config.supportLink === null) {
+        dom.coffeeButton.hidden = true;
+      }
     }
   } catch {
     // Non-fatal: defaults remain active.
@@ -1132,7 +1079,7 @@ function wireEvents() {
     });
   });
 
-  [dom.heroRequestBtn, dom.emptyRequestBtn, dom.bannerRequestBtn].forEach((btn) => {
+  [dom.emptyRequestBtn, dom.footerRequestBtn].filter(Boolean).forEach((btn) => {
     btn.addEventListener("click", () => {
       if (state.exploreQuery.trim() && !dom.reqVenueName.value.trim()) {
         dom.reqVenueName.value = state.exploreQuery.trim();
