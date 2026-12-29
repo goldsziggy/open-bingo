@@ -8,6 +8,7 @@ export const DEFAULT_GRID_SIZE = 5;
 export const MIN_VENUE_ITEMS = 24;
 export const MIN_SHEET_COUNT = 1;
 export const MAX_SHEET_COUNT = 40;
+export const DEFAULT_CATALOG_PAGE_SIZE = 18;
 
 export const VENUE_TYPES = Object.freeze([
   "zoo",
@@ -409,30 +410,128 @@ export function normalizeVenue(raw) {
 }
 
 /**
- * Filter venue manifest entries by search query and venue type for the Explorer view.
+ * Precompute normalized lowercase search fields once per venue so filtering
+ * thousands of locations stays fast on every keystroke.
  */
-export function filterVenuesCatalog(venues, { query = "", type = "all" } = {}) {
-  const q = String(query).trim().toLowerCase();
-  return venues.filter((venue) => {
-    if (type && type !== "all" && venue.type !== type) {
-      return false;
-    }
-    if (!q) return true;
+export function createVenueSearchIndex(venues) {
+  if (!Array.isArray(venues)) return [];
+  return venues.map((venue) => {
     const defaults = VENUE_TYPE_DEFAULTS[venue.type] || VENUE_TYPE_DEFAULTS.other;
-    const haystack = [
-      venue.name,
-      venue.type,
-      defaults.label,
-      venue.description || "",
+    const nameLower = String(venue.name || "").toLowerCase();
+    const locationLower = [
       venue.location?.city || "",
       venue.location?.region || "",
       venue.location?.country || "",
-      ...(venue.categories || []),
     ]
       .join(" ")
       .toLowerCase();
-    return haystack.includes(q);
+    const searchText = [
+      nameLower,
+      String(venue.type || "").toLowerCase(),
+      String(defaults.label || "").toLowerCase(),
+      String(venue.description || "").toLowerCase(),
+      locationLower,
+      ...(venue.categories || []).map((c) => String(c).toLowerCase()),
+    ].join(" ");
+
+    return {
+      venue,
+      type: venue.type || "other",
+      nameLower,
+      locationLower,
+      searchText,
+    };
   });
+}
+
+/**
+ * Filter and lightly rank a precomputed venue search index.
+ * Multi-word queries require all tokens to match across any indexed field.
+ */
+export function searchIndexedVenues(index, { query = "", type = "all" } = {}) {
+  if (!Array.isArray(index) || index.length === 0) return [];
+  const normalizedQuery = String(query).trim().toLowerCase();
+  const filterByType = Boolean(type && type !== "all");
+
+  if (!normalizedQuery) {
+    if (!filterByType) {
+      return index.map((entry) => entry.venue);
+    }
+    const matches = [];
+    for (const entry of index) {
+      if (entry.type === type) {
+        matches.push(entry.venue);
+      }
+    }
+    return matches;
+  }
+
+  const tokens = normalizedQuery.split(/\s+/).filter(Boolean);
+  const rank0 = []; // Name starts with query
+  const rank1 = []; // Name contains query
+  const rank2 = []; // City/region/country contains query
+  const rank3 = []; // Other multi-field/category/description match
+
+  for (const entry of index) {
+    if (filterByType && entry.type !== type) continue;
+
+    let allMatch = true;
+    for (const token of tokens) {
+      if (!entry.searchText.includes(token)) {
+        allMatch = false;
+        break;
+      }
+    }
+    if (!allMatch) continue;
+
+    if (entry.nameLower.startsWith(normalizedQuery)) {
+      rank0.push(entry.venue);
+    } else if (entry.nameLower.includes(normalizedQuery)) {
+      rank1.push(entry.venue);
+    } else if (entry.locationLower.includes(normalizedQuery)) {
+      rank2.push(entry.venue);
+    } else {
+      rank3.push(entry.venue);
+    }
+  }
+
+  return [...rank0, ...rank1, ...rank2, ...rank3];
+}
+
+/**
+ * Filter venue manifest entries by search query and venue type for the Explorer view.
+ */
+export function filterVenuesCatalog(venues, { query = "", type = "all" } = {}) {
+  return searchIndexedVenues(createVenueSearchIndex(venues), { query, type });
+}
+
+/**
+ * Slice a catalog array into incremental pages for lazy DOM rendering.
+ */
+export function paginateCatalog(
+  items,
+  { offset = 0, limit = DEFAULT_CATALOG_PAGE_SIZE } = {},
+) {
+  const list = Array.isArray(items) ? items : [];
+  const total = list.length;
+  const safeLimit =
+    Number.isInteger(limit) && limit > 0 ? limit : DEFAULT_CATALOG_PAGE_SIZE;
+  const safeOffset =
+    Number.isInteger(offset) && offset > 0 ? Math.min(offset, total) : 0;
+
+  const slice = list.slice(safeOffset, safeOffset + safeLimit);
+  const nextOffset = safeOffset + slice.length;
+
+  return {
+    items: slice,
+    offset: safeOffset,
+    limit: safeLimit,
+    nextOffset,
+    renderedCount: nextOffset,
+    total,
+    hasMore: nextOffset < total,
+    remaining: Math.max(0, total - nextOffset),
+  };
 }
 
 /**

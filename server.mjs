@@ -2,10 +2,14 @@ import http from "node:http";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { gzip } from "node:zlib";
+import { promisify } from "node:util";
 
+const gzipAsync = promisify(gzip);
 const ROOT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 8080;
 const HOST = "0.0.0.0";
+const MIN_GZIP_BYTES = 1024;
 
 const MIME_TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -23,6 +27,8 @@ const MIME_TYPES = {
   ".woff": "font/woff",
   ".woff2": "font/woff2",
 };
+
+const COMPRESSIBLE_EXTS = new Set([".html", ".css", ".js", ".json", ".svg", ".txt"]);
 
 const BLOCKED_TOP_LEVEL = new Set([
   "scripts",
@@ -73,7 +79,7 @@ function resolveStaticPath(urlPath) {
     return { status: 404 };
   }
 
-  return { status: 200, filePath, contentType };
+  return { status: 200, filePath, contentType, compressible: COMPRESSIBLE_EXTS.has(ext) };
 }
 
 const server = http.createServer(async (req, res) => {
@@ -101,15 +107,30 @@ const server = http.createServer(async (req, res) => {
       return;
     }
 
-    const body = await fs.readFile(resolved.filePath);
-    res.writeHead(200, {
+    const rawBody = await fs.readFile(resolved.filePath);
+    const acceptEncoding = String(req.headers["accept-encoding"] || "");
+    const shouldGzip =
+      resolved.compressible &&
+      rawBody.length >= MIN_GZIP_BYTES &&
+      /\bgzip\b/i.test(acceptEncoding);
+
+    const body = shouldGzip ? await gzipAsync(rawBody) : rawBody;
+    const headers = {
       "Content-Type": resolved.contentType,
       "Content-Length": body.length,
       "X-Content-Type-Options": "nosniff",
       "Cache-Control": resolved.filePath.endsWith(".html")
         ? "no-cache"
         : "public, max-age=300",
-    });
+    };
+    if (resolved.compressible) {
+      headers.Vary = "Accept-Encoding";
+    }
+    if (shouldGzip) {
+      headers["Content-Encoding"] = "gzip";
+    }
+
+    res.writeHead(200, headers);
     if (req.method === "HEAD") {
       res.end();
     } else {
