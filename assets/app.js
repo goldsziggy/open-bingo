@@ -1,11 +1,12 @@
 import {
+  DEFAULT_CATALOG_PAGE_SIZE,
   DEFAULT_GRID_SIZE,
   MAX_SHEET_COUNT,
   MIN_SHEET_COUNT,
   VENUE_TYPE_DEFAULTS,
   buildVenueRequestIssueUrl,
+  createVenueSearchIndex,
   filterItemsByCategories,
-  filterVenuesCatalog,
   formatLocation,
   formatVenueRequestMarkdown,
   generateBingoCards,
@@ -15,7 +16,9 @@ import {
   isValidHttpUrl,
   isValidImageUrl,
   normalizeVenue,
+  paginateCatalog,
   parseSheetCount,
+  searchIndexedVenues,
   validateVenueData,
   validateVenueRequestForm,
 } from "./bingo-engine.js";
@@ -25,12 +28,22 @@ const SITE_CONFIG_URL = "assets/site-config.json";
 const STORAGE_PREFIX = "openbingo:play:v1:";
 const THEME_STORAGE_KEY = "openbingo:theme:v1";
 const VALID_THEMES = new Set(["field-guide", "stickerbook", "editorial"]);
+const MAX_VENUE_CACHE_ENTRIES = 50;
+const SEARCH_DEBOUNCE_THRESHOLD = 50;
+const SEARCH_DEBOUNCE_MS = 120;
 
 const state = {
   view: "explore", // "explore" | "builder" | "request"
   mode: "play", // "play" | "print"
   theme: "field-guide",
   manifest: [],
+  manifestById: new Map(),
+  searchIndex: [],
+  filteredVenues: [],
+  renderedVenueCount: 0,
+  venueSelectPopulated: false,
+  catalogObserver: null,
+  searchDebounceTimer: null,
   siteConfig: {
     siteName: "Open Bingo",
     defaultTheme: "field-guide",
@@ -41,6 +54,7 @@ const state = {
     printSponsors: { enabled: false, images: [] },
   },
   venueCache: new Map(),
+  venueInFlight: new Map(),
   activeVenue: null,
   exploreQuery: "",
   exploreType: "all",
@@ -79,6 +93,10 @@ const dom = {
   venueSearch: document.getElementById("venueSearch"),
   explorerSummary: document.getElementById("explorerSummary"),
   venueCardGrid: document.getElementById("venueCardGrid"),
+  catalogLoadMore: document.getElementById("catalogLoadMore"),
+  catalogCountLabel: document.getElementById("catalogCountLabel"),
+  loadMoreVenuesBtn: document.getElementById("loadMoreVenuesBtn"),
+  catalogSentinel: document.getElementById("catalogSentinel"),
   explorerEmpty: document.getElementById("explorerEmpty"),
 
   // Builder header
@@ -273,6 +291,12 @@ function setView(viewName, { syncUrl = true } = {}) {
     dom.brandIcon.textContent = "B";
   }
 
+  if (viewName === "explore") {
+    syncCatalogObserver(state.renderedVenueCount < state.filteredVenues.length);
+  } else {
+    disconnectCatalogObserver();
+  }
+
   dom.navTabs.forEach((tab) => {
     const active = tab.dataset.nav === viewName;
     tab.classList.toggle("is-active", active);
@@ -288,78 +312,145 @@ function setView(viewName, { syncUrl = true } = {}) {
   }
 }
 
-/* ==================== EXPLORER VIEW ==================== */
+/* ==================== EXPLORER VIEW (LAZY BATCHED RENDERING) ==================== */
+
+function disconnectCatalogObserver() {
+  if (state.catalogObserver) {
+    state.catalogObserver.disconnect();
+  }
+}
+
+function syncCatalogObserver(hasMore) {
+  if (!hasMore || state.view !== "explore" || !dom.catalogSentinel) {
+    disconnectCatalogObserver();
+    return;
+  }
+  if (typeof IntersectionObserver !== "function") {
+    return;
+  }
+  if (!state.catalogObserver) {
+    state.catalogObserver = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          appendNextVenueBatch();
+        }
+      },
+      { rootMargin: "320px 0px" },
+    );
+  }
+  // Re-observing guarantees an immediate check on very tall viewports.
+  state.catalogObserver.unobserve(dom.catalogSentinel);
+  state.catalogObserver.observe(dom.catalogSentinel);
+}
+
+function buildVenueCardElement(venue) {
+  const defaults = VENUE_TYPE_DEFAULTS[venue.type] || VENUE_TYPE_DEFAULTS.other;
+  const plural = venue.itemLabel?.plural || defaults.itemLabel.plural;
+  const locationText = formatLocation(venue.location);
+  const metaText = locationText
+    ? `${locationText} · ${venue.itemCount} ${plural}`
+    : `${venue.itemCount} ${plural}`;
+
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "venue-card";
+  card.dataset.venueId = venue.id;
+  card.setAttribute("aria-label", `${venue.name}, ${metaText}. Play or print bingo.`);
+
+  const media = document.createElement("span");
+  media.className = "venue-card-media";
+  populatePhotoWithEmojiFallback(media, {
+    image: venue.image || "",
+    imageAlt: "",
+    emoji: venue.emoji || defaults.emoji,
+  });
+
+  const body = document.createElement("span");
+  body.className = "venue-card-body";
+
+  const headerGroup = document.createElement("span");
+  headerGroup.className = "venue-card-heading";
+
+  const title = document.createElement("span");
+  title.className = "venue-card-title";
+  title.textContent = venue.name;
+
+  const meta = document.createElement("span");
+  meta.className = "venue-card-loc";
+  meta.textContent = metaText;
+
+  headerGroup.append(title, meta);
+
+  const footer = document.createElement("span");
+  footer.className = "venue-card-footer";
+
+  const actionLabel = document.createElement("span");
+  actionLabel.textContent = "Play or print";
+
+  const arrow = document.createElement("span");
+  arrow.className = "venue-card-arrow";
+  arrow.setAttribute("aria-hidden", "true");
+  arrow.textContent = "→";
+
+  footer.append(actionLabel, arrow);
+  body.append(headerGroup, footer);
+  card.append(media, body);
+  return card;
+}
+
+function appendNextVenueBatch() {
+  const page = paginateCatalog(state.filteredVenues, {
+    offset: state.renderedVenueCount,
+    limit: DEFAULT_CATALOG_PAGE_SIZE,
+  });
+
+  if (page.items.length > 0) {
+    const fragment = document.createDocumentFragment();
+    for (const venue of page.items) {
+      fragment.appendChild(buildVenueCardElement(venue));
+    }
+    dom.venueCardGrid.appendChild(fragment);
+  }
+
+  state.renderedVenueCount = page.renderedCount;
+
+  if (dom.catalogLoadMore) {
+    dom.catalogLoadMore.hidden = !page.hasMore;
+  }
+  if (dom.catalogCountLabel && page.hasMore) {
+    dom.catalogCountLabel.textContent = `Showing ${page.renderedCount.toLocaleString()} of ${page.total.toLocaleString()} venues`;
+  }
+  if (dom.loadMoreVenuesBtn && page.hasMore) {
+    const nextBatch = Math.min(page.remaining, DEFAULT_CATALOG_PAGE_SIZE);
+    dom.loadMoreVenuesBtn.textContent = `Show ${nextBatch} more`;
+  }
+
+  syncCatalogObserver(page.hasMore);
+}
 
 function renderExplorer() {
-  const visible = filterVenuesCatalog(state.manifest, {
+  const visible = searchIndexedVenues(state.searchIndex, {
     query: state.exploreQuery,
     type: state.exploreType,
   });
 
-  const totalItems = visible.reduce((sum, v) => sum + (v.itemCount || 0), 0);
+  state.filteredVenues = visible;
+  state.renderedVenueCount = 0;
+
   if (dom.explorerSummary) {
-    dom.explorerSummary.textContent = `Showing ${visible.length} of ${state.manifest.length} venues with ${totalItems} bingo squares.`;
+    dom.explorerSummary.textContent = `Showing ${visible.length} of ${state.manifest.length} venues.`;
   }
 
   dom.explorerEmpty.hidden = visible.length > 0;
-  const fragment = document.createDocumentFragment();
+  dom.venueCardGrid.replaceChildren();
 
-  for (const venue of visible) {
-    const defaults = VENUE_TYPE_DEFAULTS[venue.type] || VENUE_TYPE_DEFAULTS.other;
-    const plural = venue.itemLabel?.plural || defaults.itemLabel.plural;
-    const locationText = formatLocation(venue.location);
-    const metaText = locationText
-      ? `${locationText} · ${venue.itemCount} ${plural}`
-      : `${venue.itemCount} ${plural}`;
-
-    const card = document.createElement("button");
-    card.type = "button";
-    card.className = "venue-card";
-    card.setAttribute("aria-label", `${venue.name}, ${metaText}. Play or print bingo.`);
-    card.addEventListener("click", () => openVenueInBuilder(venue.id, "play"));
-
-    const media = document.createElement("span");
-    media.className = "venue-card-media";
-    populatePhotoWithEmojiFallback(media, {
-      image: venue.image || "",
-      imageAlt: "",
-      emoji: venue.emoji || defaults.emoji,
-    });
-
-    const body = document.createElement("span");
-    body.className = "venue-card-body";
-
-    const headerGroup = document.createElement("span");
-    headerGroup.className = "venue-card-heading";
-
-    const title = document.createElement("span");
-    title.className = "venue-card-title";
-    title.textContent = venue.name;
-
-    const meta = document.createElement("span");
-    meta.className = "venue-card-loc";
-    meta.textContent = metaText;
-
-    headerGroup.append(title, meta);
-
-    const footer = document.createElement("span");
-    footer.className = "venue-card-footer";
-
-    const actionLabel = document.createElement("span");
-    actionLabel.textContent = "Play or print";
-
-    const arrow = document.createElement("span");
-    arrow.className = "venue-card-arrow";
-    arrow.setAttribute("aria-hidden", "true");
-    arrow.textContent = "→";
-
-    footer.append(actionLabel, arrow);
-    body.append(headerGroup, footer);
-    card.append(media, body);
-    fragment.appendChild(card);
+  if (visible.length === 0) {
+    if (dom.catalogLoadMore) dom.catalogLoadMore.hidden = true;
+    disconnectCatalogObserver();
+    return;
   }
 
-  dom.venueCardGrid.replaceChildren(fragment);
+  appendNextVenueBatch();
 }
 
 /* ==================== BUILDER & STORAGE ==================== */
@@ -424,7 +515,8 @@ function loadPlayState(venue, gridSize) {
   }
 }
 
-function populateVenueSelect() {
+function ensureVenueSelectPopulated() {
+  if (state.venueSelectPopulated) return;
   const fragment = document.createDocumentFragment();
   for (const venue of state.manifest) {
     const opt = document.createElement("option");
@@ -433,6 +525,7 @@ function populateVenueSelect() {
     fragment.appendChild(opt);
   }
   dom.venueSelect.replaceChildren(fragment);
+  state.venueSelectPopulated = true;
   if (state.activeVenue) {
     dom.venueSelect.value = state.activeVenue.id;
   }
@@ -855,36 +948,63 @@ function regenerateWorkspace({ forceFresh = false } = {}) {
   return true;
 }
 
+function cacheVenueLru(venueId, venue) {
+  if (state.venueCache.has(venueId)) {
+    state.venueCache.delete(venueId);
+  }
+  state.venueCache.set(venueId, venue);
+  while (state.venueCache.size > MAX_VENUE_CACHE_ENTRIES) {
+    const oldestKey = state.venueCache.keys().next().value;
+    state.venueCache.delete(oldestKey);
+  }
+}
+
 async function fetchVenueById(venueId) {
   if (state.venueCache.has(venueId)) {
-    return state.venueCache.get(venueId);
+    const cached = state.venueCache.get(venueId);
+    cacheVenueLru(venueId, cached);
+    return cached;
   }
 
-  const entry = state.manifest.find((v) => v.id === venueId);
+  if (state.venueInFlight.has(venueId)) {
+    return state.venueInFlight.get(venueId);
+  }
+
+  const entry = state.manifestById.get(venueId);
   if (!entry) {
     throw new Error(`Venue "${venueId}" was not found in the catalog.`);
   }
 
-  const response = await fetch(entry.path);
-  if (!response.ok) {
-    throw new Error(`Failed to load ${entry.name} (${response.status}).`);
-  }
+  const pending = (async () => {
+    const response = await fetch(entry.path);
+    if (!response.ok) {
+      throw new Error(`Failed to load ${entry.name} (${response.status}).`);
+    }
 
-  const raw = await response.json();
-  const validation = validateVenueData(raw, entry.id);
-  if (!validation.valid) {
-    throw new Error(`Venue data for ${entry.name} is invalid: ${validation.errors[0]}`);
-  }
+    const raw = await response.json();
+    const validation = validateVenueData(raw, entry.id);
+    if (!validation.valid) {
+      throw new Error(`Venue data for ${entry.name} is invalid: ${validation.errors[0]}`);
+    }
 
-  const normalized = normalizeVenue(raw);
-  state.venueCache.set(venueId, normalized);
-  return normalized;
+    const normalized = normalizeVenue(raw);
+    cacheVenueLru(venueId, normalized);
+    return normalized;
+  })();
+
+  state.venueInFlight.set(venueId, pending);
+  try {
+    return await pending;
+  } finally {
+    state.venueInFlight.delete(venueId);
+  }
 }
 
 function setActiveVenue(venue, { mode = state.mode, syncUrl = true } = {}) {
   state.activeVenue = venue;
   state.mode = mode;
   applyVenueAccent(venue.theme);
+  ensureVenueSelectPopulated();
 
   dom.brandIcon.textContent = venue.emoji;
   dom.builderVenueName.textContent = venue.name;
@@ -1092,9 +1212,35 @@ function wireEvents() {
   dom.backToExplorerBtn.addEventListener("click", () => setView("explore"));
   dom.requestBackBtn.addEventListener("click", () => setView("explore"));
 
+  dom.venueCardGrid.addEventListener("click", (event) => {
+    const card = event.target.closest(".venue-card[data-venue-id]");
+    if (!card) return;
+    openVenueInBuilder(card.dataset.venueId, "play");
+  });
+
+  if (dom.loadMoreVenuesBtn) {
+    dom.loadMoreVenuesBtn.addEventListener("click", () => {
+      appendNextVenueBatch();
+    });
+  }
+
   dom.venueSearch.addEventListener("input", (e) => {
     state.exploreQuery = e.target.value;
-    renderExplorer();
+    if (state.searchDebounceTimer) {
+      window.clearTimeout(state.searchDebounceTimer);
+      state.searchDebounceTimer = null;
+    }
+    const shouldDebounce =
+      state.manifest.length > SEARCH_DEBOUNCE_THRESHOLD &&
+      state.exploreQuery.trim().length > 0;
+    if (shouldDebounce) {
+      state.searchDebounceTimer = window.setTimeout(() => {
+        state.searchDebounceTimer = null;
+        renderExplorer();
+      }, SEARCH_DEBOUNCE_MS);
+    } else {
+      renderExplorer();
+    }
   });
 
   dom.venueSelect.addEventListener("change", () => {
@@ -1260,7 +1406,9 @@ async function init() {
     }
 
     state.manifest = manifestData.venues;
-    populateVenueSelect();
+    state.manifestById = new Map(state.manifest.map((v) => [v.id, v]));
+    state.searchIndex = createVenueSearchIndex(state.manifest);
+    state.venueSelectPopulated = false;
     renderExplorer();
 
     const params = new URLSearchParams(window.location.search);
@@ -1270,7 +1418,7 @@ async function init() {
 
     if (requestedView === "request") {
       setView("request", { syncUrl: false });
-    } else if (requestedVenue && state.manifest.some((v) => v.id === requestedVenue)) {
+    } else if (requestedVenue && state.manifestById.has(requestedVenue)) {
       await openVenueInBuilder(requestedVenue, requestedMode);
     } else {
       setView("explore", { syncUrl: false });

@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  DEFAULT_CATALOG_PAGE_SIZE,
   DEFAULT_GRID_SIZE,
   MAX_SHEET_COUNT,
   buildVenueRequestIssueUrl,
+  createVenueSearchIndex,
   filterItemsByCategories,
   filterVenuesCatalog,
   formatLocation,
@@ -14,8 +16,10 @@ import {
   getWinningLines,
   isValidImageUrl,
   normalizeVenue,
+  paginateCatalog,
   parseSheetCount,
   sampleItems,
+  searchIndexedVenues,
   validateVenueData,
   validateVenueRequestForm,
 } from "../assets/bingo-engine.js";
@@ -249,4 +253,84 @@ test("venue request form validation and GitHub Issue URL builder encode label & 
   assert.equal(parsed.searchParams.get("location"), "Chicago, IL");
   assert.equal(parsed.searchParams.get("website"), "https://www.fieldmuseum.org/");
   assert.match(parsed.searchParams.get("title"), /^\[Venue Request\] Field Museum/);
+});
+
+test("createVenueSearchIndex and searchIndexedVenues rank multi-token queries cleanly across 1,500 venues", () => {
+  const catalog = Array.from({ length: 1500 }, (_, i) => ({
+    id: `venue-${i + 1}`,
+    name: i === 742 ? "Lincoln Park Zoo" : i === 1200 ? "Great Lincoln History Center" : `Community Park ${i + 1}`,
+    type: i % 3 === 0 ? "zoo" : i % 3 === 1 ? "museum" : "park",
+    description: i === 10 ? "A trail inspired by Lincoln heritage." : "Family outing spot.",
+    location: {
+      city: i === 999 ? "Lincoln" : `City ${i % 50}`,
+      region: i % 2 === 0 ? "IL" : "WI",
+      country: "US",
+    },
+    categories: i === 742 ? ["Big Cats", "Primates"] : ["General"],
+  }));
+
+  const index = createVenueSearchIndex(catalog);
+  assert.equal(index.length, 1500);
+
+  // Prefix name match ("Lincoln Park Zoo") ranks ahead of name-contains, city match, and description match.
+  const ranked = searchIndexedVenues(index, { query: "lincoln" });
+  assert.equal(ranked.length, 4);
+  assert.equal(ranked[0].id, "venue-743");
+  assert.equal(ranked[1].id, "venue-1201");
+  assert.equal(ranked[2].id, "venue-1000");
+  assert.equal(ranked[3].id, "venue-11");
+
+  // Multi-token query matches across name + state + category in any order.
+  const multiToken = searchIndexedVenues(index, { query: "il primates lincoln" });
+  assert.deepEqual(
+    multiToken.map((v) => v.id),
+    ["venue-743"],
+  );
+
+  // Empty query returns full catalog cleanly.
+  assert.equal(searchIndexedVenues(index, { query: "   " }).length, 1500);
+});
+
+test("paginateCatalog slices 1,000+ venues incrementally and handles boundary conditions", () => {
+  assert.equal(DEFAULT_CATALOG_PAGE_SIZE, 18);
+
+  const empty = paginateCatalog([]);
+  assert.deepEqual(empty, {
+    items: [],
+    offset: 0,
+    limit: 18,
+    nextOffset: 0,
+    renderedCount: 0,
+    total: 0,
+    hasMore: false,
+    remaining: 0,
+  });
+
+  const thousand = Array.from({ length: 1000 }, (_, i) => ({ id: `v-${i + 1}` }));
+  const first = paginateCatalog(thousand, { offset: 0, limit: 18 });
+  assert.equal(first.items.length, 18);
+  assert.equal(first.items[0].id, "v-1");
+  assert.equal(first.items[17].id, "v-18");
+  assert.equal(first.nextOffset, 18);
+  assert.equal(first.hasMore, true);
+  assert.equal(first.remaining, 982);
+
+  const second = paginateCatalog(thousand, { offset: first.nextOffset, limit: 18 });
+  assert.equal(second.items.length, 18);
+  assert.equal(second.items[0].id, "v-19");
+  assert.equal(second.renderedCount, 36);
+  assert.equal(second.hasMore, true);
+
+  const last = paginateCatalog(thousand, { offset: 990, limit: 18 });
+  assert.equal(last.items.length, 10);
+  assert.equal(last.items[9].id, "v-1000");
+  assert.equal(last.renderedCount, 1000);
+  assert.equal(last.hasMore, false);
+  assert.equal(last.remaining, 0);
+
+  // Clamped out-of-range offset and invalid limit fallback.
+  const pastEnd = paginateCatalog(thousand, { offset: 9999, limit: -5 });
+  assert.equal(pastEnd.items.length, 0);
+  assert.equal(pastEnd.limit, DEFAULT_CATALOG_PAGE_SIZE);
+  assert.equal(pastEnd.hasMore, false);
 });
