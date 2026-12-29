@@ -1,0 +1,955 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "lincoln-park-zoo",
+  "name": "Lincoln Park Zoo",
+  "type": "zoo",
+  "location": {
+    "city": "Chicago",
+    "region": "IL",
+    "country": "US"
+  },
+  "website": "https://www.lpzoo.org/",
+  "description": "Free lakefront zoo in the heart of Chicago featuring mammals, birds, reptiles, amphibians, and conservation habitats.",
+  "emoji": "🦁",
+  "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/feat_africanlion-278x278.jpg",
+  "imageAlt": "African Lion at Lincoln Park Zoo",
+  "metadata": {
+    "sourceUrl": "https://www.lpzoo.org/animals-gardens/animals-exhibits/",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "Aardvark",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/0191_Portrait-192-319x400.jpg"
+    },
+    {
+      "name": "Abdim’s Stork",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/0190_Portrait-191-319x400.jpg"
+    },
+    {
+      "name": "African Lion",
+      "emoji": "🦁",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/feat_africanlion-278x278.jpg"
+    },
+    {
+      "name": "African Painted Dog",
+      "emoji": "🐺",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre89_Portrait-190-278x278.jpg"
+    },
+    {
+      "name": "African Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre88_Portrait-189-278x278.jpg"
+    },
+    {
+      "name": "African Rock Python",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/0208_Banner-209-900x640.jpg"
+    },
+    {
+      "name": "African Spoonbill",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre86_Portrait-187-278x278.jpg"
+    },
+    {
+      "name": "Allen’s Swamp Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/0206_Banner-207-900x640.jpg"
+    },
+    {
+      "name": "Alpaca",
+      "emoji": "🦙",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2025/06/alpaca-square-278x278.jpg"
+    },
+    {
+      "name": "Amazon Milk Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/port_amf-278x278.png"
+    },
+    {
+      "name": "American Avocet",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre84_Portrait-185-278x278.jpg"
+    },
+    {
+      "name": "American Beaver",
+      "emoji": "🦫",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre83_Portrait-184-278x278.jpg"
+    },
+    {
+      "name": "American Black Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre82_Portrait-183-278x278.jpg"
+    },
+    {
+      "name": "Anthony’s Poison Dart Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/port_anthony-278x278.png"
+    },
+    {
+      "name": "Aruba Island Rattlesnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre80_Portrait-181-278x278.jpg"
+    },
+    {
+      "name": "Asian Small-Clawed Otter",
+      "emoji": "🦦",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre79_Portrait-180-278x278.jpg"
+    },
+    {
+      "name": "Axolotl",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre78_Portrait-179-278x278.jpg"
+    },
+    {
+      "name": "Baer’s Pochard",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre76_Portrait-177-278x278.jpg"
+    },
+    {
+      "name": "Bald Eagle",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre75_Portrait-176-278x278.jpg"
+    },
+    {
+      "name": "Bali Myna",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre74_Portrait-175-278x278.jpg"
+    },
+    {
+      "name": "Barrow’s Goldeneye",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre73_Portrait-174-278x278.jpg"
+    },
+    {
+      "name": "Bats",
+      "emoji": "🦇",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_bat-278x278.png"
+    },
+    {
+      "name": "Bearded Emperor Tamarin",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2025/01/Emperor-Tamerin-square.png2_-278x278.png"
+    },
+    {
+      "name": "Beautiful Fruit Dove",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2026/07/beautiful-doves-800x800-1-278x278.jpg"
+    },
+    {
+      "name": "Birds of Prey",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_bop-278x278.png"
+    },
+    {
+      "name": "Black Tree Monitor",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_btmon-278x278.png"
+    },
+    {
+      "name": "Black-and-White Colobus Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre72_Portrait-173-278x278.jpg"
+    },
+    {
+      "name": "Black-Crowned Night Heron",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_bcnh-278x278.png"
+    },
+    {
+      "name": "Black-Necked Stilt",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre71_Portrait-172-278x278.jpg"
+    },
+    {
+      "name": "Blanding’s Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/20190819_CB_Blandings-Turtle-16-278x278.jpg"
+    },
+    {
+      "name": "Blue-Bellied Roller",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre69_Portrait-170-278x278.jpg"
+    },
+    {
+      "name": "Blue-Billed Teal",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre08_Portrait-109-278x278.jpg"
+    },
+    {
+      "name": "Blue-Faced Honeyeater",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre66_Portrait-167-278x278.jpg"
+    },
+    {
+      "name": "Blue-Grey Tanager",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre65_Portrait-166-278x278.jpg"
+    },
+    {
+      "name": "Bolivian Gray Titi Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre64_Portrait-165-278x278.jpg"
+    },
+    {
+      "name": "Bourke’s Parrot",
+      "emoji": "🦜",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre63_Portrait-164-278x278.jpg"
+    },
+    {
+      "name": "Cactus Mouse",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre61_Portrait-162-278x278.jpg"
+    },
+    {
+      "name": "Canada Lynx",
+      "emoji": "🐱",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/f_cl-278x278.jpg"
+    },
+    {
+      "name": "Chacoan Peccary",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre60_Portrait-161-278x278.jpg"
+    },
+    {
+      "name": "Chilean Flamingo",
+      "emoji": "🦩",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre59_Portrait-160-278x278.jpg"
+    },
+    {
+      "name": "Chimpanzee",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre58_Portrait-159-278x278.jpg"
+    },
+    {
+      "name": "Chinese Hwamei",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre57_Portrait-158-278x278.jpg"
+    },
+    {
+      "name": "Cinereous Vulture",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre56_Portrait-157-278x278.jpg"
+    },
+    {
+      "name": "Collared Finch-Billed Bulbul",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre54_Portrait-155-278x278.jpg"
+    },
+    {
+      "name": "Coyote",
+      "emoji": "🐺",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_coyote-278x278.png"
+    },
+    {
+      "name": "Crested Guineafowl",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre53_Portrait-154-278x278.jpg"
+    },
+    {
+      "name": "Crested Wood-Partridge",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre52_Portrait-153-278x278.jpg"
+    },
+    {
+      "name": "De Brazza’s Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre50_Portrait-151-278x278.jpg"
+    },
+    {
+      "name": "Diana Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre49_Portrait-150-278x278.jpg"
+    },
+    {
+      "name": "Domestic Cattle",
+      "emoji": "🐄",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre48_Portrait-149-278x278.jpg"
+    },
+    {
+      "name": "Domestic Chicken",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre47_Portrait-148-278x278.jpg"
+    },
+    {
+      "name": "Domestic Goat",
+      "emoji": "🐐",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre46_Portrait-147-278x278.jpg"
+    },
+    {
+      "name": "Domestic Pig",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre45_Portrait-146-278x278.jpg"
+    },
+    {
+      "name": "Domestic Rabbit",
+      "emoji": "🐇",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre44_Portrait-145-278x278.jpg"
+    },
+    {
+      "name": "Dwarf Mongoose",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre43_Portrait-144-278x278.jpg"
+    },
+    {
+      "name": "Dyeing Poison Dart Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/fs_dyeingfrog-278x278.png"
+    },
+    {
+      "name": "Eastern Black Rhinoceros",
+      "emoji": "🦏",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre42_Portrait-143-271x278.jpg"
+    },
+    {
+      "name": "Eastern Massasauga Rattlesnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre40_Portrait-141-278x278.jpg"
+    },
+    {
+      "name": "Egyptian Fruit Bat",
+      "emoji": "🦇",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre37_Portrait-138-278x278.jpg"
+    },
+    {
+      "name": "Emerald Starling",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre36_Portrait-137-278x278.jpg"
+    },
+    {
+      "name": "Emperor Newt",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre35_Portrait-136-278x278.jpg"
+    },
+    {
+      "name": "European White Stork",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre33_Portrait-134-278x278.jpg"
+    },
+    {
+      "name": "Fly River Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2025/10/Fly-Turtle-3-800x450-1-278x156.jpg"
+    },
+    {
+      "name": "Francois’ Langur",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre29_Portrait-130-278x278.jpg"
+    },
+    {
+      "name": "Frogs",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_frogs-278x278.png"
+    },
+    {
+      "name": "Giraffe",
+      "emoji": "🦒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre28_Portrait-129-278x278.jpg"
+    },
+    {
+      "name": "Golden-Breasted Starling",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre26_Portrait-127-278x278.jpg"
+    },
+    {
+      "name": "Green Broadbill",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre23_Portrait-124-278x278.jpg"
+    },
+    {
+      "name": "Green Tree Python",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre21_Portrait-122-278x278.jpg"
+    },
+    {
+      "name": "Grevy’s Zebra",
+      "emoji": "🦓",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre19_Portrait-120-278x278.jpg"
+    },
+    {
+      "name": "Grey Seal",
+      "emoji": "🦭",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre18_Portrait-119-278x278.jpg"
+    },
+    {
+      "name": "Grizzly Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2026/06/Brown-bear-long-360x450.jpg"
+    },
+    {
+      "name": "Guam Kingfisher",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre17_Portrait-118-278x278.jpg"
+    },
+    {
+      "name": "Hadada Ibis",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre14_Portrait-115-278x278.jpg"
+    },
+    {
+      "name": "Hamerkop",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre13_Portrait-114-278x278.jpg"
+    },
+    {
+      "name": "Harbor Seal",
+      "emoji": "🦭",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre12_Portrait-113-278x278.jpg"
+    },
+    {
+      "name": "Helmeted Curassow",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre11_Portrait-112-278x278.jpg"
+    },
+    {
+      "name": "Hoffmann’s Two-Toed Sloth",
+      "emoji": "🦥",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre10_Portrait-111-278x278.jpg"
+    },
+    {
+      "name": "Hooded Merganser",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre09_Portrait-110-278x278.jpg"
+    },
+    {
+      "name": "Inca Tern",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre07_Portrait-108-278x278.jpg"
+    },
+    {
+      "name": "Iranian Fat-Tailed Gecko",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre97_Portrait-98-278x278.jpg"
+    },
+    {
+      "name": "Jamaican Iguana",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre06_Portrait-107-278x278.jpg"
+    },
+    {
+      "name": "Jambu Fruit Dove",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre05_Portrait-106-278x278.jpg"
+    },
+    {
+      "name": "Japanese Macaque",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre04_Portrait-105-278x278.jpg"
+    },
+    {
+      "name": "Kagu",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre03_Portrait-104-278x278.jpg"
+    },
+    {
+      "name": "Klipspringer",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre01_Portrait-102-278x278.jpg"
+    },
+    {
+      "name": "Lake Malawi Cichlid",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre00_Portrait-101-278x278.jpg"
+    },
+    {
+      "name": "Lar Gibbon",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2025/04/Lar-Gibbon-500x500-1-278x278.png"
+    },
+    {
+      "name": "Laughing Kookaburra",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre99_Portrait-100-278x278.jpg"
+    },
+    {
+      "name": "Luzon Bleeding Heart Dove",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre96_Portrait-97-278x278.jpg"
+    },
+    {
+      "name": "Madagascar Hissing Cockroach",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre95_Portrait-96-278x278.jpg"
+    },
+    {
+      "name": "Masked Lapwing",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre92_Portrait-93-278x278.jpg"
+    },
+    {
+      "name": "Meerkat",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre91_Portrait-92-278x278.jpg"
+    },
+    {
+      "name": "Moholi Bushbaby",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre88_Portrait-89-278x278.jpg"
+    },
+    {
+      "name": "Naked Mole Rat",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre87_Portrait-88-278x278.jpg"
+    },
+    {
+      "name": "Nicobar Pigeon",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre86_Portrait-87-278x278.jpg"
+    },
+    {
+      "name": "North American River Otter",
+      "emoji": "🦦",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/North_american_otter_square-278x278.png"
+    },
+    {
+      "name": "North American Ruddy Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre84_Portrait-85-278x278.jpg"
+    },
+    {
+      "name": "Northern Pintail",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre83_Portrait-84-278x278.jpg"
+    },
+    {
+      "name": "Northern Tree Shrew",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_ntshrew-278x278.png"
+    },
+    {
+      "name": "Northern Walkingstick",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre82_Portrait-83-278x278.jpg"
+    },
+    {
+      "name": "Oriental Fire-Bellied Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre80_Portrait-81-278x278.jpg"
+    },
+    {
+      "name": "Oriente Knight Anole",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre79_Portrait-80-278x278.jpg"
+    },
+    {
+      "name": "Ornate Box Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_obt-278x278.png"
+    },
+    {
+      "name": "Père David’s Deer",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/davidtrial-278x278.png"
+    },
+    {
+      "name": "Pied Tamarin",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre75_Portrait-76-278x278.jpg"
+    },
+    {
+      "name": "Plains Zebra",
+      "emoji": "🦓",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre73_Portrait-74-278x278.jpg"
+    },
+    {
+      "name": "Polar Bear",
+      "emoji": "🐻‍❄️",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre72_Portrait-73-278x278.jpg"
+    },
+    {
+      "name": "Pony",
+      "emoji": "🐴",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre71_Portrait-72-278x278.jpg"
+    },
+    {
+      "name": "Prehensile-Tailed Porcupine",
+      "emoji": "🦔",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_porcupine-278x278.png"
+    },
+    {
+      "name": "Prehensile-Tailed Skink",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/Prehensile-tailed-Skink-square-278x278.jpg"
+    },
+    {
+      "name": "Puerto Rican Parrot",
+      "emoji": "🦜",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre70_Portrait-71-278x278.jpg"
+    },
+    {
+      "name": "Pygmy Hippopotamus",
+      "emoji": "🦛",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre69_Portrait-70-278x278.jpg"
+    },
+    {
+      "name": "Pygmy Slow Loris",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre68_Portrait-69-278x278.jpg"
+    },
+    {
+      "name": "Red Panda",
+      "emoji": "🦊",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/f_rp-278x278.jpg"
+    },
+    {
+      "name": "Red River Hog",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre65_Portrait-66-278x278.jpg"
+    },
+    {
+      "name": "Red Wolf",
+      "emoji": "🐺",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre64_Portrait-65-278x278.jpg"
+    },
+    {
+      "name": "Red-Billed Hornbill",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre63_Portrait-64-278x278.jpg"
+    },
+    {
+      "name": "Red-Billed Leiothrix",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre62_Portrait-63-278x278.jpg"
+    },
+    {
+      "name": "Red-Capped Cardinal",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre61_Portrait-62-278x278.jpg"
+    },
+    {
+      "name": "Red-Footed Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre60_Portrait-61-278x278.jpg"
+    },
+    {
+      "name": "Rio Fuerte Beaded Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre59_Portrait-60-278x278.jpg"
+    },
+    {
+      "name": "Scarlet Ibis",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre58_Portrait-59-278x278.jpg"
+    },
+    {
+      "name": "Semi-Aquatic Mammals",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_beaver-278x278.png"
+    },
+    {
+      "name": "Sichuan Takin",
+      "emoji": "🦬",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre57_Portrait-58-278x278.jpg"
+    },
+    {
+      "name": "Snow Leopard",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/f_sl-278x278.jpg"
+    },
+    {
+      "name": "Snowy Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre55_Portrait-56-278x278.jpg"
+    },
+    {
+      "name": "Snowy-Headed Robin Chat",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre54_Portrait-55-278x278.jpg"
+    },
+    {
+      "name": "Solomon Islands Leaf Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre53_Portrait-54-278x278.jpg"
+    },
+    {
+      "name": "Songbirds",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_song-278x278.png"
+    },
+    {
+      "name": "Southern Black Howler Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre52_Portrait-53-278x278.jpg"
+    },
+    {
+      "name": "Spectacled Caiman",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre50_Portrait-51-278x278.jpg"
+    },
+    {
+      "name": "Spotted Dikkop",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre49_Portrait-50-278x278.jpg"
+    },
+    {
+      "name": "Spotted Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre48_Portrait-49-278x278.jpg"
+    },
+    {
+      "name": "Sunbittern",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre47_Portrait-48-278x278.jpg"
+    },
+    {
+      "name": "Swan Goose",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre46_Portrait-47-278x278.jpg"
+    },
+    {
+      "name": "Swifts and Swallows",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_swift-278x278.png"
+    },
+    {
+      "name": "Taveta Golden Weaver",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre45_Portrait-46-278x278.jpg"
+    },
+    {
+      "name": "Tawny Frogmouth",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre44_Portrait-45-278x278.jpg"
+    },
+    {
+      "name": "Three-Toed Box Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_ttbox-278x278.png"
+    },
+    {
+      "name": "Trumpeter Swan",
+      "emoji": "🦢",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre43_Portrait-44-278x278.jpg"
+    },
+    {
+      "name": "Turtles",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_turtles-278x278.png"
+    },
+    {
+      "name": "Violaceous Turaco",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre42_Portrait-43-278x278.jpg"
+    },
+    {
+      "name": "Virgin Islands Boa",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_viboa-278x278.png"
+    },
+    {
+      "name": "Water Birds",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2024/04/port_waterbirds-278x278.png"
+    },
+    {
+      "name": "West African Dwarf Crocodile",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre41_Portrait-42-278x278.jpg"
+    },
+    {
+      "name": "West African Gaboon Viper",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre40_Portrait-41-278x278.jpg"
+    },
+    {
+      "name": "Western Lowland Gorilla",
+      "emoji": "🦍",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre39_Portrait-40-278x278.jpg"
+    },
+    {
+      "name": "White-Blotched River Stingray",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre38_Portrait-39-278x278.jpg"
+    },
+    {
+      "name": "White-Cheeked Gibbon",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre37_Portrait-38-278x278.jpg"
+    },
+    {
+      "name": "White-Faced Saki",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre36_Portrait-37-278x278.jpg"
+    },
+    {
+      "name": "White-Headed Buffalo Weaver",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre35_Portrait-36-278x278.jpg"
+    },
+    {
+      "name": "Whitebelly Reed Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2025/08/white-belly-reed-frog-header-500x500-v2-278x278.jpg"
+    },
+    {
+      "name": "Wood Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre32_Portrait-33-278x278.jpg"
+    },
+    {
+      "name": "Yellow-Spotted Amazon River Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/pre31_Portrait-32-278x278.jpg"
+    }
+  ]
+}

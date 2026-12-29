@@ -2,6 +2,138 @@
   "generatedBy": "scripts/validate-venues.mjs",
   "venues": [
     {
+      "id": "chicago-botanic-garden",
+      "name": "Chicago Botanic Garden",
+      "type": "botanical-garden",
+      "location": {
+        "city": "Glencoe",
+        "region": "IL",
+        "country": "US"
+      },
+      "emoji": "🌿",
+      "description": "385-acre Chicagoland living museum with themed display gardens, Japanese Garden, Model Railroad Garden, greenhouses, woods, and prairie.",
+      "itemCount": 39,
+      "imageCount": 3,
+      "categories": [
+        "Display Gardens",
+        "Family & Hands-On",
+        "Water & Islands",
+        "Woodlands & Prairie"
+      ],
+      "itemLabel": {
+        "singular": "garden",
+        "plural": "gardens"
+      },
+      "path": "venues/chicago-botanic-garden.json",
+      "image": "https://www.chicagobotanic.org/sites/default/files/styles/card/public/2025/02/18/japanese-garden-winter.jpg?itok=m6G-uR4H"
+    },
+    {
+      "id": "discovery-world",
+      "name": "Discovery World",
+      "type": "science-center",
+      "location": {
+        "city": "Milwaukee",
+        "region": "WI",
+        "country": "US"
+      },
+      "emoji": "🔭",
+      "description": "Milwaukee lakefront science museum and Great Lakes aquarium featuring hands-on Tech Side labs, Aqua Side tanks, and outdoor sculptures.",
+      "itemCount": 28,
+      "imageCount": 28,
+      "categories": [
+        "Aqua Side",
+        "Main Building",
+        "Outside",
+        "Tech Side"
+      ],
+      "itemLabel": {
+        "singular": "exhibit",
+        "plural": "exhibits"
+      },
+      "path": "venues/discovery-world.json",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/ExhibitsAquarium-scaled.jpg"
+    },
+    {
+      "id": "field-museum",
+      "name": "Field Museum",
+      "type": "museum",
+      "location": {
+        "city": "Chicago",
+        "region": "IL",
+        "country": "US"
+      },
+      "emoji": "🦖",
+      "description": "Chicago's iconic natural history museum featuring SUE the T. rex, Máximo the Titanosaur, Ancient Egypt, gems, and world culture halls.",
+      "itemCount": 31,
+      "imageCount": 31,
+      "categories": [
+        "Dinosaurs & Fossils",
+        "Earth & Science",
+        "Nature & Wildlife",
+        "World Cultures"
+      ],
+      "itemLabel": {
+        "singular": "exhibit",
+        "plural": "exhibits"
+      },
+      "path": "venues/field-museum.json",
+      "image": "https://www.datocms-assets.com/44232/1632764129-field2suevisitors1266-hewettwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "id": "griffin-msi",
+      "name": "Griffin Museum of Science and Industry",
+      "type": "science-center",
+      "location": {
+        "city": "Chicago",
+        "region": "IL",
+        "country": "US"
+      },
+      "emoji": "🔭",
+      "description": "Hands-on Chicago science museum featuring Science Storms, the U-505 Submarine, Henry Crown Space Center, and The Great Train Story.",
+      "itemCount": 29,
+      "imageCount": 29,
+      "categories": [
+        "Culture & Featured",
+        "Nature & Human Body",
+        "Physics & Engineering",
+        "Transport & Flight"
+      ],
+      "itemLabel": {
+        "singular": "exhibit",
+        "plural": "exhibits"
+      },
+      "path": "venues/griffin-msi.json",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742845343/msi/Science_Storm_Card_e2697f353d.jpg"
+    },
+    {
+      "id": "henry-vilas-zoo",
+      "name": "Henry Vilas Zoo",
+      "type": "zoo",
+      "location": {
+        "city": "Madison",
+        "region": "WI",
+        "country": "US"
+      },
+      "emoji": "🐻‍❄️",
+      "description": "Admission-free community zoo in Madison, Wisconsin featuring polar bears, big cats, primates, reptiles, and poison dart frogs.",
+      "itemCount": 52,
+      "imageCount": 52,
+      "categories": [
+        "Amphibians",
+        "Birds",
+        "Fish",
+        "Invertebrates",
+        "Mammals",
+        "Reptiles"
+      ],
+      "itemLabel": {
+        "singular": "animal",
+        "plural": "animals"
+      },
+      "path": "venues/henry-vilas-zoo.json",
+      "image": "https://www.henryvilaszoo.gov/wp-content/uploads/African-Lion-Henry-Vilas-Zoo-300x300.png"
+    },
+    {
       "id": "kenosha-public-museums",
       "name": "Kenosha Public Museums",
       "type": "museum",
@@ -25,6 +157,34 @@
         "plural": "exhibits"
       },
       "path": "venues/kenosha-public-museums.json"
+    },
+    {
+      "id": "lincoln-park-zoo",
+      "name": "Lincoln Park Zoo",
+      "type": "zoo",
+      "location": {
+        "city": "Chicago",
+        "region": "IL",
+        "country": "US"
+      },
+      "emoji": "🦁",
+      "description": "Free lakefront zoo in the heart of Chicago featuring mammals, birds, reptiles, amphibians, and conservation habitats.",
+      "itemCount": 155,
+      "imageCount": 155,
+      "categories": [
+        "Amphibians",
+        "Birds",
+        "Fish",
+        "Invertebrates",
+        "Mammals",
+        "Reptiles"
+      ],
+      "itemLabel": {
+        "singular": "animal",
+        "plural": "animals"
+      },
+      "path": "venues/lincoln-park-zoo.json",
+      "image": "https://www.lpzoo.org/wp-content/uploads/2022/12/feat_africanlion-278x278.jpg"
     },
     {
       "id": "milwaukee-county-zoo",
@@ -83,6 +243,90 @@
       },
       "path": "venues/racine-zoo.json",
       "image": "https://racinezoo.org/cdn/shop/files/8rFa2E5A.jpg?v=1791560401&width=360"
+    },
+    {
+      "id": "saint-louis-zoo",
+      "name": "Saint Louis Zoo",
+      "type": "zoo",
+      "location": {
+        "city": "St. Louis",
+        "region": "MO",
+        "country": "US"
+      },
+      "emoji": "🐘",
+      "description": "Free Forest Park zoo in St. Louis featuring mammals, birds, reptiles, amphibians, fish, and invertebrates from around the world.",
+      "itemCount": 174,
+      "imageCount": 174,
+      "categories": [
+        "Amphibians",
+        "Birds",
+        "Fish",
+        "Invertebrates",
+        "Mammals",
+        "Reptiles"
+      ],
+      "itemLabel": {
+        "singular": "animal",
+        "plural": "animals"
+      },
+      "path": "venues/saint-louis-zoo.json",
+      "image": "https://transforms.stlzoo.org/production/animals/african-painted-dog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638114862&s=2a4407a86cb981d58ac1e5b578ce6b2b"
+    },
+    {
+      "id": "san-diego-zoo",
+      "name": "San Diego Zoo",
+      "type": "zoo",
+      "location": {
+        "city": "San Diego",
+        "region": "CA",
+        "country": "US"
+      },
+      "emoji": "🐆",
+      "description": "World-renowned Balboa Park wildlife park in San Diego featuring mammals, birds, reptiles, amphibians, fish, and arthropods.",
+      "itemCount": 91,
+      "imageCount": 91,
+      "categories": [
+        "Amphibians",
+        "Birds",
+        "Fish",
+        "Invertebrates",
+        "Mammals",
+        "Reptiles"
+      ],
+      "itemLabel": {
+        "singular": "animal",
+        "plural": "animals"
+      },
+      "path": "venues/san-diego-zoo.json",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_cheetah.jpg?h=d1cb525d&itok=x_BPJsTP"
+    },
+    {
+      "id": "smithsonian-national-zoo",
+      "name": "Smithsonian's National Zoo",
+      "type": "zoo",
+      "location": {
+        "city": "Washington",
+        "region": "DC",
+        "country": "US"
+      },
+      "emoji": "🐼",
+      "description": "Free Smithsonian zoological park in Washington, D.C. home to giant pandas, Asian elephants, great apes, big cats, and reptiles.",
+      "itemCount": 120,
+      "imageCount": 120,
+      "categories": [
+        "Amphibians",
+        "Birds",
+        "Fish",
+        "Invertebrates",
+        "Mammals",
+        "Reptiles"
+      ],
+      "itemLabel": {
+        "singular": "animal",
+        "plural": "animals"
+      },
+      "path": "venues/smithsonian-national-zoo.json",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-01/20241030-817A8773-16RP.jpg?h=f6ccde7b&itok=m27pXZwZ"
     }
   ]
 }

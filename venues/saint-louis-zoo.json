@@ -1,0 +1,1069 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "saint-louis-zoo",
+  "name": "Saint Louis Zoo",
+  "type": "zoo",
+  "location": {
+    "city": "St. Louis",
+    "region": "MO",
+    "country": "US"
+  },
+  "website": "https://stlzoo.org/",
+  "description": "Free Forest Park zoo in St. Louis featuring mammals, birds, reptiles, amphibians, fish, and invertebrates from around the world.",
+  "emoji": "🐘",
+  "image": "https://transforms.stlzoo.org/production/animals/african-painted-dog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638114862&s=2a4407a86cb981d58ac1e5b578ce6b2b",
+  "imageAlt": "African Painted Dog at Saint Louis Zoo",
+  "metadata": {
+    "sourceUrl": "https://stlzoo.org/animals",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "Addra Gazelle",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/Addra-Gazelle21.2-toler.JPG?w=4000&h=2667&auto=compress%2Cformat&fit=crop&dm=1722280787&s=1451e4008edf85308e43d619d5b3db67"
+    },
+    {
+      "name": "African Lion",
+      "emoji": "🦁",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/african-lion-1-heffern-opt.jpg?w=1920&h=1280&auto=compress%2Cformat&fit=crop&dm=1790098161&s=8e5f4f198687d2c2cf6209532ba58915"
+    },
+    {
+      "name": "African Painted Dog",
+      "emoji": "🐺",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/african-painted-dog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638114862&s=2a4407a86cb981d58ac1e5b578ce6b2b"
+    },
+    {
+      "name": "Allen's Swamp Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/allens-swamp-monkey-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638120984&s=88a2f9692a375889ce1a440795e6479a"
+    },
+    {
+      "name": "Amur Leopard",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/amur-leopard-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638049591&s=7680ccae8f6ec10f361da825ef8de38a"
+    },
+    {
+      "name": "Amur Tiger",
+      "emoji": "🐅",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/amur-tiger-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638049855&s=596f2dd09a300bb5e63fdf7b1550e90f"
+    },
+    {
+      "name": "Asian Elephant",
+      "emoji": "🐘",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/asian-elephant-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638115872&s=c1b06e95a0932844782fbc2b92716bb9"
+    },
+    {
+      "name": "Babirusa",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/babirusa-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1675975849&s=3f27bfa27d9453c357e8b3be3bbce1db"
+    },
+    {
+      "name": "Bactrian Camel",
+      "emoji": "🐪",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/bactrian-camel-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638116511&s=0f776e687f963c407f6f43180c3b9b87"
+    },
+    {
+      "name": "Banteng",
+      "emoji": "🦬",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/banteng-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638116758&s=551faee37e76a16d403e9ac3efea040f"
+    },
+    {
+      "name": "Black and White Ruffed Lemur",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/black-and-white-ruffed-lemur-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638121151&s=9b322e8572f4774612465aafdde40370"
+    },
+    {
+      "name": "Black Rhinoceros",
+      "emoji": "🦏",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/black-rhinoceros-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638116942&s=971d2e33193edaedc9ee7058aebe70a0"
+    },
+    {
+      "name": "Black-Handed Spider Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/black-handed-spider-monkey-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638121312&s=3b79e4dcadfb8c51aed8bd333d60ea0f"
+    },
+    {
+      "name": "Black-Tailed Prairie Dog",
+      "emoji": "🐿️",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/black-tailed-prairie-dog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638124015&s=78f47a5a6044b6303327c8eb8fe2c9b4"
+    },
+    {
+      "name": "California Sea Lion",
+      "emoji": "🦭",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/california-sea-lion-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1637963017&s=8538458a40ece81159a7144f4b2f5acf"
+    },
+    {
+      "name": "Capybara",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/capybara-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638124178&s=1dd610b1d111f87a32d5f4a24aace516"
+    },
+    {
+      "name": "Central Chinese Goral",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/central-chinese-goral-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638117195&s=3aa2ffd953a8c106e4d2f0bd2b9eb341"
+    },
+    {
+      "name": "Chacoan Peccary",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/charcoan-peccary.jpg?w=1080&h=700&auto=compress%2Cformat&fit=crop&dm=1736956089&s=8341519f58d72f12069cb20d343010ee"
+    },
+    {
+      "name": "Cheetah",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/cheetah-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638050714&s=eab001fe16907f7080b621cff7d572fd"
+    },
+    {
+      "name": "Chimpanzee",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/chimpanzee-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638121515&s=71844d6cef4c4ddca40c3fc162288366"
+    },
+    {
+      "name": "Coquerel's Sifaka",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/conquerels-sifaka-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638121705&s=8b305f6467f94a67d4730523f17e7d0d"
+    },
+    {
+      "name": "Dwarf Mongoose",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/dwarf-mongoose-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638050975&s=188288f83e1697ae758f0cbe0e1693ca"
+    },
+    {
+      "name": "Francois' Langur",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/francois-langur-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638122070&s=4d7a1349ee17d95abfac2e3fda5329b5"
+    },
+    {
+      "name": "Gerenuk",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/gerenuk-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638117541&s=b34fbc215d9fd919d9105e0d4577d4e5"
+    },
+    {
+      "name": "Giant Anteater",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/giant-anteater-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638124724&s=dcc539b701d425bb5aafe20248b73ae9"
+    },
+    {
+      "name": "Grevy's Zebra",
+      "emoji": "🦓",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/grevys-zebra-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638117749&s=326a92c6a97f149fb25983a0ddd93208"
+    },
+    {
+      "name": "Grizzly Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/grizzly-bear-card-new.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638051266&s=e2719286a5b26e61485ec5b06d774344"
+    },
+    {
+      "name": "Guereza Colobus Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/guereza-colobus-monkey-card.jpg?w=623&h=450&auto=compress%2Cformat&fit=crop&dm=1714591396&s=0443db236ab8c255da6e28f9f81b3ce2"
+    },
+    {
+      "name": "Harbor Seal",
+      "emoji": "🦭",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/harbor-seal-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1637962869&s=cc178825b568752d5ab6f22e668d8dc0"
+    },
+    {
+      "name": "Hippopotamus",
+      "emoji": "🦛",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/hippopotamus-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638117921&s=34e33b5579bbd9b4e37c987dcecbd6a6"
+    },
+    {
+      "name": "Hoffman's Two-Toed Sloth",
+      "emoji": "🦥",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/Hoffmans-two-toed-sloth_card.jpg?w=1920&h=1080&auto=compress%2Cformat&fit=crop&dm=1782920397&s=d484937a6d7ee93a02eb393ccb8b17f6"
+    },
+    {
+      "name": "Lesser Kudu",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/lesser-kudu-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638118130&s=8696bc64c6675d69d8e46e1c2e6ddf04"
+    },
+    {
+      "name": "Mexican Spider Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/Spider-Monkey-JoEllen-Toler-25-7-Medium.jpeg?w=640&h=437&auto=compress%2Cformat&fit=crop&dm=1768927693&s=597b1b03c606139748fbc022ca6b794b"
+    },
+    {
+      "name": "Mongoose Lemur",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/mongoose-lemur-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638122817&s=2fcf89153a548991e6cec82700a6dccc"
+    },
+    {
+      "name": "Ocelot",
+      "emoji": "🐱",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/Ocelot-Card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1776456958&s=2fedf5c3d04f46fc8ea3848e16a67b4e"
+    },
+    {
+      "name": "Okapi",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/okapi-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638118324&s=e2ad1612b249f1070f1d8ed9e412b9de"
+    },
+    {
+      "name": "Polar Bear",
+      "emoji": "🐻‍❄️",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/polar-bear-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638115061&s=d566e6bb46ce8d3e7ecb23bb6132cbeb"
+    },
+    {
+      "name": "Red Kangaroo",
+      "emoji": "🦘",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/red-kangaroo-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638123728&s=f9654449929cb5e0b308b3ad32ec3677"
+    },
+    {
+      "name": "Red Panda",
+      "emoji": "🦊",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/red-panda-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638115395&s=66125de2bcea2ab6a312ab8e701098ed"
+    },
+    {
+      "name": "Reticulated Giraffe",
+      "emoji": "🦒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/reticulated-giraffe-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638118702&s=54416a157c385ddc936c351d2b06a2ab"
+    },
+    {
+      "name": "Ring-Tailed Lemur",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/ring-tailed-lemur-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638122972&s=6b3de473261cd9c7605ba1f778e8e756"
+    },
+    {
+      "name": "Sichuan Takin",
+      "emoji": "🦬",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/sichuan-takin-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638119067&s=6ae1de4e18020bbee09cbd470cd7b504"
+    },
+    {
+      "name": "Soemmerring's Gazelle",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/soemmerrings-gazelle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638118860&s=d184699830bce7a1deb2d3f45a172e30"
+    },
+    {
+      "name": "Somali Wild Ass",
+      "emoji": "🐴",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/somali-wild-ass-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638119287&s=2342bfe60f7595bc5539bf50c688abc8"
+    },
+    {
+      "name": "Spectacled Langur",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/spectacled-langur-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638123116&s=58972d225dffc4c3207bc8474c96c37f"
+    },
+    {
+      "name": "Speke's Gazelle",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/spekes-gazelle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638119483&s=eb067c5feaa9587e8da65a4517c7abb9"
+    },
+    {
+      "name": "Spotted Hyena",
+      "emoji": "🐺",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/spotted-hyena-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638115719&s=86a7e7eed83bbb70a4c567573a83ae10"
+    },
+    {
+      "name": "Sumatran Orangutan",
+      "emoji": "🦧",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/sumatran-orangutan-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638123248&s=8ae82536df4babb9d0af7fca54d622fe"
+    },
+    {
+      "name": "Transcaspian Urial",
+      "emoji": "🐑",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/transcaspian-urial-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638119669&s=6344305e0d4667e9e7530fe3486ff21d"
+    },
+    {
+      "name": "Western Lowland Gorilla",
+      "emoji": "🦍",
+      "category": "Mammals",
+      "image": "https://transforms.stlzoo.org/production/animals/western-lowland-gorilla-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638123390&s=302156cb2e43f1f897356aa64d24093e"
+    },
+    {
+      "name": "American Flamingo",
+      "emoji": "🦩",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/caribbean-flamingo-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682186&s=ec1e34d2c4bd00f2bb9d7aaa38fb4069"
+    },
+    {
+      "name": "American White Pelican",
+      "emoji": "🦢",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/american-white-pelican-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681008&s=520db38ceaada433e6ddbe2c3449f4cd"
+    },
+    {
+      "name": "American Wood Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/american-wood-duck-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681028&s=2e29a8e92028d4c21a575f6c734233bd"
+    },
+    {
+      "name": "Bald Eagle",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/bald-eagle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681204&s=04030f9bcf9b17a415dd089e8f87b64f"
+    },
+    {
+      "name": "Bali Myna",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/bali-mynah-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681605&s=40fd8094cf465dad6ba8e2a5105c9238"
+    },
+    {
+      "name": "Bar-Headed Goose",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/bar-headed-goose-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681046&s=b9d102a109685d6ad07a4798988a64d7"
+    },
+    {
+      "name": "Barred Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/barred-owl-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681904&s=6ba07eb22490a309ddebaa9338e67e92"
+    },
+    {
+      "name": "Bateleur Eagle",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/bateleur-eagle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681228&s=adfa272774581f1f75a2c03b68e0f14d"
+    },
+    {
+      "name": "Bearded Barbet",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/bearded-barbet-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643680869&s=5624b56d9f8094239d4302d512059777"
+    },
+    {
+      "name": "Black-Crowned Night Heron",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/black-crowned-night-heron-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682175&s=2010f394482f6a39ca340871c08679d1"
+    },
+    {
+      "name": "Blue-Winged Teal",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/blue-winged-teal-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681074&s=221d86d326a3046b80417b9e1cf0abde"
+    },
+    {
+      "name": "Buff-Crested Bustard",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/buff-crested-bustard-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682414&s=d08849beb4fb87ee4419ceca9e67477a"
+    },
+    {
+      "name": "Bufflehead Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/bufflehead-duck-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681086&s=e7a5b983c339d5325d6277a1b08d9f1f"
+    },
+    {
+      "name": "Burrowing Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/burrowing-owl-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681915&s=b51b25d5bf6ece395bb2568ffe6e02d3"
+    },
+    {
+      "name": "Cabot's Tragopan",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/cabots-pragopan-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681418&s=7069bae92bf5be02cd47b52dc6566447"
+    },
+    {
+      "name": "Canvasback",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/canvasback-duck-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643739359&s=82a68d0baac29eea8acf03525f50ea5a"
+    },
+    {
+      "name": "Cape Thick-Knee",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/cape-thick-knee-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682284&s=130baf8903a90faf8b2c945272c2d1ad"
+    },
+    {
+      "name": "Carmine Bee-Eater",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/carmine-bee-eater-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682066&s=7fc513aeed4319204394bef34fc8d0a6"
+    },
+    {
+      "name": "Cattle Egret",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/cattle-egret-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682203&s=99cc08252bd2645ff35e41bbbda1cdf1"
+    },
+    {
+      "name": "Cinereous Vulture",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/cinereous-vulture-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681240&s=a0e15e0baf6dc246cddc49e46eba2d64"
+    },
+    {
+      "name": "Congo Peafowl",
+      "emoji": "🦚",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/congo-peafowl-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681432&s=f7b0a0f8ce66ab15bcbd48477bbba389"
+    },
+    {
+      "name": "Crested Wood Partridge",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/crested-wood-partridge-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681444&s=97aa438da74c06f713389e56b6d5c744"
+    },
+    {
+      "name": "Double-Crested Cormorant",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/double-crested-cormorant-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681114&s=cdc5957e723dfc18839cbe416a8119ba"
+    },
+    {
+      "name": "East African Crowned Crane",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/east-african-crowned-crane-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682429&s=1603ac5788e910b1e4f0e69fe9ce2a1a"
+    },
+    {
+      "name": "Eastern Screech Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/eastern-screech-owl-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681930&s=2d3a8b8bb836a5cc8a6ff1a029da7a61"
+    },
+    {
+      "name": "Elegant Crested Tinamou",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/elegant-crested-tinamou-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681458&s=8fe12cb0931ce8a7f940c12861560c54"
+    },
+    {
+      "name": "Gentoo Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/gentoo-penguin-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681822&s=912ff47286e221242b3b367d0adfbc73"
+    },
+    {
+      "name": "Golden-Breasted Starling",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/golden-breasted-starling-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681631&s=6011799406e76eb97377d28db94eebb0"
+    },
+    {
+      "name": "Great Horned Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/great-horned-owl-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681949&s=6a2b6c809248a53b93a9ea0179703745"
+    },
+    {
+      "name": "Grey-Winged Trumpeter",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/grey-winged-trumpeter-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682443&s=2b4046e44331ea30d9779187781e614e"
+    },
+    {
+      "name": "Guam Kingfisher",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/guam-kingfisher-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682076&s=caffa2ed56152c1625b401615af4529a"
+    },
+    {
+      "name": "Helmeted Curassow",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/helmeted-curassow-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681470&s=bcdea71d834bc068567fb887f28d87fe"
+    },
+    {
+      "name": "Hooded Merganser",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/hooded-merganser-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681129&s=a9f4354deaebdffed94f941f2978ea4e"
+    },
+    {
+      "name": "Horned Puffin",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/puffin_meibaum_080907_0219.jpg?w=2100&h=1400&auto=compress%2Cformat&fit=crop&dm=1664903281&s=49a056446f44b617b4850a02797ef118"
+    },
+    {
+      "name": "Humboldt Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/humbolt-penguin-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681869&s=0a6787986a4756ae2e6b95a755fa5700"
+    },
+    {
+      "name": "King Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/KingPenguin_ForresterL_01.jpg?w=2650&h=1700&auto=compress%2Cformat&fit=crop&dm=1664903321&s=89ba0c6ae3ab0b2c951b8b81ba4a4441"
+    },
+    {
+      "name": "King Vulture",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/king-vulture-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681253&s=3f9b5d2ba10942b23f009afee6fcd22c"
+    },
+    {
+      "name": "Laughing Kookaburra",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/laughing-kookaburra-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682089&s=f8b9e3548a9e043f561f1919bc7a6a24"
+    },
+    {
+      "name": "Luzon Bleeding Heart Dove",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/luzon-bleeding-heart-dove-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681338&s=7fc8bfd0208fc9d9ba43af9ae57cd3b4"
+    },
+    {
+      "name": "Magnificent Ground-Pigeon",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/magnificent-ground-pigeon-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681353&s=ba17a43f1c8d24ef76e686328f412ee2"
+    },
+    {
+      "name": "Magpie Robin",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/magpie-robin-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681644&s=8756f9e966d2e66b48d3dc6409f44689"
+    },
+    {
+      "name": "Marbled Teal",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/Marbled-Teal-Ducks19-1-JoEllen-Toler-1_2022-12-13-200450_lhes.jpg?w=2378&h=1355&auto=compress%2Cformat&fit=crop&dm=1670961921&s=9814f4785aa1fcbd5f800fd7e22f0f61"
+    },
+    {
+      "name": "Mariana’s Fruit Dove",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/Marianas-Fruit-Dove-2-Christopher-Carter-2-1.jpg?w=3289&h=1851&auto=compress%2Cformat&fit=crop&dm=1670961751&s=812facce4b35272e915034036e542160"
+    },
+    {
+      "name": "Northern Pintail Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/Northern-Pintail-Christopher-Carter-1.jpg?w=2145&h=1207&auto=compress%2Cformat&fit=crop&dm=1667230181&s=6e08f8c9ecce13853f3dce804d951775"
+    },
+    {
+      "name": "Northern Shoveler",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/northern-shoveler-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643739962&s=f454a75cc80724ef2520ef976635a896"
+    },
+    {
+      "name": "Ostrich",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/Ostrich-2026-Colin-Dabbs_0001_card_2026-07-07-154734_zfze.jpg?w=800&h=533&auto=compress%2Cformat&fit=crop&dm=1783439254&s=a7404802eccbf7b64c4ec2fa9607266d"
+    },
+    {
+      "name": "Palawan Peacock Pheasant",
+      "emoji": "🦚",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/palawan-peacock-pheasant-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681494&s=b87987147fdab3200faef18b30341778"
+    },
+    {
+      "name": "Red-Billed Blue Magpie",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/red-billed-blue-magpie-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681676&s=5f0e4bcf57f0fc7b2e10354e3ca522ec"
+    },
+    {
+      "name": "Red-Billed Hornbill",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/red-billed-hornbill-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682099&s=9c7731a605a63409428bd2bf170be8f2"
+    },
+    {
+      "name": "Red-Legged Seriema",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/red-legged-seriema-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682458&s=ee2885d4dc8bbf0dd17f42e0ee63897c"
+    },
+    {
+      "name": "Rhinoceros Hornbill",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/rhinoceros-hornbill-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682111&s=93a583da070c16e7544a1f5013f18f63"
+    },
+    {
+      "name": "Ringed Teal",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/Ringed-Teal-JoEllen-Toler-1-1.jpg?w=2131&h=1500&auto=compress%2Cformat&fit=crop&dm=1666886349&s=bda2e02a771b26b4957984b2f65dc997"
+    },
+    {
+      "name": "Roseate Spoonbill",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/roseate-spoonbill-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682218&s=676e1762225072368bf3d7c3d0c1fa7b"
+    },
+    {
+      "name": "Ruddy Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/ruddy-duck-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681157&s=a669f7c58f84f584082d0b52b4ea0a76"
+    },
+    {
+      "name": "Saddlebill Stork",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/saddle-billed-stork-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682230&s=10ee748b33399966ad3b4fc5de13636c"
+    },
+    {
+      "name": "Saipan Golden White-Eye",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/saipan-golden-white-eye-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681688&s=540fd19b60631afcd662faa16ef7f26c"
+    },
+    {
+      "name": "Snowy Egret",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/snowy-egret-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682239&s=c88d81673058be59ce28a19e5d248518"
+    },
+    {
+      "name": "Southern Rockhopper Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/southern-rock-hopper-penguin-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681913&s=ef1e7129b9a1b8d0ffaeb49697b36e62"
+    },
+    {
+      "name": "Spectacled Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/spectacled-owl-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681960&s=35e5974bfcde76f46b8eb2553531cb27"
+    },
+    {
+      "name": "Spur-Winged Plover",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/spur-winged-plover-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682309&s=3e0476c265f4cfdb8d1864aecc222148"
+    },
+    {
+      "name": "Sunbittern",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/sunbittern-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682503&s=eb139724cfc4052eddc969e34e5272f1"
+    },
+    {
+      "name": "Swan Goose",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/swan-goose-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681171&s=8dacfa466293509733296fcb158c7fbe"
+    },
+    {
+      "name": "Tawny Frogmouth",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/tawny-frogmouth-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681995&s=8db0e1a126c2cc9861e1944916486e20"
+    },
+    {
+      "name": "Toco Toucan",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/toco-toucan-hero.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1667230350&s=c2aaaee151b2ec025cf78dba05e8e2c6"
+    },
+    {
+      "name": "Trumpeter Swan",
+      "emoji": "🦢",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/trumpeter-swan-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681185&s=425ad9d4dad987ee2df52f8cbb0c121d"
+    },
+    {
+      "name": "Tufted Puffin",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/tufted-puffin-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681952&s=ffd6a242071e1e909ff73e22ce38f4ce"
+    },
+    {
+      "name": "Victoria Crowned Pigeon",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/victoria-crowned-pigeon-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681372&s=b4e365f8db5a22c6cc0ee7f34ec84c04"
+    },
+    {
+      "name": "Vietnam Pheasant",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/vietnam-pheasant-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681508&s=7e901783f3bc4368749870420d040ea4"
+    },
+    {
+      "name": "White Ibis",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/white-ibis-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682252&s=7e5707ac95bdd768223a0949bbbcd732"
+    },
+    {
+      "name": "White-Cheeked Bulbul",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/white-cheeked-bulbul-card.jpg?w=793&h=450&auto=compress%2Cformat&fit=crop&dm=1643681700&s=eebbf430ef6eb0e6eaf154b64ec53788"
+    },
+    {
+      "name": "White-Headed Buffalo Weaver",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/white-headed-buffalo-weaver-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681713&s=59015ca6867d2a4b051eadd5e515225d"
+    },
+    {
+      "name": "White-Naped Crane",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/white-naped-crane-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682526&s=b61f2f22a53a0d6b4bdc98f781bb5eae"
+    },
+    {
+      "name": "White-Throated Ground Dove",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/white-throated-ground-dove-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643681387&s=e58ede32b282fa5e9db8c51ff9775cce"
+    },
+    {
+      "name": "Yellow-Crowned Night Heron",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://transforms.stlzoo.org/production/animals/yellow-crowned-night-heron-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1643682264&s=3fafdcc19d35aa863be57ba13c6c5269"
+    },
+    {
+      "name": "Aldabra Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/aldabra-tortoise-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638825613&s=8597f7c1d8c44ca48d15f517181b3389"
+    },
+    {
+      "name": "American Alligator",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/american-alligator-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638812335&s=1da31f11731b671deff56913890c7823"
+    },
+    {
+      "name": "Armenian Viper",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/armenian-viper-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638817008&s=9d11a583877364dcded32a0eb40cef5b"
+    },
+    {
+      "name": "Banded Gila Monster",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/banded-gila-monster-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638813204&s=90d9a7735ac01fe586e9a9e9be7edb4a"
+    },
+    {
+      "name": "Black Mamba",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/black-mamba-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638822548&s=ae767f338003513548f527d32bf415b4"
+    },
+    {
+      "name": "Black-Breasted Leaf Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/black-breasted-leaf-turtle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638829967&s=bdf36e9d5de2982d6372bcf20d7e0970"
+    },
+    {
+      "name": "Boelen's Python",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/boelens-python-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638817349&s=81162b0be22532327e4bc6333ad0b6ba"
+    },
+    {
+      "name": "Bullsnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/bullsnake-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638823520&s=806cf90a9ca77e81c0d7f999dfa343c0"
+    },
+    {
+      "name": "Caucasus Blunt Nosed Viper",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/caucasus-blunt-nosed-viper-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638822968&s=bcd032b53d3a2ceaa7dcfe9738d6c8ad"
+    },
+    {
+      "name": "Chinese Alligator",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/chinese-alligator-hero_2022-12-13-201001_jgqi.jpg?w=799&h=533&auto=compress%2Cformat&fit=crop&dm=1670962222&s=0ecb005396aa6f20a0651c313dc04cad"
+    },
+    {
+      "name": "Chinese Crocodile Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/chinese-crocodile-lizard-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638813379&s=2db4fe0426c71705193495e99902f24d"
+    },
+    {
+      "name": "Eastern Diamondback Rattlesnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/eastern-diamondback-rattlesnake-hero_2022-11-07-181822_czve.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1667845102&s=a252ab74da79ef9bb24b6b8e63015f79"
+    },
+    {
+      "name": "Gray's Monitor",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/grays-monitor-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638814454&s=5159601de982d872b0337ad4c2086872"
+    },
+    {
+      "name": "Jamaican Boa",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/jamaican-boa-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638819527&s=e6cc20b731332bd5cff243f86ecad5b5"
+    },
+    {
+      "name": "Jamaican Iguana",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/jamaican-iguana-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638814729&s=9f8f80f838817570514f5422129e55b9"
+    },
+    {
+      "name": "King Cobra",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/king-cobra-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638819796&s=c2cd4183a9caf5377b07e698b42da85a"
+    },
+    {
+      "name": "Komodo Dragon",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/komodo-Elden-605.jpg?w=4000&h=2252&auto=compress%2Cformat&fit=crop&dm=1760553210&s=b0a36a7fa90549f026a4856a4cdf5397"
+    },
+    {
+      "name": "McCord's Box Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/mccords-box-turtle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638829076&s=5c1f6a56d1b5ddd6beddc553d65f77bc"
+    },
+    {
+      "name": "Narrow-Headed Softshell Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/narrow-headed-softshell-turtle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638829231&s=a75694023e82f7c6b86fba6835961ff3"
+    },
+    {
+      "name": "Northern Spider Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/northern-spider-tortoise-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638829370&s=3c894415462f04e8169028c572c2e442"
+    },
+    {
+      "name": "Ocellate Mountain Viper",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/ocellate-mountain-viper-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638821452&s=027c3216a0f39df6215c5eb9bddef7cc"
+    },
+    {
+      "name": "Pig-Nosed Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/pig-nosed-turtle-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638829666&s=ce82ec632a48ae564f0e354ba84fbea3"
+    },
+    {
+      "name": "Scheltopusik",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/scheltopusik-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638813886&s=33354b879d9b9edd1126783554df0e49"
+    },
+    {
+      "name": "Timber Rattlesnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/timber-rattlesnake-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638821915&s=16aae364ed4605f98db667839e1737d7"
+    },
+    {
+      "name": "West African Gaboon Viper",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://transforms.stlzoo.org/production/animals/west-african-gaboon-viper-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638822050&s=d91b95f400d0a945db346ff32e1840d7"
+    },
+    {
+      "name": "Andean Marsupial Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/andean-marsupial-frog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638833371&s=2f29122c51fee8ae62da5036c53a711c"
+    },
+    {
+      "name": "Eastern Hellbender",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/eastern-hellbender-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638990457&s=8ef45abd05717e7d43f713b52fd5ad8e"
+    },
+    {
+      "name": "Green Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/green-toad-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638989079&s=c2bd12610736cbc829a62107b08d11e7"
+    },
+    {
+      "name": "Kiki Poison Dart Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/kiki-poison-dart-frog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638833391&s=5c0149c450af96b37dca06290cbf15bd"
+    },
+    {
+      "name": "Lake Titicaca Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/lake-titicaca-frog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638833401&s=9f481174fcfbbdcd43bd92bac3c7b9c6"
+    },
+    {
+      "name": "Mountain Chicken",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/mountain-chicken-frog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638988587&s=1a240bae9da047cec013210147b1924b"
+    },
+    {
+      "name": "Ozark Hellbender",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/ozark-hellbender-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638990578&s=173b0ae553bd3bc9a8002dcc83f2bd33"
+    },
+    {
+      "name": "Puerto Rican Crested Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/puerto-rican-crested-toad-1-Jason-Vogelsberg-1.JPG?w=3872&h=2592&auto=compress%2Cformat&fit=crop&dm=1666800306&s=06a01366276bdf5f9f32f8996646011c"
+    },
+    {
+      "name": "Rio Pescado Stubfoot Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/rio-pescado-stubfoot-toad-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638990289&s=ca093dd2520b8dde7c52c3f84d4ee0b5"
+    },
+    {
+      "name": "Spurrell's Leaf Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/spurrells-leaf-frog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638989994&s=b2b20b6561e3c27e21247baee10872aa"
+    },
+    {
+      "name": "Tomato Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/tomato-frog-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638988944&s=e85598e64c5bf13bf95304839ca17b7f"
+    },
+    {
+      "name": "Western Lesser Siren",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://transforms.stlzoo.org/production/animals/western-lesser-siren-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1638990812&s=1ffe54e3fc247441679cd82934c29f1c"
+    },
+    {
+      "name": "Centipedes",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://transforms.stlzoo.org/production/animals/baby-centipedes-019.jpg?w=2048&h=1536&auto=compress%2Cformat&fit=crop&dm=1671560603&s=f4fb7aae1b59057be4962850691726bd"
+    },
+    {
+      "name": "Death's Head Cockroach",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://transforms.stlzoo.org/production/animals/Deaths-Head-Cockroah-Dave-MerrittDGM_3656-1-1.jpg?w=3122&h=1580&auto=compress%2Cformat&fit=crop&dm=1667399364&s=44449de128eb62961b004399329a3f5b"
+    },
+    {
+      "name": "Eastern Carpenter Bee",
+      "emoji": "🐝",
+      "category": "Invertebrates",
+      "image": "https://transforms.stlzoo.org/production/animals/BEE72914winkelman-33-1_2022-11-01-152154_mapj.jpg?w=1956&h=1245&auto=compress%2Cformat&fit=crop&dm=1667316142&s=afe39fa2538b7fe611ca47e35f8ef068"
+    },
+    {
+      "name": "Flamboyant Flower Beetle",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://transforms.stlzoo.org/production/animals/Eudicella-gralli-001.jpg?w=4000&h=2667&auto=compress%2Cformat&fit=crop&dm=1671560702&s=e6a7e271e080a241511eb38f97b44ac6"
+    },
+    {
+      "name": "Golden Silk Spider",
+      "emoji": "🕷️",
+      "category": "Invertebrates",
+      "image": "https://transforms.stlzoo.org/production/animals/Golden-Silk-Spider_Ulreich_1-1.jpg?w=2500&h=1600&auto=compress%2Cformat&fit=crop&dm=1666972383&s=1809c6967630870215194c4988229d51"
+    },
+    {
+      "name": "Mexican Red-Kneed Tarantula",
+      "emoji": "🕷️",
+      "category": "Invertebrates",
+      "image": "https://transforms.stlzoo.org/production/animals/spider_meibaum_220719_59453-1-1.jpg?w=3300&h=2203&auto=compress%2Cformat&fit=crop&dm=1668097947&s=5b107e1b4fa8eb193c55c011bfddc11c"
+    },
+    {
+      "name": "Silkworm",
+      "emoji": "🪱",
+      "category": "Invertebrates",
+      "image": "https://transforms.stlzoo.org/production/animals/Silkworms21.2-JoEllen-Toler-1.jpg?w=2700&h=1700&auto=compress%2Cformat&fit=crop&dm=1666813568&s=a96e84590cfd8a2204ea6d1b1b0c869a"
+    },
+    {
+      "name": "Bamboo Sharks",
+      "emoji": "🦈",
+      "category": "Fish",
+      "image": "https://transforms.stlzoo.org/production/animals/White-Spotted-Bamboo_Shark-16x9-web.jpg?w=2875&h=1617&auto=compress%2Cformat&fit=crop&dm=1664915978&s=32bb2a8f4918ec842b4ad4c739909d81"
+    },
+    {
+      "name": "Bigmouth Buffalo Fish",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://transforms.stlzoo.org/production/animals/Smallmouth-Buffalo-Fish-KRFrey-21042021.jpg?w=2700&h=1750&auto=compress%2Cformat&fit=crop&dm=1664916182&s=d1d97493877d969f67935a03266186e8"
+    },
+    {
+      "name": "Cownose Stingray",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://transforms.stlzoo.org/production/animals/stingray_meibaum_220802_50369-1.jpg?w=4000&h=2667&auto=compress%2Cformat&fit=crop&dm=1669653374&s=abd0894137cae9249c1d7b5e923194e8"
+    },
+    {
+      "name": "Southern Stingray",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://transforms.stlzoo.org/production/animals/southern-stingray-card.jpg?w=800&h=450&auto=compress%2Cformat&fit=crop&dm=1637962393&s=76ffa1e0948d312fc83f51ade2cb3534"
+    },
+    {
+      "name": "Spotted Gar",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://transforms.stlzoo.org/production/animals/Spotted-Gar-KRFrey-16x9-web.jpg?w=2400&h=1350&auto=compress%2Cformat&fit=crop&dm=1664916472&s=7cffcec2b9fe65e7cf0d740feb616b92"
+    },
+    {
+      "name": "Spotted Tilapia",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://transforms.stlzoo.org/production/animals/spotted-tilapia-cichlid-01_2022-10-04-205111_dtik.jpg?w=662&h=503&auto=compress%2Cformat&fit=crop&dm=1664916856&s=295dfdf1c4443feae9818a83a9ce74b3"
+    }
+  ]
+}

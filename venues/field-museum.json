@@ -1,0 +1,224 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "field-museum",
+  "name": "Field Museum",
+  "type": "museum",
+  "location": {
+    "city": "Chicago",
+    "region": "IL",
+    "country": "US"
+  },
+  "website": "https://www.fieldmuseum.org/",
+  "description": "Chicago's iconic natural history museum featuring SUE the T. rex, Máximo the Titanosaur, Ancient Egypt, gems, and world culture halls.",
+  "emoji": "🦖",
+  "image": "https://www.datocms-assets.com/44232/1632764129-field2suevisitors1266-hewettwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400",
+  "imageAlt": "Evolving Planet and SUE the T. rex at the Field Museum",
+  "metadata": {
+    "sourceUrl": "https://www.fieldmuseum.org/discover/hall-and-galleries",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "Restoring Earth",
+      "emoji": "🌿",
+      "category": "Nature & Wildlife",
+      "image": "https://www.datocms-assets.com/44232/1632763413-17-069-2775-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Amerika Samoa",
+      "emoji": "🌍",
+      "category": "World Cultures",
+      "image": "https://www.datocms-assets.com/44232/1772829684-reggie-edited.webp?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Audubon’s Birds of America",
+      "emoji": "🦅",
+      "category": "Nature & Wildlife",
+      "area": "Brooker Gallery",
+      "image": "https://www.datocms-assets.com/44232/1730478420-gn90797_ofm_136_01d_cropped.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "The Brooker Gallery",
+      "emoji": "🗿",
+      "category": "Nature & Wildlife",
+      "area": "Brooker Gallery",
+      "image": "https://www.datocms-assets.com/44232/1632764517-audubon-c-field-museum-photo-by-michelle-kuo.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Crown Family PlayLab",
+      "emoji": "🧭",
+      "category": "Nature & Wildlife",
+      "image": "https://www.datocms-assets.com/44232/1633378388-17-069-2424-2-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Cyrus Tang Hall of China",
+      "emoji": "🌍",
+      "category": "World Cultures",
+      "image": "https://www.datocms-assets.com/44232/1632764927-17-069-1735.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "DNA Discovery Center",
+      "emoji": "🧬",
+      "category": "Earth & Science",
+      "image": "https://www.datocms-assets.com/44232/1632764694-17-069-3611-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Hall of Jades",
+      "emoji": "💎",
+      "category": "World Cultures",
+      "image": "https://www.datocms-assets.com/44232/1632763538-17-069-1450-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Grainger Hall of Gems",
+      "emoji": "💎",
+      "category": "Earth & Science",
+      "image": "https://www.datocms-assets.com/44232/1632764451-17-069-1189-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Grainger Science Hub",
+      "emoji": "🔬",
+      "category": "Earth & Science",
+      "area": "Stanley Field Hall",
+      "image": "https://www.datocms-assets.com/44232/1771873009-fieldiddayflubacker189.webp?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Evolving Planet & SUE the T. rex",
+      "emoji": "🦖",
+      "category": "Dinosaurs & Fossils",
+      "area": "Evolving Planet",
+      "image": "https://www.datocms-assets.com/44232/1632764129-field2suevisitors1266-hewettwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Inside Ancient Egypt",
+      "emoji": "🏺",
+      "category": "World Cultures",
+      "area": "Ground Floor",
+      "image": "https://www.datocms-assets.com/44232/1647370183-5-20a-20collection-20of-20pottery.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Looking at Ourselves",
+      "emoji": "🗿",
+      "category": "World Cultures",
+      "image": "https://www.datocms-assets.com/44232/1632764308-17-069-2824-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "The Machine Inside: Biomechanics",
+      "emoji": "🔬",
+      "category": "Earth & Science",
+      "image": "https://www.datocms-assets.com/44232/1637185997-biomechanicsgn91950064d.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Maori Meeting House Ruatepupuke II",
+      "emoji": "🌍",
+      "category": "World Cultures",
+      "image": "https://www.datocms-assets.com/44232/1632763834-17-069-3791-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Máximo the Titanosaur",
+      "emoji": "🦕",
+      "category": "Dinosaurs & Fossils",
+      "area": "Stanley Field Hall",
+      "image": "https://www.datocms-assets.com/44232/1632763919-fieldmuseummaximo-451-hewettwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "McDonald’s Fossil Preparation Lab",
+      "emoji": "🦴",
+      "category": "Dinosaurs & Fossils",
+      "image": "https://www.datocms-assets.com/44232/1633378404-17-069-4148-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Meet the Chicago Archaeopteryx",
+      "emoji": "🦖",
+      "category": "Dinosaurs & Fossils",
+      "area": "Evolving Planet",
+      "image": "https://www.datocms-assets.com/44232/1773417008-fieldarchaeopteryxpermanentinstallationflubacker022.webp?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Meteorites",
+      "emoji": "☄️",
+      "category": "Earth & Science",
+      "image": "https://www.datocms-assets.com/44232/1796160954-meteoritesimg0759-knightdropboxwebexport0.webp?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Native Truths: Our Voices, Our Stories",
+      "emoji": "🌍",
+      "category": "World Cultures",
+      "area": "Main Level (Floor 1)",
+      "image": "https://www.datocms-assets.com/44232/1780498814-fm_ntopening_052022_0949-2.webp?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Nature Walk & Messages from the Wilderness",
+      "emoji": "🌿",
+      "category": "Nature & Wildlife",
+      "image": "https://www.datocms-assets.com/44232/1632764410-17-069-6379-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.37&w=400"
+    },
+    {
+      "name": "Pawnee Earth Lodge",
+      "emoji": "🌍",
+      "category": "World Cultures",
+      "area": "Main Level (Floor 1)",
+      "image": "https://www.datocms-assets.com/44232/1634586796-17-069-3746-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Plants of the World",
+      "emoji": "🌿",
+      "category": "Nature & Wildlife",
+      "image": "https://www.datocms-assets.com/44232/1632763552-17-069-1530-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Regenstein Halls of the Pacific",
+      "emoji": "🌍",
+      "category": "World Cultures",
+      "image": "https://www.datocms-assets.com/44232/1639079774-17-069-1171-andersonwebexport0.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Rice Native Gardens",
+      "emoji": "🌿",
+      "category": "Nature & Wildlife",
+      "image": "https://www.datocms-assets.com/44232/1632764032-rng-nw-img1354.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Halls of the Ancient Americas",
+      "emoji": "🌍",
+      "category": "World Cultures",
+      "image": "https://www.datocms-assets.com/44232/1633378396-17-069-0497-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Gidwitz Hall of Birds",
+      "emoji": "🦅",
+      "category": "Nature & Wildlife",
+      "area": "Main Level (Floor 1)",
+      "image": "https://www.datocms-assets.com/44232/1632763512-17-069-5324-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Sobek the Spinosaurus",
+      "emoji": "🦖",
+      "category": "Dinosaurs & Fossils",
+      "area": "Stanley Field Hall",
+      "image": "https://www.datocms-assets.com/44232/1770684251-dsc_1116_crop.webp?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Underground Adventure",
+      "emoji": "🪲",
+      "category": "Nature & Wildlife",
+      "area": "Ground Floor",
+      "image": "https://www.datocms-assets.com/44232/1632764727-17-069-7390-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "What Is an Animal? & Animal Biology",
+      "emoji": "🐾",
+      "category": "Nature & Wildlife",
+      "image": "https://www.datocms-assets.com/44232/1632764214-17-069-5583-andersonwebexport.jpg?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    },
+    {
+      "name": "Woolly Dogs",
+      "emoji": "🐕",
+      "category": "Nature & Wildlife",
+      "area": "Main Level (Floor 1)",
+      "image": "https://www.datocms-assets.com/44232/1786557273-woolly_dogs_pod.webp?ar64=MTY6OQ&auto=format&crop=focalpoint&fit=crop&w=400"
+    }
+  ]
+}

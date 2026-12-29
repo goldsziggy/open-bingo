@@ -1,0 +1,227 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "chicago-botanic-garden",
+  "name": "Chicago Botanic Garden",
+  "type": "botanical-garden",
+  "location": {
+    "city": "Glencoe",
+    "region": "IL",
+    "country": "US"
+  },
+  "website": "https://www.chicagobotanic.org/",
+  "description": "385-acre Chicagoland living museum with themed display gardens, Japanese Garden, Model Railroad Garden, greenhouses, woods, and prairie.",
+  "emoji": "🌿",
+  "image": "https://www.chicagobotanic.org/sites/default/files/styles/card/public/2025/02/18/japanese-garden-winter.jpg?itok=m6G-uR4H",
+  "imageAlt": "Japanese Garden at Chicago Botanic Garden",
+  "itemLabel": {
+    "singular": "garden",
+    "plural": "gardens"
+  },
+  "metadata": {
+    "sourceUrl": "https://www.chicagobotanic.org/gardens",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "Aquatic Garden",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Bonsai Collection",
+      "emoji": "🎋",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Bulb Garden",
+      "emoji": "🌷",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Children's Growing Garden",
+      "emoji": "🌼",
+      "category": "Family & Hands-On"
+    },
+    {
+      "name": "Circle Garden",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Cove",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Crescent",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Dwarf Conifer Garden",
+      "emoji": "🌲",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Enabling Garden",
+      "emoji": "🌼",
+      "category": "Family & Hands-On"
+    },
+    {
+      "name": "English Oak Meadow",
+      "emoji": "🌲",
+      "category": "Woodlands & Prairie"
+    },
+    {
+      "name": "English Walled Garden",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Esplanade",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Evening Island",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Fruit & Vegetable Garden",
+      "emoji": "🥕",
+      "category": "Family & Hands-On"
+    },
+    {
+      "name": "Green Roof Garden",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Greenhouses",
+      "emoji": "🪴",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Heritage Garden",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Japanese Garden",
+      "emoji": "🎋",
+      "category": "Display Gardens",
+      "image": "https://www.chicagobotanic.org/sites/default/files/styles/card/public/2025/02/18/japanese-garden-winter.jpg?itok=m6G-uR4H"
+    },
+    {
+      "name": "Lake Cook Natural Area",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Lake Shorelines",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Lakeside Garden",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Landscape Garden",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "McDonald Woods",
+      "emoji": "🌲",
+      "category": "Woodlands & Prairie",
+      "image": "https://www.chicagobotanic.org/sites/default/files/styles/card/public/2026/12/08/mcdonaldwoodswinter.jpg?itok=P7q7GEni"
+    },
+    {
+      "name": "Model Railroad Garden",
+      "emoji": "🚂",
+      "category": "Family & Hands-On"
+    },
+    {
+      "name": "Native Plant Garden",
+      "emoji": "🌻",
+      "category": "Woodlands & Prairie"
+    },
+    {
+      "name": "Nature Play Garden",
+      "emoji": "🌼",
+      "category": "Family & Hands-On"
+    },
+    {
+      "name": "Barbara Brown Nature Reserve",
+      "emoji": "🌻",
+      "category": "Woodlands & Prairie"
+    },
+    {
+      "name": "PCSC Woods",
+      "emoji": "🌲",
+      "category": "Woodlands & Prairie"
+    },
+    {
+      "name": "Lavin Plant Evaluation Garden",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Picnic Glade",
+      "emoji": "🌳",
+      "category": "Family & Hands-On"
+    },
+    {
+      "name": "Dixon Prairie",
+      "emoji": "🌻",
+      "category": "Woodlands & Prairie",
+      "image": "https://www.chicagobotanic.org/sites/default/files/styles/card/public/2026/12/08/dixonprairiewinter.jpg?itok=IkyUslfb"
+    },
+    {
+      "name": "Rainwater Glen",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Rose Garden",
+      "emoji": "🌹",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Sensory Garden",
+      "emoji": "🌼",
+      "category": "Family & Hands-On"
+    },
+    {
+      "name": "Shida Evaluation Garden",
+      "emoji": "🌿",
+      "category": "Display Gardens"
+    },
+    {
+      "name": "Skokie River",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Spider Island",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Water Gardens",
+      "emoji": "🪷",
+      "category": "Water & Islands"
+    },
+    {
+      "name": "Waterfall Garden",
+      "emoji": "🌊",
+      "category": "Water & Islands"
+    }
+  ]
+}

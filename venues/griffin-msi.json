@@ -1,0 +1,199 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "griffin-msi",
+  "name": "Griffin Museum of Science and Industry",
+  "type": "science-center",
+  "location": {
+    "city": "Chicago",
+    "region": "IL",
+    "country": "US"
+  },
+  "website": "https://www.griffinmsi.org/",
+  "description": "Hands-on Chicago science museum featuring Science Storms, the U-505 Submarine, Henry Crown Space Center, and The Great Train Story.",
+  "emoji": "🔭",
+  "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742845343/msi/Science_Storm_Card_e2697f353d.jpg",
+  "imageAlt": "Science Storms at Griffin Museum of Science and Industry",
+  "metadata": {
+    "sourceUrl": "https://www.griffinmsi.org/exhibits",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "Christmas Around the World",
+      "emoji": "🎄",
+      "category": "Culture & Featured",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1760979303/msi/RS_31031_DSC_2687_lpr_4508598522.jpg"
+    },
+    {
+      "name": "Anne Frank The Exhibition",
+      "emoji": "📜",
+      "category": "Culture & Featured",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1771880022/msi/Anne_Frank_Portrait_Card_5c8f84fc5d.jpg"
+    },
+    {
+      "name": "Goodnight Moon",
+      "emoji": "🌙",
+      "category": "Culture & Featured",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1793023087/msi/Goodnight_Moon_card_63244_011661f605.png"
+    },
+    {
+      "name": "U-505 Submarine",
+      "emoji": "🚤",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742832833/msi/U505_Card_2e63266715.jpg"
+    },
+    {
+      "name": "Powering the Future",
+      "emoji": "⚡",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1778295456/msi/Powering_Future_cardbanner_fbd1165d1b.jpg"
+    },
+    {
+      "name": "Science Storms",
+      "emoji": "⚡",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742845343/msi/Science_Storm_Card_e2697f353d.jpg"
+    },
+    {
+      "name": "Steelmakers",
+      "emoji": "🏗️",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1758572496/msi/Steel_Makers_Home_Insurance_Building_Steel_Beams_1b383a0c31.jpg"
+    },
+    {
+      "name": "The Blue Paradox",
+      "emoji": "🌍",
+      "category": "Nature & Human Body",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742578776/msi/Blue_Paradox_Card_64cf9ee83f.jpg"
+    },
+    {
+      "name": "Colleen Moore's Fairy Castle",
+      "emoji": "🏰",
+      "category": "Culture & Featured",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742847492/msi/Fairy_Castle_Card_213c95547b.jpg"
+    },
+    {
+      "name": "Henry Crown Space Center",
+      "emoji": "🚀",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1755804493/msi/RS_25205_SMK_MSI_Name_Change_Preview_144_7ddcd7866f.jpg"
+    },
+    {
+      "name": "Numbers in Nature: A Mirror Maze",
+      "emoji": "🪞",
+      "category": "Nature & Human Body",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1743615920/msi/Numbersin_Nature_Card_ce9da3eff2.jpg"
+    },
+    {
+      "name": "Pioneer Zephyr",
+      "emoji": "🚂",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742844502/msi/Pioneer_Zephyr_Card_8f6f8876a0.jpg"
+    },
+    {
+      "name": "Take Flight",
+      "emoji": "✈️",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742846707/msi/Take_Flight_Card_10500578c9.jpg"
+    },
+    {
+      "name": "Transportation Gallery",
+      "emoji": "🚗",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742914634/msi/Transportation_Gallery_Card_50df05916a.jpg"
+    },
+    {
+      "name": "YOU! The Experience",
+      "emoji": "🔬",
+      "category": "Nature & Human Body",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742578746/msi/YOU_Card_e86f41a38e.jpg"
+    },
+    {
+      "name": "Art of the Bicycle",
+      "emoji": "🚲",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742578762/msi/Artof_Bicycle_Card_355f2ffe98.jpg"
+    },
+    {
+      "name": "Earth Revealed",
+      "emoji": "🌍",
+      "category": "Nature & Human Body",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742835044/msi/Earth_Revealed_Card_8f1e767c4c.jpg"
+    },
+    {
+      "name": "Extreme Ice",
+      "emoji": "❄️",
+      "category": "Nature & Human Body",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1752607352/msi/Extreme_Ice_Card1_f5300673d6.jpg"
+    },
+    {
+      "name": "Farm Tech",
+      "emoji": "🚜",
+      "category": "Nature & Human Body",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742844740/msi/Farm_Tech_Card_7edc354a58.jpg"
+    },
+    {
+      "name": "Flight and Motion Simulators",
+      "emoji": "✈️",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1759439103/msi/Flight_Simulators_0017_3751d03366.jpg"
+    },
+    {
+      "name": "Ships Gallery",
+      "emoji": "⛵",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742845365/msi/Ships_Gallery_Card_1c5de24911.jpg"
+    },
+    {
+      "name": "Swiss Jollyball",
+      "emoji": "⚙️",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742845305/msi/Swiss_Jolly_Ball_Card_d5a8cb0925.jpg"
+    },
+    {
+      "name": "The Great Train Story",
+      "emoji": "🚂",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742920820/msi/Great_Train_Story_Card_65032f27d9.jpg"
+    },
+    {
+      "name": "The Idea Factory",
+      "emoji": "💡",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742846658/msi/Idea_Factory_Card_1e947b7695.jpg"
+    },
+    {
+      "name": "VR Transporter",
+      "emoji": "🥽",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1759438892/msi/csm_vr_family_952dfcd8d6_cb3791494c.jpg"
+    },
+    {
+      "name": "Whispering Gallery",
+      "emoji": "🔊",
+      "category": "Physics & Engineering",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1742846384/msi/Whisper_Gallery_Card_c602517c63.jpg"
+    },
+    {
+      "name": "Yesterday’s Main Street",
+      "emoji": "🏛️",
+      "category": "Culture & Featured",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1763507364/msi/YMS_Card_f6bf080df6.jpg"
+    },
+    {
+      "name": "Black Creativity Juried Art Exhibition",
+      "emoji": "🎨",
+      "category": "Culture & Featured",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1759441861/msi/RS_37243_Black_Creativity2025_Juried_Art_Galleries_023_scr_5cdb41c766.jpg"
+    },
+    {
+      "name": "Cars That Moved America",
+      "emoji": "🚗",
+      "category": "Transport & Flight",
+      "image": "https://media.impactmit.com/image/upload/f_auto,c_limit,w_500/v1793374191/msi/Cars_Moved_card_Loco_f3c8dfa74b.jpg"
+    }
+  ]
+}

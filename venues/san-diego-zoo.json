@@ -1,0 +1,571 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "san-diego-zoo",
+  "name": "San Diego Zoo",
+  "type": "zoo",
+  "location": {
+    "city": "San Diego",
+    "region": "CA",
+    "country": "US"
+  },
+  "website": "https://zoo.sandiegozoo.org/",
+  "description": "World-renowned Balboa Park wildlife park in San Diego featuring mammals, birds, reptiles, amphibians, fish, and arthropods.",
+  "emoji": "🐆",
+  "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_cheetah.jpg?h=d1cb525d&itok=x_BPJsTP",
+  "imageAlt": "Cheetah at San Diego Zoo",
+  "metadata": {
+    "sourceUrl": "https://animals.sandiegozoo.org/animals",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "Agouti",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_agouti_0.jpg?h=d1cb525d&itok=WKOMzmTb"
+    },
+    {
+      "name": "Andean (Spectacled) Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_spectacledbear.jpg?h=d1cb525d&itok=kYegLzNs"
+    },
+    {
+      "name": "Antelope",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_antelope.jpg?h=bb668e92&itok=PGyybIrB"
+    },
+    {
+      "name": "Armadillo",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_armadillo_0.jpg?h=d1cb525d&itok=epKeNdCm"
+    },
+    {
+      "name": "Babirusa",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-02/animals_hero_barbirusa.jpg?h=9bffc0d4&itok=8G-ZX4eJ"
+    },
+    {
+      "name": "Bat",
+      "emoji": "🦇",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_bats.jpg?h=d1cb525d&itok=09iyIOoU"
+    },
+    {
+      "name": "Bat-Eared Fox",
+      "emoji": "🦊",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2018-07/animals_hero_bat-earedfox.jpg?h=de15547b&itok=wDwHXY46"
+    },
+    {
+      "name": "Binturong",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_binterong.jpg?h=d1cb525d&itok=AQRniUlQ"
+    },
+    {
+      "name": "Bonobo",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_bonobo.jpg?h=d1cb525d&itok=-avLUyb6"
+    },
+    {
+      "name": "Bontebok",
+      "emoji": "🦌",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-03/animals_hero_bontebok_02.jpg?h=d1cb525d&itok=QwBv9D94"
+    },
+    {
+      "name": "Brown Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_brownbear_1.jpg?h=d1cb525d&itok=ky6El71k"
+    },
+    {
+      "name": "Camel",
+      "emoji": "🐪",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_camels.jpg?h=b43c68f2&itok=fcsbA_wM"
+    },
+    {
+      "name": "Capybara",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_capybara.jpg?h=d1cb525d&itok=Rz5kcBq9"
+    },
+    {
+      "name": "Caracal",
+      "emoji": "🐱",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_caracal.jpg?h=4b80de07&itok=jbL2S3Fw"
+    },
+    {
+      "name": "Cheetah",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_cheetah.jpg?h=d1cb525d&itok=x_BPJsTP"
+    },
+    {
+      "name": "Chimpanzee",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_chimpanzee.jpg?h=d1cb525d&itok=eUvPjfdj"
+    },
+    {
+      "name": "Chinchilla",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-04/animals_hero-chinchilla.jpg?h=d1cb525d&itok=T1yKfhtf"
+    },
+    {
+      "name": "Clouded Leopard",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_clouded_leopard.jpg?h=d1cb525d&itok=nZLKS-qe"
+    },
+    {
+      "name": "Coati",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-08/hero-coati.jpg?h=f18bd5e7&itok=vgK3A6DK"
+    },
+    {
+      "name": "Coquerel's Sifaka",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-12/animals_hero_sifakad.jpg?h=d1cb525d&itok=Q9jpYkHU"
+    },
+    {
+      "name": "African Penguin",
+      "emoji": "🐧",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_penguin_02_1.jpg?h=82c7503b&itok=KFPBKzZo"
+    },
+    {
+      "name": "African Pygmy Falcon",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2018-08/animals_hero_pygmy-falcon.jpg?h=d1cb525d&itok=VOQmKYcP"
+    },
+    {
+      "name": "African Pygmy Goose",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_pygmy_goose.jpg?h=7ccc6fb8&itok=P4vzj3oc"
+    },
+    {
+      "name": "American Kestrel",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-03/animals_hero_americankestrel.jpg?h=d1cb525d&itok=580Z7n_0"
+    },
+    {
+      "name": "Andean Condor",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_andeancondor.jpg?h=d1cb525d&itok=sshfF_o7"
+    },
+    {
+      "name": "Australian Brush-Turkey",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2018-06/animals_hero_brushturkey.jpg?h=cee7880a&itok=pbZ3Pbem"
+    },
+    {
+      "name": "Bald Eagle",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_bald_eagle.jpg?h=d1cb525d&itok=ekRp-9qb"
+    },
+    {
+      "name": "Bali Myna",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_balimyna.jpg?h=d1cb525d&itok=TO2RqAos"
+    },
+    {
+      "name": "Beautiful Sunbird",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-08/animals_hero_beautiful-sunbir.jpg?h=d1cb525d&itok=TxvsaixL"
+    },
+    {
+      "name": "Bee-Eater",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-03/animals_hero_bee-eaters.jpg?h=31e23881&itok=o2zkcemk"
+    },
+    {
+      "name": "Bird of Paradise",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_Raggiana_bird_paradise.jpg?h=d1cb525d&itok=1ZlBeZfN"
+    },
+    {
+      "name": "Bowerbird",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_bowerbird.jpg?h=b72603ca&itok=rbuJmzUI"
+    },
+    {
+      "name": "Burrowing Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-03/animals_hero_burrowingowl.jpg?h=d1cb525d&itok=HJxy6gcp"
+    },
+    {
+      "name": "California Condor",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_california_condor.jpg?h=d1cb525d&itok=8pN2lcT-"
+    },
+    {
+      "name": "Cassowary",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_cassowary.jpg?h=d1cb525d&itok=Z3NSHDze"
+    },
+    {
+      "name": "Cock-of-the-Rock",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-08/hero-cock-of-the-rock.jpg?h=a5b921d6&itok=A1OMTdqY"
+    },
+    {
+      "name": "Cockatoo",
+      "emoji": "🦜",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_cockatoo.jpg?h=fbae498a&itok=McGoB7mh"
+    },
+    {
+      "name": "Crane",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_crane.jpg?h=d1cb525d&itok=QozZZ1ih"
+    },
+    {
+      "name": "Crowned Eagle",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animal_hero_african_crowned_eagle.jpg?h=d1cb525d&itok=rYtswTX8"
+    },
+    {
+      "name": "Emu",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_emu_0.jpg?h=d1cb525d&itok=6vl4-qqy"
+    },
+    {
+      "name": "African Spurred Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_african_spurred_tortoise.jpg?h=d1cb525d&itok=7vKGxigT"
+    },
+    {
+      "name": "Anaconda",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_anaconda.jpg?h=d1cb525d&itok=6jMF0BIi"
+    },
+    {
+      "name": "Boa",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_boa.jpg?h=d1cb525d&itok=-QIlGNQz"
+    },
+    {
+      "name": "Chameleon",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_chameleon.jpg?h=35ed8d77&itok=hA1K49QA"
+    },
+    {
+      "name": "Cobra",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_cobra.jpg?h=d1cb525d&itok=TMMyBfwd"
+    },
+    {
+      "name": "Crocodilian",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_crocodilian_0.jpg?h=6df1fe44&itok=wiPsq_F5"
+    },
+    {
+      "name": "Desert Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_desert_tortoise.jpg?h=d1cb525d&itok=_Q-7m83k"
+    },
+    {
+      "name": "Galápagos Giant Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_galapagos.jpg?h=d1cb525d&itok=tvm977SG"
+    },
+    {
+      "name": "Gila Monster",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_gila_monster_0.jpg?h=d1cb525d&itok=KD18X06X"
+    },
+    {
+      "name": "Kingsnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_kingsnake.jpg?h=d1cb525d&itok=KtxA47tP"
+    },
+    {
+      "name": "Komodo Dragon",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_komodo_dragon_0.jpg?h=d1cb525d&itok=1SM6wts-"
+    },
+    {
+      "name": "Leopard Gecko",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-03/animals_hero_leopardgecko.jpg?h=59644396&itok=P5PrNuwF"
+    },
+    {
+      "name": "Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_lizards.jpg?h=d1cb525d&itok=N-MBQRXO"
+    },
+    {
+      "name": "Pancake Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_pancake_tortoise.jpg?h=d1cb525d&itok=loMoj_mE"
+    },
+    {
+      "name": "Python",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_burmesepython.jpg?h=6151033b&itok=bHILFne7"
+    },
+    {
+      "name": "Rattlesnake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_rattlesnake_0.jpg?h=a458e390&itok=-ThGPLF0"
+    },
+    {
+      "name": "Slender-Snouted Crocodile",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_slender_snouted_croc.jpg?h=d1cb525d&itok=QUaT4G41"
+    },
+    {
+      "name": "Snake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_snakes.jpg?h=40881e07&itok=1qt4ym98"
+    },
+    {
+      "name": "Tuatara",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/hero_tuatara.jpg?h=d1cb525d&itok=Cfvfi1Il"
+    },
+    {
+      "name": "Turtle and Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_turtle.jpg?h=d1cb525d&itok=8AnLHkIs"
+    },
+    {
+      "name": "Axolotl",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-09/hero-axolotl.jpg?h=d1cb525d&itok=W5prr6s_"
+    },
+    {
+      "name": "Caecilian",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_Caecilian_0.jpg?h=d1cb525d&itok=0C20Km-h"
+    },
+    {
+      "name": "Chinese Giant Salamander",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-05/animals_giantchinesesalamander.jpg?h=e25994d7&itok=t8leS7z2"
+    },
+    {
+      "name": "Frog and Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_frog_toad_0.jpg?h=6e388954&itok=eztXuQTd"
+    },
+    {
+      "name": "Goliath Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2018-07/animals_hero_goliath-frog.jpg?h=d1cb525d&itok=GsW43jDM"
+    },
+    {
+      "name": "Mantella",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_mantella.jpg?h=d1cb525d&itok=tQ7KvyDS"
+    },
+    {
+      "name": "Panamanian Golden Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_frog_panamanian_golden.jpg?h=d1cb525d&itok=Abg_EYuf"
+    },
+    {
+      "name": "Poison Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_poison_frog.jpg?h=d1cb525d&itok=PYWhS95e"
+    },
+    {
+      "name": "Salamander and Newt",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_salamander.jpg?h=d1cb525d&itok=uTWrlNyu"
+    },
+    {
+      "name": "Surinam Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/hero_surinam_toad_animals.jpg?h=d1cb525d&itok=kiXCvMBo"
+    },
+    {
+      "name": "Ant",
+      "emoji": "🐜",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-09/animals_hero_ants.jpg?h=d1cb525d&itok=hRPr-35A"
+    },
+    {
+      "name": "Bee",
+      "emoji": "🐝",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_bees.jpg?h=d1cb525d&itok=hUVOq8ch"
+    },
+    {
+      "name": "Beetle",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_beetle.jpg?h=d1cb525d&itok=QEMRywWO"
+    },
+    {
+      "name": "Butterfly, Moth, and Skipper",
+      "emoji": "🦋",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_butterfly.jpg?h=98afb83f&itok=H7C-yBxF"
+    },
+    {
+      "name": "Dragonfly and Damselfly",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_dragonfly.jpg?h=f7bf9fe5&itok=TgnszhUF"
+    },
+    {
+      "name": "Dung Beetle",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_dung_beetle.jpg?h=d1cb525d&itok=NjV5U30y"
+    },
+    {
+      "name": "Giant African Millipede",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-02/hero_giant_millipede.jpg?h=2ac31d4e&itok=XtQX5j6Z"
+    },
+    {
+      "name": "Ladybug",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/animals_hero_ladybug.jpg?h=d1cb525d&itok=Mg6-0nhT"
+    },
+    {
+      "name": "Lord Howe Island Stick Insect",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-10/animals_hero_lord_howe.jpg?h=d1cb525d&itok=MgdfItmt"
+    },
+    {
+      "name": "Monarch Butterfly",
+      "emoji": "🦋",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2021-03/animals_monarch_hero.jpg?h=60f9f39d&itok=Yq2HFgVc"
+    },
+    {
+      "name": "Quino Checkerspot Butterfly",
+      "emoji": "🦋",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2025-12/8372_Quino-checkerspot-butterfly%281%29.jpg?h=d1cb525d&itok=DNJHHU2F"
+    },
+    {
+      "name": "Scorpion",
+      "emoji": "🦂",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_scorpion.jpg?h=97225a53&itok=jtnyMUMp"
+    },
+    {
+      "name": "Spider",
+      "emoji": "🕷️",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_spider_web.jpg?h=d1cb525d&itok=idUzzbaE"
+    },
+    {
+      "name": "Stick Insect",
+      "emoji": "🪲",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-02/animals_hero_stick_insect.jpg?h=b5a888ba&itok=K3EKoCc4"
+    },
+    {
+      "name": "Tarantula",
+      "emoji": "🕷️",
+      "category": "Invertebrates",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-08/animals_hero_spiders.jpg?h=d1cb525d&itok=KwGVLuR4"
+    },
+    {
+      "name": "Banded Archer Fish",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-03/animals_hero_banded_archer_fish.jpg?h=d1cb525d&itok=EJFNZ45s"
+    },
+    {
+      "name": "Cichlid",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-04/animals_hero_cichlid_03.jpg?h=4e7dc608&itok=N2oLOaHj"
+    },
+    {
+      "name": "Koi",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2016-11/Koi.jpg?h=d1cb525d&itok=DXN7SF6s"
+    },
+    {
+      "name": "Leopard Shark",
+      "emoji": "🦈",
+      "category": "Fish",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2017-04/animals_hero_leopard_shark.jpg?h=3e061cd0&itok=f_vPB9Y8"
+    },
+    {
+      "name": "Pumpkinseed Sunfish",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-03/hero-pumpkinseedfish.jpg?h=b8b6bad0&itok=hz3niEV9"
+    },
+    {
+      "name": "West African Lungfish",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://animals.sandiegozoo.org/sites/default/files/styles/view_thumbnail/public/2019-12/hero-westafricanlungfish.jpg?h=d1cb525d&itok=AGux0fB7"
+    }
+  ]
+}
