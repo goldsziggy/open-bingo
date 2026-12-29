@@ -55,41 +55,43 @@
 
       <!-- VIEW 1: VENUE EXPLORER -->
       <section id="exploreView" class="view-section explore-view" aria-labelledby="exploreHeading">
-        <div class="explorer-hero">
-          <p class="hero-kicker">Free &amp; Open Learning</p>
-          <h1 id="exploreHeading">Getting kids excited to explore.</h1>
-          <p class="hero-mission">
-            Free printable and phone-playable bingo for our nation&apos;s zoos, parks, museums,
-            and more—built for family outings and classrooms.
-          </p>
+        <div class="explore-top">
+          <div class="explorer-hero">
+            <p class="hero-kicker">Free &amp; Open Learning</p>
+            <h1 id="exploreHeading">Getting kids excited to explore.</h1>
+            <p class="hero-mission">
+              Free printable and phone-playable bingo for our nation&apos;s zoos, parks, museums,
+              and more—built for family outings and classrooms.
+            </p>
 
-          <div class="hero-search-wrap">
-            <label for="venueSearch" class="sr-only">Search venues by name, city, state, or category</label>
-            <span class="search-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-            </span>
-            <input
-              type="search"
-              id="venueSearch"
-              placeholder="Search zoos, museums, or cities..."
-              autocomplete="off"
-            />
+            <div class="hero-search-wrap">
+              <label for="venueSearch" class="sr-only">Search venues by name, city, state, or category</label>
+              <span class="search-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </span>
+              <input
+                type="search"
+                id="venueSearch"
+                placeholder="Search zoos, museums, parks, or cities..."
+                autocomplete="off"
+              />
+            </div>
           </div>
-        </div>
 
-        <p id="explorerSummary" class="sr-only" aria-live="polite">Loading venues...</p>
+          <p id="explorerSummary" class="sr-only" aria-live="polite">Loading venues...</p>
 
-        <div id="venueCardGrid" class="venue-card-grid"></div>
+          <div id="venueCardGrid" class="venue-card-grid"></div>
 
-        <div id="explorerEmpty" class="empty-state" hidden>
-          <p><strong>No matching venues yet.</strong></p>
-          <p>Want your local zoo, museum, aquarium, or park in Open Bingo?</p>
-          <button type="button" class="btn btn-primary" id="emptyRequestBtn">
-            Request this venue
-          </button>
+          <div id="explorerEmpty" class="empty-state" hidden>
+            <p><strong>No matching venues yet.</strong></p>
+            <p>Want your local zoo, museum, aquarium, or park in Open Bingo?</p>
+            <button type="button" class="btn btn-primary" id="emptyRequestBtn">
+              Request this venue
+            </button>
+          </div>
         </div>
 
         <section class="story-band" aria-labelledby="storyHeading">
@@ -110,29 +112,31 @@
         </section>
 
         <footer class="site-footer">
-          <span class="footer-note">Open source &middot; Free forever</span>
-          <div class="footer-links">
-            <button type="button" class="footer-link" id="footerRequestBtn">
-              Request a zoo or museum
-            </button>
-            <a
-              id="contributeLink"
-              class="footer-link"
-              href="https://github.com/goldsziggy/open-bingo/blob/master/CONTRIBUTING.md"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Contribute on GitHub
-            </a>
-            <a
-              id="coffeeButton"
-              class="footer-link"
-              href="https://buymeacoffee.com/goldsziggy"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Buy me a coffee
-            </a>
+          <div class="site-footer-inner">
+            <span class="footer-note">Open source &middot; Free forever</span>
+            <div class="footer-links">
+              <button type="button" class="footer-link" id="footerRequestBtn">
+                Request a zoo or museum
+              </button>
+              <a
+                id="contributeLink"
+                class="footer-link"
+                href="https://github.com/goldsziggy/open-bingo/blob/master/CONTRIBUTING.md"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Contribute on GitHub
+              </a>
+              <a
+                id="coffeeButton"
+                class="footer-link"
+                href="https://buymeacoffee.com/goldsziggy"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Buy me a coffee
+              </a>
+            </div>
           </div>
         </footer>
       </section>
