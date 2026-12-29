@@ -34,7 +34,7 @@ const SEARCH_DEBOUNCE_MS = 120;
 
 const state = {
   view: "explore", // "explore" | "builder" | "request"
-  mode: "play", // "play" | "print"
+  mode: "print", // "print" | "play"
   theme: "field-guide",
   manifest: [],
   manifestById: new Map(),
@@ -267,8 +267,8 @@ function syncUrlState() {
 
     if (state.view === "builder" && state.activeVenue) {
       url.searchParams.set("venue", state.activeVenue.id);
-      if (state.mode === "print") {
-        url.searchParams.set("mode", "print");
+      if (state.mode === "play") {
+        url.searchParams.set("mode", "play");
       }
     } else if (state.view === "request") {
       url.searchParams.set("view", "request");
@@ -355,7 +355,7 @@ function buildVenueCardElement(venue) {
   card.type = "button";
   card.className = "venue-card";
   card.dataset.venueId = venue.id;
-  card.setAttribute("aria-label", `${venue.name}, ${metaText}. Play or print bingo.`);
+  card.setAttribute("aria-label", `${venue.name}, ${metaText}. Print or play bingo.`);
 
   const media = document.createElement("span");
   media.className = "venue-card-media";
@@ -385,7 +385,7 @@ function buildVenueCardElement(venue) {
   footer.className = "venue-card-footer";
 
   const actionLabel = document.createElement("span");
-  actionLabel.textContent = "Play or print";
+  actionLabel.textContent = "Print or play";
 
   const arrow = document.createElement("span");
   arrow.className = "venue-card-arrow";
@@ -1037,7 +1037,7 @@ function setActiveVenue(venue, { mode = state.mode, syncUrl = true } = {}) {
   }
 }
 
-async function openVenueInBuilder(venueId, mode = "play") {
+async function openVenueInBuilder(venueId, mode = "print") {
   clearGlobalError();
   clearFormError();
   try {
@@ -1215,7 +1215,7 @@ function wireEvents() {
   dom.venueCardGrid.addEventListener("click", (event) => {
     const card = event.target.closest(".venue-card[data-venue-id]");
     if (!card) return;
-    openVenueInBuilder(card.dataset.venueId, "play");
+    openVenueInBuilder(card.dataset.venueId, "print");
   });
 
   if (dom.loadMoreVenuesBtn) {
@@ -1414,7 +1414,7 @@ async function init() {
     const params = new URLSearchParams(window.location.search);
     const requestedVenue = params.get("venue");
     const requestedView = params.get("view");
-    const requestedMode = params.get("mode") === "print" ? "print" : "play";
+    const requestedMode = params.get("mode") === "play" ? "play" : "print";
 
     if (requestedView === "request") {
       setView("request", { syncUrl: false });

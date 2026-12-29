@@ -1,0 +1,221 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "discovery-world",
+  "name": "Discovery World",
+  "type": "science-center",
+  "location": {
+    "city": "Milwaukee",
+    "region": "WI",
+    "country": "US"
+  },
+  "website": "https://discoveryworld.org/",
+  "description": "Milwaukee lakefront science museum and Great Lakes aquarium featuring hands-on Tech Side labs, Aqua Side tanks, and outdoor sculptures.",
+  "emoji": "🔭",
+  "image": "https://discoveryworld.org/wp-content/uploads/2022/08/ExhibitsAquarium-scaled.jpg",
+  "imageAlt": "Aquarium exhibit at Discovery World Milwaukee",
+  "metadata": {
+    "sourceUrl": "https://discoveryworld.org/exhibits/",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "All Aboard",
+      "emoji": "🚂",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/AllAboard1_1920x960-scaled.jpg"
+    },
+    {
+      "name": "Aquarium",
+      "emoji": "🐠",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/ExhibitsAquarium-scaled.jpg"
+    },
+    {
+      "name": "Automation Everywhere",
+      "emoji": "🤖",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/DreamMachine_1920x960_2-scaled.jpg"
+    },
+    {
+      "name": "Block Party",
+      "emoji": "🧱",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/05/BlockParty-scaled.jpg"
+    },
+    {
+      "name": "Caribbean Tank",
+      "emoji": "🐠",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/03/CarribWeb.jpg"
+    },
+    {
+      "name": "Doodle Studio",
+      "emoji": "🎨",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2024/11/web2-scaled.jpg"
+    },
+    {
+      "name": "Drive Sim",
+      "emoji": "🏎️",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/innovation-7Y9A3741.jpg"
+    },
+    {
+      "name": "Exploration Station",
+      "emoji": "🔬",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2024/12/ExplorationStation_Scaled-scaled.jpg"
+    },
+    {
+      "name": "Flight",
+      "emoji": "✈️",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/03/DSC01342.jpg"
+    },
+    {
+      "name": "Great Lakes Future",
+      "emoji": "🌊",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/website_experiences_great_lakes_future2560x1281-scaled.jpg"
+    },
+    {
+      "name": "Innovation Station",
+      "emoji": "🔬",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/InnovStation_1920x960-scaled.jpg"
+    },
+    {
+      "name": "Junior Scientist",
+      "emoji": "🔬",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2025/09/25_jrscientist.jpg"
+    },
+    {
+      "name": "Kohl’s Design It! Lab",
+      "emoji": "🎨",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/KDI2_1920x960-scaled.jpg"
+    },
+    {
+      "name": "Lake Michigan Tank",
+      "emoji": "🐠",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/03/LakeMichigan_1920x960-scaled.jpg"
+    },
+    {
+      "name": "Les Paul’s House of Sound",
+      "emoji": "🎸",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/LesPaul_1920x960-scaled.jpg"
+    },
+    {
+      "name": "Magic Mirror",
+      "emoji": "🪞",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2025/11/25_MagicMirror-1-scaled.jpg"
+    },
+    {
+      "name": "Me, Undersea",
+      "emoji": "🐠",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/05/MeUndersea-scaled.jpg"
+    },
+    {
+      "name": "Michael J. Cudahy’s Footprints",
+      "emoji": "🗿",
+      "category": "Main Building",
+      "area": "Main Building",
+      "image": "https://discoveryworld.org/wp-content/uploads/2025/03/25_CudahyFootprintWeb-scaled.jpg"
+    },
+    {
+      "name": "Milwaukee Muscle",
+      "emoji": "💪",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/Milw-Muscle_1920x960.jpg"
+    },
+    {
+      "name": "Physics & You",
+      "emoji": "⚙️",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/physics-7Y9A0761.jpg"
+    },
+    {
+      "name": "Power On",
+      "emoji": "⚡",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/PowerOn_1920x960-scaled.jpg"
+    },
+    {
+      "name": "Simple Machines",
+      "emoji": "⚙️",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/SimpleMach.jpg"
+    },
+    {
+      "name": "The Challenge",
+      "emoji": "⛵",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/ExhibitsChallenge-scaled.jpg"
+    },
+    {
+      "name": "The Founders Statue",
+      "emoji": "🗿",
+      "category": "Outside",
+      "area": "Outside",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/07/TheFoundersWeb-scaled.jpg"
+    },
+    {
+      "name": "Touch Tank",
+      "emoji": "🦀",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/03/TouchTank23_1920x960-scaled.jpg"
+    },
+    {
+      "name": "Virtual Explorer",
+      "emoji": "🥽",
+      "category": "Tech Side",
+      "area": "Tech Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/1920x960-Virt-Expl-2.jpg"
+    },
+    {
+      "name": "Weird & Wild",
+      "emoji": "🌊",
+      "category": "Aqua Side",
+      "area": "Aqua Side",
+      "image": "https://discoveryworld.org/wp-content/uploads/2023/03/DartFrogWeb-scaled.jpg"
+    },
+    {
+      "name": "Wind Leaves",
+      "emoji": "🍃",
+      "category": "Outside",
+      "area": "Outside",
+      "image": "https://discoveryworld.org/wp-content/uploads/2022/08/ExperiencesWindLeaves-scaled.jpg"
+    }
+  ]
+}

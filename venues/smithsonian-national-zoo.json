@@ -1,0 +1,745 @@
+{
+  "$schema": "../schemas/venue.schema.json",
+  "id": "smithsonian-national-zoo",
+  "name": "Smithsonian's National Zoo",
+  "type": "zoo",
+  "location": {
+    "city": "Washington",
+    "region": "DC",
+    "country": "US"
+  },
+  "website": "https://nationalzoo.si.edu/",
+  "description": "Free Smithsonian zoological park in Washington, D.C. home to giant pandas, Asian elephants, great apes, big cats, and reptiles.",
+  "emoji": "🐼",
+  "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-01/20241030-817A8773-16RP.jpg?h=f6ccde7b&itok=m27pXZwZ",
+  "imageAlt": "Giant Panda at Smithsonian's National Zoo",
+  "metadata": {
+    "sourceUrl": "https://nationalzoo.si.edu/animals/list",
+    "lastVerified": "2026-12-29",
+    "contributors": [
+      "goldsziggy"
+    ]
+  },
+  "items": [
+    {
+      "name": "Aldabra Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/aldabratortoise-001.jpg?h=4208af69&itok=FdA8_2yV"
+    },
+    {
+      "name": "Asian Elephant",
+      "emoji": "🐘",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/elephant-002.jpg?h=84fcb377&itok=Z_5DKIAg"
+    },
+    {
+      "name": "Beaver",
+      "emoji": "🦫",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20181031-skipbrown112.jpg?h=8165685c&itok=pm4Zj1JC"
+    },
+    {
+      "name": "Fennec Fox",
+      "emoji": "🦊",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/fennecfox-10.jpg?h=8165685c&itok=0vILZF7-"
+    },
+    {
+      "name": "Giant Panda",
+      "emoji": "🐼",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-01/20241030-817A8773-16RP.jpg?h=f6ccde7b&itok=m27pXZwZ"
+    },
+    {
+      "name": "Kori Bustard",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/koribustard-001.jpg?h=79cb99dc&itok=Q5hIpDGS"
+    },
+    {
+      "name": "Lion",
+      "emoji": "🦁",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/africanlion-006_0.jpg?h=79cb99dc&itok=cLsJfb7A"
+    },
+    {
+      "name": "Orangutan",
+      "emoji": "🦧",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/orangutan-002.jpg?h=79cb99dc&itok=0gNgm4Uu"
+    },
+    {
+      "name": "African Clawed Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/africanclawedfrog-001.jpg?h=79cb99dc&itok=szmTCfYQ"
+    },
+    {
+      "name": "African Plated Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20180131-9007jpj.png?h=8165685c&itok=oo2tTXLV"
+    },
+    {
+      "name": "Allen's Swamp Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/allensswampmonkey-002.jpg?h=79cb99dc&itok=a5URxnz8"
+    },
+    {
+      "name": "Alligator Snapping Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/alligator-snapping-turtle-001.jpg?h=8165685c&itok=Kjv3w4E1"
+    },
+    {
+      "name": "Alpaca",
+      "emoji": "🦙",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/alpaca-01.jpg?h=50f67d64&itok=xKBHpJhg"
+    },
+    {
+      "name": "American Alligator",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/americanalligator-002.jpg?h=e328101e&itok=FtmZbY6t"
+    },
+    {
+      "name": "American Avocet",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/american-avocet-20211007-817a0014-022rp.png?itok=ZX1lC2jj"
+    },
+    {
+      "name": "American Flamingo",
+      "emoji": "🦩",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/americanflamingo-001.jpg?h=4a7d1ed4&itok=sr5OXvQP"
+    },
+    {
+      "name": "American Golden Plover",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-03/20250226-817A1903-11RP.jpg?h=7ec61fad&itok=Jq7Z4WC8"
+    },
+    {
+      "name": "American Oystercatcher",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20230524-817a3943-enhanced-nr-004rp-1400x700.png?h=9391274d&itok=R7JTTrqB"
+    },
+    {
+      "name": "American Wigeon",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/american-wigeon-20210326-817a2039-020rp.png?itok=WlQeRW3k"
+    },
+    {
+      "name": "Andean Bear",
+      "emoji": "🐻",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/andeanbear-003.jpg?h=79cb99dc&itok=hl_ycH0m"
+    },
+    {
+      "name": "Aquatic Caecilian",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/aquaticcaecilian-002.jpg?h=22e463e0&itok=hIaZHKCu"
+    },
+    {
+      "name": "Arapaima",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2024-09/20130613-24AW.jpg?h=02851bed&itok=bnHz7twK"
+    },
+    {
+      "name": "Asian Small-Clawed Otter",
+      "emoji": "🦦",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/asiansmallclawedotter-001.jpg?h=87e01cd1&itok=VlUcIhVH"
+    },
+    {
+      "name": "Australian Big-Headed Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-02/20240626-817A3468-18RP.jpg?h=ef033f5c&itok=r1jguB_U"
+    },
+    {
+      "name": "Australian Snake-Necked Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20240626-817A3415-13RP.jpg?h=8165685c&itok=nsdWSysk"
+    },
+    {
+      "name": "Bald Eagle",
+      "emoji": "🦅",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/baldeagle-002.jpg?h=79cb99dc&itok=nLR5RUGW"
+    },
+    {
+      "name": "Baltimore Oriole",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/baltimore-oriole-male-20220126-817a2469-023rp.png?itok=lkA2-RpM"
+    },
+    {
+      "name": "Band-Tailed Pigeon",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/band-tailed-pigeon-1-20220126-817a2529-038rp.png?h=35710c72&itok=8DoyWxWz"
+    },
+    {
+      "name": "Banded Leporinus",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/manybandedleporinus-001-reverse.jpg?h=79cb99dc&itok=H4xc_6t_"
+    },
+    {
+      "name": "Barred Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/barredowl-003.jpg?h=13e7dbea&itok=460oERnW"
+    },
+    {
+      "name": "Barred Tiger Salamander",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20190905229cpm_0.jpg?h=8165685c&itok=GvfSS6kh"
+    },
+    {
+      "name": "Bat-Eared Fox",
+      "emoji": "🦊",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20250430-817A5065-04RP.jpg?h=6acbff97&itok=A48C4zp5"
+    },
+    {
+      "name": "Bearded Emperor Tamarin",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/emperor-tamarin-004-649a2547.jpg?h=8165685c&itok=uFeTeCDi"
+    },
+    {
+      "name": "Bennett's Wallaby",
+      "emoji": "🦘",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/wallaby_649a9703-1400x700-web.jpg?h=19754b21&itok=StA8fXkn"
+    },
+    {
+      "name": "Black and Rufous Elephant Shrew",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20090227-043MM.png?h=9e625196&itok=IFCWOg50"
+    },
+    {
+      "name": "Black Pacu",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/blackpacu-001-reverse.jpg?h=ba660047&itok=fASI9NjC"
+    },
+    {
+      "name": "Black Tree Monitor",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-03/20220608-817A5211-01RP.jpg?h=8165685c&itok=ufirdbo6"
+    },
+    {
+      "name": "Black-and-White Ruffed Lemur",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20181114-skipbrown192.jpg?h=8165685c&itok=NDUbbc5z"
+    },
+    {
+      "name": "Black-and-White Warbler",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/black-and-white-warbler-3-20230215-113sb.png?itok=sOy0FldA"
+    },
+    {
+      "name": "Black-Bellied Whistling Duck",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/paragraphs/single_image/20230218-whistlingducks-heatheranderson_cropped.jpg?itok=8MRo_bnI"
+    },
+    {
+      "name": "Black-Footed Ferret",
+      "emoji": "🦡",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/blackfootedferret-002.jpg?h=7e0d9f68&itok=lWdIOM0x"
+    },
+    {
+      "name": "Black-Headed Python",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-04/20200923-0O7A0874-006RP.jpg?h=a2ab9fef&itok=cDdHJWfY"
+    },
+    {
+      "name": "Black-Necked Stilt",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/black-necked-stilt-1-20210923-817a9807-004rp.png?itok=yhkPsIWE"
+    },
+    {
+      "name": "Black-Tailed Prairie Dog",
+      "emoji": "🐿️",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/fb_img_1494850979706.jpg?h=4a7d1ed4&itok=-ZspoU6c"
+    },
+    {
+      "name": "Black-Throated Green Warbler",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/black-throated-green-warbler-20220207-817a2647-016rp.png?itok=wQ0N6NE2"
+    },
+    {
+      "name": "Blue Grosbeak",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/blue-grosbeak-20220216-817a3062-003rp.png?itok=4f2YHtag"
+    },
+    {
+      "name": "Blue Ground Dove",
+      "emoji": "🕊️",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/blue-ground-dove-20220216-817a3098-011rp.png?h=384f1bf7&itok=bTeUhcSX"
+    },
+    {
+      "name": "Blue-Billed Curassow",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/bluebilledcurassow-001-reverse.jpg?h=d9ce2a87&itok=JMoUInlv"
+    },
+    {
+      "name": "Bobcat",
+      "emoji": "🐱",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/bobcat-005-20220516-078sb.jpg?h=912f2e15&itok=neMfitAk"
+    },
+    {
+      "name": "Brazilian Rainbow Boa",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/brazilianrainbowboa-002.jpg?h=a75f06b0&itok=09v0FQS6"
+    },
+    {
+      "name": "Brown Pelican",
+      "emoji": "🦢",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/brownpelican-001.jpg?h=0b26dc02&itok=YHz-eih_"
+    },
+    {
+      "name": "Brush-Tailed Bettong",
+      "emoji": "🦘",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/bettong-002.jpg?h=2a1d42f3&itok=wXw_AuD8"
+    },
+    {
+      "name": "Bufflehead",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/slideshow/20230215-bufflehead-045sb_webcrop1400x700.jpg?itok=mTLfojoV"
+    },
+    {
+      "name": "Caiman Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/caiman-lizard-03.jpg?h=8165685c&itok=4FF_hFNm"
+    },
+    {
+      "name": "California Sea Lion",
+      "emoji": "🦭",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/californiasealion-001.jpg?h=07402bd1&itok=5kk6UIB7"
+    },
+    {
+      "name": "Canada Lynx",
+      "emoji": "🐱",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-09/20250904-817A5405-10RP-web.jpg?h=8165685c&itok=I0PsRAqs"
+    },
+    {
+      "name": "Canvasback",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/paragraphs/single_image/canvasback-fm-rp-webcrop.png?itok=xGESKVfr"
+    },
+    {
+      "name": "Carolina Wren",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-03/20250226-817A1733-03RP.jpg?h=8165685c&itok=mnkUDimV"
+    },
+    {
+      "name": "Cedar Waxwing",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/cedar-waxwing-2-20230215-115sb.png?itok=lIGWnEhG"
+    },
+    {
+      "name": "Chacoan Peccary",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2026-09/20260825-513A5751-004BK.jpg?h=6acbff97&itok=8ih5DTf6"
+    },
+    {
+      "name": "Chicken",
+      "emoji": "🐓",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20170622_malmedia_050.jpg?h=51a72048&itok=2fQ_vr6Q"
+    },
+    {
+      "name": "Chinese Crocodile Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20240911-817A4805-51RP.jpg?h=8165685c&itok=G47Jl_I3"
+    },
+    {
+      "name": "Clouded Leopard",
+      "emoji": "🐆",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/20190909_0627sp.jpg?h=56f8cc91&itok=yRCImRUg"
+    },
+    {
+      "name": "Common Yellowthroat",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/common-yellowthroat-male.png?itok=FJOS4E-j"
+    },
+    {
+      "name": "Corals and Sea Anemones",
+      "emoji": "🪼",
+      "category": "Invertebrates",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/conservation/news/coralqa_ladyelliotreefbecspindler.jpg?h=8165685c&itok=cPxK478Y"
+    },
+    {
+      "name": "Cotton-Top Tamarin",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2024-04/20240207-817A7089-09RP-web.jpg?h=67fff247&itok=xwZvnILq"
+    },
+    {
+      "name": "Cow",
+      "emoji": "🐄",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/slideshow/holstein-calf_649a0428-teaser-and-homepage.jpg?h=8165685c&itok=XImSFhAs"
+    },
+    {
+      "name": "Cranwell’s Horned Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2026-10/IMG-5170-Michael%20Bock.jpeg?h=8165685c&itok=ykQjKJde"
+    },
+    {
+      "name": "Cuban Crocodile",
+      "emoji": "🐊",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/cubancrocodile-004.jpg?h=c8501f53&itok=MEQbR1xy"
+    },
+    {
+      "name": "Dunlin",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/dunlin-1-20210923-817a9911-013rp.png?itok=JI-VwNld"
+    },
+    {
+      "name": "Dwarf Mongoose",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/dwarf-mongoose-004.jpg?h=8165685c&itok=JZIoM-FT"
+    },
+    {
+      "name": "Eastern Corn Snake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20240313-817A7417-79RP.jpg?h=8165685c&itok=f5sApAof"
+    },
+    {
+      "name": "Eastern Indigo Snake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/easternindigosnake-001.jpg?h=79cb99dc&itok=muwdMusk"
+    },
+    {
+      "name": "Eastern Newt",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20170219-018cpm.jpg?h=50eac8b7&itok=q-Fpxp18"
+    },
+    {
+      "name": "Eastern Red-Backed Salamander",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2024-11/20240415-003BG.jpeg?h=adb34e1a&itok=G0Rs_pUu"
+    },
+    {
+      "name": "Eastern Screech-Owl",
+      "emoji": "🦉",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/20220810-817a7110-05rp.jpg?itok=WHs6kBXK"
+    },
+    {
+      "name": "Electric Eel",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/electric-eel-homepage-slide.jpg?h=8165685c&itok=fs228twb"
+    },
+    {
+      "name": "Emerald Alligator Lizard",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-10/20240911-817A4735-38RP.jpg?h=8165685c&itok=HmL9JLqe"
+    },
+    {
+      "name": "Emperor Newt",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/emperornewt-003.jpg?h=d02f4565&itok=aZmFZtsu"
+    },
+    {
+      "name": "False Water Cobra",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/false-water-cobra_dsc00096.jpg?h=540ad18e&itok=H2k1Lino"
+    },
+    {
+      "name": "Fiji Banded Iguana",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/fiji-banded-iguana-06.jpg?h=8165685c&itok=2PTs3IBi"
+    },
+    {
+      "name": "Flagtail Characin",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/flagtailcharacin-001.jpg?h=c1e84fa8&itok=-357lCW1"
+    },
+    {
+      "name": "Fly River Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/pig-nosed-turtle_dsc00135.jpg?h=a901db28&itok=YX7gOG-K"
+    },
+    {
+      "name": "Fowler's Toad",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/fowlerstoad.jpg?h=8165685c&itok=UaJCOBrl"
+    },
+    {
+      "name": "Freshwater Stingray",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/freshwaterstingray-002.jpg?h=b56535ab&itok=ZxP_2_Dq"
+    },
+    {
+      "name": "Gadwall",
+      "emoji": "🦆",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-04/20220210-817A2870-11RP.jpg?h=a5f5b2fd&itok=LA6eywRe"
+    },
+    {
+      "name": "Gila Monster",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/gilamonster-reverse.jpg?h=130e4b30&itok=lUZ5i8f8"
+    },
+    {
+      "name": "Goat",
+      "emoji": "🐐",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/paragraphs/single_image/20180628-634sb.jpg?h=6acbff97&itok=RpZ6C0G-"
+    },
+    {
+      "name": "Goeldi's Monkey",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/goeldis-monkey-002_0.jpg?h=8165685c&itok=V-6yPRmc"
+    },
+    {
+      "name": "Golden Lion Tamarin",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/golden-lion-tamarin-001.jpg?h=7ed46bd8&itok=-2cte4cR"
+    },
+    {
+      "name": "Golden-Headed Lion Tamarin",
+      "emoji": "🐒",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/golden-headed-lion-tamarin-001.jpg?h=8165685c&itok=qIkWDyKu"
+    },
+    {
+      "name": "Grand Cayman Blue Iguana",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/for-web-1.jpg?h=52664604&itok=ilfW8mc3"
+    },
+    {
+      "name": "Grasshopper Sparrow",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/grasshopper-sparrow-20210317-817a1632-011rp.png?itok=N9NdM50I"
+    },
+    {
+      "name": "Gray Catbird",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/gray-catbird-20190302-dscf1383-002rp.png?itok=t57h7ULn"
+    },
+    {
+      "name": "Gray Seal",
+      "emoji": "🦭",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/grayseal-001_0.jpg?h=79cb99dc&itok=cMcyK7Za"
+    },
+    {
+      "name": "Gray Tree Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/graytreefrog.jpg?h=8165685c&itok=Z221QJ50"
+    },
+    {
+      "name": "Greater Rhea",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/greaterrhea-002_0.jpg?h=79cb99dc&itok=aHWg-9w2"
+    },
+    {
+      "name": "Green Aracari",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/green-aracari-20160119-005sb.jpg?h=09d9a0b0&itok=Y1J_6GsH"
+    },
+    {
+      "name": "Green Tree Python",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20180121-8848-2jpj.jpg?h=cd9e8a72&itok=DBF96TMd"
+    },
+    {
+      "name": "Guinea Pig",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20200114-roshanpatel09.jpg?h=cd9e8a72&itok=wdFiGyno"
+    },
+    {
+      "name": "Hellbender",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/hellbender-001.jpg?h=a8ae56e2&itok=bH2R3h1k"
+    },
+    {
+      "name": "Home's Hinge-Back Tortoise",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/homes-hinge-back-tortoise-002.jpg?h=8165685c&itok=xZ8WB4Cb"
+    },
+    {
+      "name": "Horseshoe Crab",
+      "emoji": "🦀",
+      "category": "Invertebrates",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/newsroom/20230215-016sb-horseshoe-crab-mummichog.jpg?itok=bgJ3GYZm"
+    },
+    {
+      "name": "Indigo Bunting",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/indigo-bunting-20210407-817a2327-003rp.png?itok=NvdZi4r3"
+    },
+    {
+      "name": "Iranian Fat-Tailed Gecko",
+      "emoji": "🦎",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20240313-817A7142-05RP.jpg?h=8165685c&itok=7A7Gb5QD"
+    },
+    {
+      "name": "Japanese Giant Salamander",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/japanesegiantsalamander-002.jpg?h=be8322f0&itok=m9qLA_Sz"
+    },
+    {
+      "name": "Japanese Koi",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/dsc_4387.jpg?h=b2774bcf&itok=GbMhhlMf"
+    },
+    {
+      "name": "Kunekune Pig",
+      "emoji": "🐗",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2023-11/photo_sep_06_2023_11_44_44_am.jpg?h=b8aae163&itok=Pri-uEZ9"
+    },
+    {
+      "name": "La Plata Three-Banded Armadillo",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/southernthreebandedarmadillo-001.jpg?h=e8334fd6&itok=GUtktd39"
+    },
+    {
+      "name": "Land Hermit Crab",
+      "emoji": "🦀",
+      "category": "Invertebrates",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/landhermitcrab-002.jpg?h=79cb99dc&itok=ddt6q5jp"
+    },
+    {
+      "name": "Lemur Leaf Frog",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20240821-817A4328-35RP.jpg?h=8165685c&itok=UOaoahxb"
+    },
+    {
+      "name": "Long-Tailed Chinchilla",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/longtailedchinchilla-001.jpg?h=79cb99dc&itok=BgNpFzCy"
+    },
+    {
+      "name": "Long-Tailed Salamander",
+      "emoji": "🐸",
+      "category": "Amphibians",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20240410-817A9565-74RP.jpg?h=9855f42d&itok=VLY94Dsh"
+    },
+    {
+      "name": "Magnolia Warbler",
+      "emoji": "🐦",
+      "category": "Birds",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/magnolia-warbler-20210224-817a1119-023rp.jpg?itok=zGN5WoXN"
+    },
+    {
+      "name": "Mangrove Snake",
+      "emoji": "🐍",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/mangrove-snake-01.jpg?h=8165685c&itok=viTjQe4L"
+    },
+    {
+      "name": "McCord’s Box Turtle",
+      "emoji": "🐢",
+      "category": "Reptiles",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-05/20250327-L1190292-05RP.jpg?h=6acbff97&itok=dn6vaUpT"
+    },
+    {
+      "name": "Meerkat",
+      "emoji": "🐾",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/2025-04/20200922-009RP-meerkatcrop.jpg?h=199d8c1f&itok=IAMrsYhP"
+    },
+    {
+      "name": "Miniature Donkey",
+      "emoji": "🐴",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/miniaturedonkey-001.jpg?h=79cb99dc&itok=HXAgphTE"
+    },
+    {
+      "name": "Mummichog",
+      "emoji": "🐠",
+      "category": "Fish",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/animals/20230524-817a4113-007rp-1400x700.png?h=a62b984d&itok=efTJIQW8"
+    },
+    {
+      "name": "Naked Mole-Rat",
+      "emoji": "🐹",
+      "category": "Mammals",
+      "image": "https://nationalzoo.si.edu/sites/default/files/styles/square_large/public/slideshow/naked-mole-rat-exhibit-opening.png?h=8165685c&itok=5fUTAl1m"
+    }
+  ]
+}
