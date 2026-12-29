@@ -447,21 +447,31 @@ textarea:focus-visible {
 }
 
 .explorer-hero-copy {
-  max-width: 640px;
+  max-width: 680px;
+}
+
+.explorer-hero-copy .hero-kicker {
+  margin: 0 0 6px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--stamp-accent);
 }
 
 .explorer-hero-copy h1 {
   font-family: var(--font-display);
-  margin: 0 0 6px;
-  font-size: clamp(1.35rem, 3.2vw, 1.9rem);
+  margin: 0 0 8px;
+  font-size: clamp(1.45rem, 3.4vw, 2rem);
   color: var(--border-strong);
-  line-height: 1.18;
+  line-height: 1.15;
 }
 
-.explorer-hero-copy p {
+.explorer-hero-copy p.hero-mission {
   margin: 0;
   color: var(--text-muted);
-  font-size: 0.94rem;
+  font-size: 0.98rem;
+  line-height: 1.55;
 }
 
 .explorer-toolbar {
@@ -682,6 +692,65 @@ textarea:focus-visible {
   border-radius: var(--radius-lg);
   padding: 28px 20px;
   text-align: center;
+}
+
+.story-section {
+  background: var(--bg-muted);
+  border: var(--card-border-width) solid var(--border-subtle);
+  border-left: 5px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.story-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: var(--card-border-width) solid var(--border-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+}
+
+.story-copy {
+  max-width: 760px;
+}
+
+.story-copy h2 {
+  font-family: var(--font-display);
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: var(--border-strong);
+  line-height: 1.25;
+}
+
+.story-copy p {
+  margin: 0 0 10px;
+  font-size: 0.94rem;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.story-copy p:last-child {
+  margin-bottom: 0;
+}
+
+[data-theme="stickerbook"] .story-section {
+  background: #fef9c3;
+  border-left-width: 2.5px;
+}
+
+[data-theme="editorial"] .story-section {
+  background: var(--bg-card);
+  border-left-width: 3px;
+  border-left-color: var(--primary-btn-bg);
 }
 
 .contribute-banner {
@@ -1750,6 +1819,12 @@ textarea:focus-visible {
 
   .explorer-hero {
     padding: 14px;
+  }
+
+  .story-section {
+    flex-direction: column;
+    padding: 16px;
+    gap: 10px;
   }
 
   .venue-card-grid {
